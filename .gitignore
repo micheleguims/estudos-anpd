@@ -1,0 +1,20 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+dist-ssr/
+
+# Local raw downloads (keep git repo light; structured data lives in src/data & public/data)
+Arquivos/Provas/*.pdf
+Arquivos/Provas/**/*.pdf
+Arquivos/Provas/**/*.PDF
+Arquivos/Legislações/*.html
+Arquivos/Legislações/**/*.html
+
+# Logs & OS files
+*.log
+.DS_Store
+Thumbs.db
+.env
+.env.local

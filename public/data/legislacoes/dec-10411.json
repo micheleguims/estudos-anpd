@@ -1,0 +1,778 @@
+{
+  "id": "dec-10411",
+  "titulo": "Decreto nº 10.411/2020 — AIR e ARR",
+  "subtitulo": "Regulamenta a Análise de Impacto Regulatório e a Avaliação de Resultado Regulatório",
+  "eixo": "Regulação e Agências Reguladoras",
+  "disciplinas": [
+    "regulacao",
+    "nocoes-regulacao"
+  ],
+  "url": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2020/decreto/d10411.htm",
+  "artigosDestaque": [],
+  "atualizadoEm": "2026-12-28T15:19:07.271Z",
+  "totalParagrafos": 147,
+  "totalArtigos": 24,
+  "artigosDisponiveis": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    "10",
+    "11",
+    "12",
+    "13",
+    "14",
+    "15",
+    "16",
+    "17",
+    "18",
+    "19",
+    "20",
+    "21",
+    "22",
+    "23",
+    "24"
+  ],
+  "paragrafos": [
+    {
+      "tipo": "texto",
+      "artigo": null,
+      "texto": "DECRETO Nº 10.411 DE 30 DE JUNHO DE 2020"
+    },
+    {
+      "tipo": "texto",
+      "artigo": null,
+      "texto": "Produção de efeitos"
+    },
+    {
+      "tipo": "texto",
+      "artigo": null,
+      "texto": "Regulamenta a análise de impacto regulatório, de que tratam o art. 5º da Lei nº 13.874, de 20 de setembro de 2019, e o art. 6º da Lei nº 13.848, de 25 de junho de 2019."
+    },
+    {
+      "tipo": "texto",
+      "artigo": null,
+      "texto": "O PRESIDENTE DA REPÚBLICA , no uso da atribuição que lhe confere o art. 84, caput , inciso IV, da Constituição, e tendo em vista o disposto no art. 5º da Lei nº 13.874, de 20 de setembro de 2019, e no art. 6º da Lei nº 13.848, de 25 de junho de 2019,"
+    },
+    {
+      "tipo": "texto",
+      "artigo": null,
+      "texto": "DECRETA :"
+    },
+    {
+      "tipo": "artigo",
+      "artigo": "1",
+      "texto": "Art. 1º Este Decreto regulamenta a análise de impacto regulatório, de que tratam o art. 5º da Lei nº 13.874, de 20 de setembro de 2019 , e o art. 6º da Lei nº 13.848, de 25 de junho de 2019 , e dispõe sobre o seu conteúdo, os quesitos mínimos a serem objeto de exame, as hipóteses em que será obrigatória e as hipóteses em que poderá ser dispensada."
+    },
+    {
+      "tipo": "paragrafo",
+      "artigo": "1",
+      "texto": "§ 1º O disposto neste Decreto se aplica aos órgãos e às entidades da administração pública federal direta, autárquica e fundacional, quando da proposição de atos normativos de interesse geral de agentes econômicos ou de usuários dos serviços prestados, no âmbito de suas competências."
+    },
+    {
+      "tipo": "paragrafo",
+      "artigo": "1",
+      "texto": "§ 2º O disposto neste Decreto aplica-se às propostas de atos normativos formuladas por colegiados por meio do órgão ou da entidade encarregado de lhe prestar apoio administrativo."
+    },
+    {
+      "tipo": "paragrafo",
+      "artigo": "1",
+      "texto": "§ 3º O disposto neste Decreto não se aplica às propostas de edição de decreto ou aos atos normativos a serem submetidos ao Congresso Nacional."
+    },
+    {
+      "tipo": "artigo",
+      "artigo": "2",
+      "texto": "Art. 2º Para fins do disposto neste Decreto, considera-se:"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "2",
+      "texto": "I - análise de impacto regulatório - AIR - procedimento, a partir da definição de problema regulatório, de avaliação prévia à edição dos atos normativos de que trata este Decreto , que conterá informações e dados sobre os seus prováveis efeitos, para verificar a razoabilidade do impacto e subsidiar a tomada de decisão;"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "2",
+      "texto": "II - ato normativo de baixo impacto - aquele que:"
+    },
+    {
+      "tipo": "alinea",
+      "artigo": "2",
+      "texto": "a) não provoque aumento expressivo de custos para os agentes econômicos ou para os usuários dos serviços prestados;"
+    },
+    {
+      "tipo": "alinea",
+      "artigo": "2",
+      "texto": "b) não provoque aumento expressivo de despesa orçamentária ou financeira; e"
+    },
+    {
+      "tipo": "alinea",
+      "artigo": "2",
+      "texto": "c) não repercuta de forma substancial nas políticas públicas de saúde, de segurança, ambientais, econômicas ou sociais;"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "2",
+      "texto": "III - avaliação de resultado regulatório - ARR - verificação dos efeitos decorrentes da edição de ato normativo, considerados o alcance dos objetivos originalmente pretendidos e os demais impactos observados sobre o mercado e a sociedade, em decorrência de sua implementação;"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "2",
+      "texto": "IV - custos regulatórios - estimativa dos custos, diretos e indiretos, identificados com o emprego da metodologia específica escolhida para o caso concreto, que possam vir a ser incorridos pelos agentes econômicos, pelos usuários dos serviços prestados e, se for o caso, por outros órgãos ou entidades públicos, para estar em conformidade com as novas exigências e obrigações a serem estabelecidas pelo órgão ou pela entidade competente, além dos custos que devam ser incorridos pelo órgão ou pela entidade competente para monitorar e fiscalizar o cumprimento dessas novas exigências e obrigações por parte dos agentes econômicos e dos usuários dos serviços prestados;"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "2",
+      "texto": "V - relatório de AIR - ato de encerramento da AIR, que conterá os elementos que subsidiaram a escolha da alternativa mais adequada ao enfrentamento do problema regulatório identificado e, se for o caso, a minuta do ato normativo a ser editado; e"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "2",
+      "texto": "VI - atualização do estoque regulatório - exame periódico dos atos normativos de responsabilidade do órgão ou da entidade competente, com vistas a averiguar a pertinência de sua manutenção ou a necessidade de sua alteração ou revogação."
+    },
+    {
+      "tipo": "artigo",
+      "artigo": "3",
+      "texto": "Art. 3º A edição, a alteração ou a revogação de atos normativos de interesse geral de agentes econômicos ou de usuários dos serviços prestados, por órgãos e entidades da administração pública federal direta, autárquica e fundacional será precedida de AIR ."
+    },
+    {
+      "tipo": "paragrafo",
+      "artigo": "3",
+      "texto": "§ 1º No âmbito da administração tributária da União, o disposto neste Decreto aplica-se somente aos atos normativos que instituam ou modifiquem obrigação acessória. (Redação dada pelo Decreto nº 11.243, de 2022) Vigência"
+    },
+    {
+      "tipo": "paragrafo",
+      "artigo": "3",
+      "texto": "§ 2º O disposto no caput não se aplica aos atos normativos:"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "3",
+      "texto": "I - de natureza administrativa, cujos efeitos sejam restritos ao âmbito interno do órgão ou da entidade;"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "3",
+      "texto": "II - de efeitos concretos, destinados a disciplinar situação específica, cujos destinatários sejam individualizados;"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "3",
+      "texto": "III - que disponham sobre execução orçamentária e financeira;"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "3",
+      "texto": "IV - que disponham estritamente sobre política cambial e monetária;"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "3",
+      "texto": "V - que disponham sobre segurança nacional; e"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "3",
+      "texto": "VI - que visem a consolidar outras normas sobre matérias específicas, sem alteração de mérito."
+    },
+    {
+      "tipo": "artigo",
+      "artigo": "4",
+      "texto": "Art. 4º A AIR poderá ser dispensada, desde que haja decisão fundamentada do órgão ou da entidade competente, nas hipóteses de:"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "4",
+      "texto": "I - urgência;"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "4",
+      "texto": "II - ato normativo destinado a disciplinar direitos ou obrigações definidos em norma hierarquicamente superior que não permita, técnica ou juridicamente, diferentes alternativas regulatórias;"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "4",
+      "texto": "III - ato normativo considerado de baixo impacto;"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "4",
+      "texto": "IV - ato normativo que vise à atualização ou à revogação de normas consideradas obsoletas, sem alteração de mérito;"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "4",
+      "texto": "V - ato normativo que vise a preservar liquidez, solvência ou higidez:"
+    },
+    {
+      "tipo": "alinea",
+      "artigo": "4",
+      "texto": "a) dos mercados de seguro, de resseguro, de capitalização e de previdência complementar;"
+    },
+    {
+      "tipo": "alinea",
+      "artigo": "4",
+      "texto": "b) dos mercados financeiros, de capitais e de câmbio; ou"
+    },
+    {
+      "tipo": "alinea",
+      "artigo": "4",
+      "texto": "c) dos sistemas de pagamentos;"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "4",
+      "texto": "VI - ato normativo que vise a manter a convergência a padrões internacionais;"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "4",
+      "texto": "VII - ato normativo que reduza exigências, obrigações, restrições, requerimentos ou especificações com o objetivo de diminuir os custos regulatórios; e"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "4",
+      "texto": "VIII - ato normativo que revise normas desatualizadas para adequá-las ao desenvolvimento tecnológico consolidado internacionalmente, nos termos do disposto no Decreto nº 10.229, de 5 de fevereiro de 2020 ."
+    },
+    {
+      "tipo": "paragrafo",
+      "artigo": "4",
+      "texto": "§ 1º Nas hipóteses de dispensa de AIR, será elaborada nota técnica ou documento equivalente que fundamente a proposta de edição ou de alteração do ato normativo."
+    },
+    {
+      "tipo": "paragrafo",
+      "artigo": "4",
+      "texto": "§ 2º Na hipótese de dispensa de AIR em razão de urgência, a nota técnica ou o documento equivalente de que trata o § 1º deverá, obrigatoriamente, identificar o problema regulatório que se pretende solucionar e os objetivos que se pretende alcançar, de modo a subsidiar a elaboração da ARR, observado o disposto no art. 12."
+    },
+    {
+      "tipo": "paragrafo",
+      "artigo": "4",
+      "texto": "§ 3º Ressalvadas informações com restrição de acesso, nos termos do disposto na Lei nº 12.527, de 18 de novembro de 2011 , a nota técnica ou o documento equivalente de que tratam o § 1º e o § 2º serão disponibilizados no sítio eletrônico do órgão ou da entidade competente, conforme definido nas normas próprias."
+    },
+    {
+      "tipo": "artigo",
+      "artigo": "5",
+      "texto": "Art. 5º A AIR será iniciada após a avaliação pelo órgão ou pela entidade competente quanto à obrigatoriedade ou à conveniência e à oportunidade para a resolução do problema regulatório identificado."
+    },
+    {
+      "tipo": "artigo",
+      "artigo": "6",
+      "texto": "Art. 6º A AIR será concluída por meio de relatório que contenha:"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "6",
+      "texto": "I - sumário executivo objetivo e conciso, que deverá empregar linguagem simples e acessível ao público em geral;"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "6",
+      "texto": "II - identificação do problema regulatório que se pretende solucionar, com a apresentação de suas causas e sua extensão;"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "6",
+      "texto": "III - identificação dos agentes econômicos, dos usuários dos serviços prestados e dos demais afetados pelo problema regulatório identificado;"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "6",
+      "texto": "IV - identificação da fundamentação legal que ampara a ação do órgão ou da entidade quanto ao problema regulatório identificado;"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "6",
+      "texto": "V - definição dos objetivos a serem alcançados;"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "6",
+      "texto": "VI - descrição das alternativas possíveis ao enfrentamento do problema regulatório identificado, consideradas as opções de não ação, de soluções normativas e de, sempre que possível, soluções não normativas;"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "6",
+      "texto": "VII - exposição dos possíveis impactos das alternativas identificadas, inclusive quanto aos seus custos regulatórios;"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "6",
+      "texto": "VII-A - os impactos sobre as microempresas e as empresas de pequeno porte; (Incluído pelo Decreto nº 11.243, de 2022) Vigência"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "6",
+      "texto": "VIII - considerações referentes às informações e às manifestações recebidas para a AIR em eventuais processos de participação social ou de outros processos de recebimento de subsídios de interessados na matéria em análise;"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "6",
+      "texto": "IX - mapeamento da experiência internacional quanto às medidas adotadas para a resolução do problema regulatório identificado;"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "6",
+      "texto": "X - identificação e definição dos efeitos e riscos decorrentes da edição, da alteração ou da revogação do ato normativo;"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "6",
+      "texto": "XI - comparação das alternativas consideradas para a resolução do problema regulatório identificado, acompanhada de análise fundamentada que contenha a metodologia específica escolhida para o caso concreto e a alternativa ou a combinação de alternativas sugerida, considerada mais adequada à resolução do problema regulatório e ao alcance dos objetivos pretendidos; e"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "6",
+      "texto": "XII - descrição da estratégia para implementação da alternativa sugerida, acompanhada das formas de monitoramento e de avaliação a serem adotadas e, quando couber, avaliação quanto à necessidade de alteração ou de revogação de normas vigentes."
+    },
+    {
+      "tipo": "texto",
+      "artigo": "6",
+      "texto": "(Revogado pelo Decrete nº 11.243, de 2022) Vigência"
+    },
+    {
+      "tipo": "paragrafo",
+      "artigo": "6",
+      "texto": "§ 1º O conteúdo do relatório de AIR deverá ser detalhado e complementado com elementos adicionais específicos do caso concreto, de acordo com o seu grau de complexidade, a abrangência e a repercussão da matéria em análise. (Incluído pelo Decreto nº 11.243, de 2022) Vigência"
+    },
+    {
+      "tipo": "paragrafo",
+      "artigo": "6",
+      "texto": "§ 2º Em observância ao disposto no inciso VII-A do caput , o relatório de AIR incluirá a análise dos impactos sobre as microempresas e as empresas de pequeno porte e preverá as medidas que poderão ser adotadas para minimizar esses impactos. (Incluído pelo Decreto nº 11.243, de 2022) Vigência"
+    },
+    {
+      "tipo": "artigo",
+      "artigo": "7",
+      "texto": "Art. 7º Na elaboração da AIR, será adotada uma das seguintes metodologias específicas para aferição da razoabilidade do impacto econômico, de que trata o art. 5º da Lei nº 13.874, de 2019 :"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "7",
+      "texto": "I - análise multicritério;"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "7",
+      "texto": "II - análise de custo-benefício;"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "7",
+      "texto": "III - análise de custo-efetividade;"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "7",
+      "texto": "IV - análise de custo;"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "7",
+      "texto": "V - análise de risco; ou"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "7",
+      "texto": "VI - análise risco-risco."
+    },
+    {
+      "tipo": "paragrafo",
+      "artigo": "7",
+      "texto": "§ 1º A escolha da metodologia específica de que trata o caput deverá ser justificada e apresentar o comparativo entre as alternativas sugeridas."
+    },
+    {
+      "tipo": "paragrafo",
+      "artigo": "7",
+      "texto": "§ 2º O órgão ou a entidade competente poderá escolher outra metodologia além daquelas mencionadas no caput , desde que justifique tratar-se da metodologia mais adequada para a resolução do caso concreto."
+    },
+    {
+      "tipo": "artigo",
+      "artigo": "8",
+      "texto": "Art. 8º O relatório de AIR poderá ser objeto de participação social específica realizada antes da decisão sobre a melhor alternativa para enfrentar o problema regulatório identificado e antes da elaboração de eventual minuta de ato normativo a ser editado."
+    },
+    {
+      "tipo": "texto",
+      "artigo": "8",
+      "texto": "(Revogado pelo Decreto nº 11.243, de 2022) Vigência"
+    },
+    {
+      "tipo": "artigo",
+      "artigo": "9",
+      "texto": "Art. 9º Na hipótese de o órgão ou a entidade optar, após a conclusão da AIR, pela edição, alteração ou revogação de ato normativo para enfrentamento do problema regulatório identificado, o texto preliminar da proposta de ato normativo deverá ser objeto de consulta pública. (Redação dada pelo Decreto nº 11.243, de 2022) Vigência"
+    },
+    {
+      "tipo": "paragrafo",
+      "artigo": "9",
+      "texto": "§ 1º A consulta pública: (Incluído pelo Decreto nº 11.243, de 2022) Vigência"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "9",
+      "texto": "I - é instrumento de apoio à tomada de decisão; (Incluído pelo Decreto nº 11.243, de 2022) Vigência"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "9",
+      "texto": "II - é meio pelo qual as pessoas têm a oportunidade de se manifestar; (Incluído pelo Decreto nº 11.243, de 2022) Vigência"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "9",
+      "texto": "III - poderá incluir o envio de críticas, sugestões e contribuições por quaisquer pessoas, naturais ou jurídicas, sobre proposta de norma; (Incluído pelo Decreto nº 11.243, de 2022) Vigência"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "9",
+      "texto": "IV - terá início após a publicação do ato de abertura no Diário Oficial da União e a divulgação no sítio eletrônico do órgão ou da entidade; (Incluído pelo Decreto nº 11.243, de 2022) Vigência"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "9",
+      "texto": "V - terá prazo proporcional à complexidade do tema; e (Incluído pelo Decreto nº 11.243, de 2022) Vigência"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "9",
+      "texto": "VI - também se aplica aos atos normativos sobre licenças, autorizações ou exigências administrativas estabelecidas em razão de características das mercadorias como requisito para a efetivação de operações de importação ou exportação, nos termos do disposto no § 1º do art. 10 da Lei nº 14.195, de 26 de agosto de 2021 . (Incluído pelo Decreto nº 11.243, de 2022) Vigência"
+    },
+    {
+      "tipo": "paragrafo",
+      "artigo": "9",
+      "texto": "§ 2º Ressalvados os casos de urgência, o período a que se refere o inciso V do § 1º será, no mínimo, de: (Incluído pelo Decreto nº 11.243, de 2022) Vigência"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "9",
+      "texto": "I - sessenta dias, para os casos que impactem significativamente o comércio internacional; e (Incluído pelo Decreto nº 11.243, de 2022) Vigência"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "9",
+      "texto": "II - quarenta e cinco dias, para os demais casos. (Incluído pelo Decreto nº 11.243, de 2022) Vigência"
+    },
+    {
+      "tipo": "paragrafo",
+      "artigo": "9",
+      "texto": "§ 3º O ato de abertura da consulta pública deverá incluir: (Incluído pelo Decreto nº 11.243, de 2022) Vigência"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "9",
+      "texto": "I - o prazo da consulta pública; (Incluído pelo Decreto nº 11.243, de 2022) Vigência"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "9",
+      "texto": "II - as formas de encaminhamento das manifestações; (Incluído pelo Decreto nº 11.243, de 2022) Vigência"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "9",
+      "texto": "III - a minuta preliminar do ato normativo; e (Incluído pelo Decreto nº 11.243, de 2022) Vigência"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "9",
+      "texto": "IV - o sítio eletrônico no qual as demais informações estarão disponibilizadas. (Incluído pelo Decreto nº 11.243, de 2022) Vigência"
+    },
+    {
+      "tipo": "paragrafo",
+      "artigo": "9",
+      "texto": "§ 4º O órgão deverá disponibilizar no portal eletrônico de que trata o art. 10, quando do início da consulta pública: (Incluído pelo Decreto nº 11.243, de 2022) Vigência"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "9",
+      "texto": "I - o texto preliminar do ato normativo; (Incluído pelo Decreto nº 11.243, de 2022) Vigência"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "9",
+      "texto": "II - o relatório de AIR, exceto nas hipóteses previstas no § 2º do art. 3º e no art. 4º; (Incluído pelo Decreto nº 11.243, de 2022) Vigência"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "9",
+      "texto": "III - os estudos, os dados e o material técnico usados como fundamento para as propostas submetidas à consulta pública, ressalvados aqueles de caráter sigiloso ou que possam acarretar risco à estabilidade do sistema financeiro nacional; e (Redação dada pelo Decreto nº 11.259, de 2022) Vigência"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "9",
+      "texto": "IV - o contato institucional do responsável pela área que possa ser consultado acerca de questões relacionadas ao ato normativo. (Incluído pelo Decreto nº 11.243, de 2022) Vigência"
+    },
+    {
+      "tipo": "paragrafo",
+      "artigo": "9",
+      "texto": "§ 5º Para fins de cumprimento do disposto no inciso IV do § 4º, deverão ser informados, no mínimo, o nome e o correio eletrônico do agente público responsável. (Incluído pelo Decreto nº 11.243, de 2022) Vigência"
+    },
+    {
+      "tipo": "paragrafo",
+      "artigo": "9",
+      "texto": "§ 6º Serão admissíveis manifestações por meio eletrônico, em língua portuguesa, de qualquer pessoa, natural ou jurídica, brasileira ou estrangeira, independentemente do domicílio, vedado o anonimato. (Incluído pelo Decreto nº 11.243, de 2022) Vigência"
+    },
+    {
+      "tipo": "artigo",
+      "artigo": "9",
+      "texto": "Art. 9º-A. A realização de consulta pública é facultativa nas hipóteses previstas no § 2º do art. 3º e no art. 4º. (Incluído pelo Decreto nº 11.243, de 2022) (Vigência)"
+    },
+    {
+      "tipo": "paragrafo",
+      "artigo": "9",
+      "texto": "§ 1º Caso o órgão ou a entidade decida realizar a consulta pública nas hipóteses previstas no caput , será aplicado o disposto no art. 9º. (Incluído pelo Decreto nº 11.243, de 2022) (Vigência)"
+    },
+    {
+      "tipo": "paragrafo",
+      "artigo": "9",
+      "texto": "§ 2º Nas hipóteses previstas nos incisos III, VI e VIII do caput do art. 4º , caso não seja realizada consulta pública, nos termos do disposto neste artigo, deverá ser utilizado outro mecanismo de participação social. (Redação dada pelo Decreto nº 11.259, de 2022) Vigência"
+    },
+    {
+      "tipo": "artigo",
+      "artigo": "10",
+      "texto": "Art. 10. Os procedimentos de participação social e de consulta pública de que tratam os art. 8º, art. 9º e art. 9º-A deverão ser realizados por meio do portal eletrônico Participa +Brasil ou aquele que vier a substituí-lo. (Redação dada pelo Decreto nº 11.243, de 2022) (Vigência)"
+    },
+    {
+      "tipo": "paragrafo",
+      "artigo": "10",
+      "texto": "Parágrafo único. Nos procedimentos de que trata o caput , será garantido prazo para manifestação pública proporcional à complexidade do tema, observado, no caso das consultas públicas, o disposto no inciso IV do § 1º e no § 2º do art. 9º. (Redação dada pelo Decreto nº 11.243, de 2022) (Vigência)"
+    },
+    {
+      "tipo": "artigo",
+      "artigo": "11",
+      "texto": "Art. 11. A disponibilização d o texto preliminar da proposta de ato normativo objeto de consulta pública ou de consulta aos segmentos sociais diretamente afetados não obriga a sua publicação ou condiciona o órgão ou a entidade a adotar os posicionamentos predominantes."
+    },
+    {
+      "tipo": "artigo",
+      "artigo": "12",
+      "texto": "Art. 12. Os atos normativos cuja AIR tenha sido dispensada em razão de urgência serão objeto de ARR no prazo de três anos, contado da data de sua entrada em vigor."
+    },
+    {
+      "tipo": "artigo",
+      "artigo": "13",
+      "texto": "Art. 13. Os órgãos e as entidades implementarão estratégias para integrar a ARR à atividade de elaboração normativa com vistas a, de forma isolada ou em conjunto, proceder à verificação dos efeitos obtidos pelos atos normativos de interesse geral de agentes econômicos ou de usuários dos serviços prestados."
+    },
+    {
+      "tipo": "paragrafo",
+      "artigo": "13",
+      "texto": "§ 1º A ARR poderá ter caráter temático e ser realizada apenas quanto a partes específicas de um ou mais atos normativos."
+    },
+    {
+      "tipo": "paragrafo",
+      "artigo": "13",
+      "texto": "§ 2º Os órgãos e as entidades da administração pública federal direta, autárquica e fundacional, com competência para edição de atos normativos sujeitos à elaboração de AIR nos termos de que trata este Decreto, instituirão agenda de ARR e nela incluirão, no mínimo, um ato normativo de interesse geral de agentes econômicos ou de usuários dos serviços prestados de seu estoque regulatório."
+    },
+    {
+      "tipo": "paragrafo",
+      "artigo": "13",
+      "texto": "§ 3º A escolha dos atos normativos que integrarão a agenda de ARR a que se refere o § 2º observará, preferencialmente, um ou mais dos seguintes critérios:"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "13",
+      "texto": "I - ampla repercussão na economia ou no País;"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "13",
+      "texto": "II - existência de problemas decorrentes da aplicação do referido ato normativo;"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "13",
+      "texto": "III - impacto significativo em organizações ou grupos específicos;"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "13",
+      "texto": "IV - tratamento de matéria relevante para a agenda estratégica do órgão; ou"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "13",
+      "texto": "V - vigência há, no mínimo, cinco anos."
+    },
+    {
+      "tipo": "paragrafo",
+      "artigo": "13",
+      "texto": "§ 4º Os órgãos e as entidades divulgarão, no primeiro ano de cada mandato presidencial, em seu sítio eletrônico, a agenda de ARR, que deverá ser concluída até o último ano daquele mandato e conter a relação de atos normativos submetidos à ARR, a justificativa para sua escolha e o seu cronograma para elaboração da ARR."
+    },
+    {
+      "tipo": "paragrafo",
+      "artigo": "13",
+      "texto": "§ 5º Concluído o procedimento de que trata este artigo, as ARRs elaboradas serão divulgadas no sítio eletrônico do órgão ou da entidade, ressalvadas as informações com restrição de acesso nos termos do disposto na Lei nº 12.527, de 2011."
+    },
+    {
+      "tipo": "artigo",
+      "artigo": "14",
+      "texto": "Art. 14. Na hipótese de o órgão ou a entidade competente optar pela edição ou pela alteração de ato normativo como a alternativa mais adequada disponível ao enfrentamento do problema regulatório identificado, será registrado no relatório de AIR ou, na hipótese de que trata o § 1º do art. 4º, na nota técnica ou no documento equivalente, o prazo máximo para a sua verificação quanto à necessidade de atualização do estoque regulatório."
+    },
+    {
+      "tipo": "artigo",
+      "artigo": "15",
+      "texto": "Art. 15. A autoridade competente do órgão ou da entidade responsável pela elaboração do relatório de AIR deverá se manifestar quanto à sua adequação formal e aos objetivos pretendidos, de modo a demonstrar se a adoção das alternativas sugeridas, considerados os seus impactos estimados, é a mais adequada ao enfrentamento do problema regulatório identificado."
+    },
+    {
+      "tipo": "paragrafo",
+      "artigo": "15",
+      "texto": "§ 1º O relatório de AIR tem o objetivo de subsidiar a tomada de decisão pela autoridade competente do órgão ou da entidade que o elabore."
+    },
+    {
+      "tipo": "paragrafo",
+      "artigo": "15",
+      "texto": "§ 2º O relatório de AIR não vincula a tomada de decisão de que trata o § 1º e é facultado à autoridade competente do órgão ou da entidade decidir:"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "15",
+      "texto": "I - pela adoção da alternativa ou da combinação de alternativas sugerida no relatório da AIR;"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "15",
+      "texto": "II - pela necessidade de complementação da AIR; ou"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "15",
+      "texto": "III - pela adoção de alternativa contrária àquela sugerida no relatório, inclusive quanto às opções de não ação ou de soluções não normativas."
+    },
+    {
+      "tipo": "paragrafo",
+      "artigo": "15",
+      "texto": "§ 3º As decisões contrárias às alternativas sugeridas no relatório de AIR deverão ser fundamentadas pela autoridade competente do órgão ou da entidade."
+    },
+    {
+      "tipo": "paragrafo",
+      "artigo": "15",
+      "texto": "§ 4º Concluído o procedimento de que trata este artigo ou, se for o caso, publicado o ato normativo de caráter geral, o relatório de AIR será publicado no sítio eletrônico do órgão ou da entidade competente, ressalvadas as informações com restrição de acesso nos termos da Lei nº 12.527, de 2011 ."
+    },
+    {
+      "tipo": "artigo",
+      "artigo": "16",
+      "texto": "Art. 16. Para fins do disposto no § 2º do art. 6º da Lei nº 13.848, de 2019 , entende-se como operacionalização de AIR a definição das unidades organizacionais envolvidas em sua elaboração e do âmbito de suas competências."
+    },
+    {
+      "tipo": "artigo",
+      "artigo": "17",
+      "texto": "Art. 17. Os órgãos e as entidades implementarão estratégias específicas e eficientes de coleta e de tratamento de dados, de forma a possibilitar a elaboração de análise quantitativa e, quando for o caso, de análise de custo-benefício. (Redação dada pelo Decreto nº 11.243, de 2022)"
+    },
+    {
+      "tipo": "artigo",
+      "artigo": "18",
+      "texto": "Art. 18. Os órgãos e as entidades manterão os seus relatórios de AIR disponíveis para consulta em seu sítio eletrônico e garantirão acesso fácil a sua localização e identificação de seu conteúdo ao público em geral, ressalvados aqueles com restrição de acesso nos termos do disposto na Lei nº 12.527, de 2011 ."
+    },
+    {
+      "tipo": "artigo",
+      "artigo": "19",
+      "texto": "Art. 19. O órgão ou a entidade disponibilizará no portal eletrônico de que trata o art. 10, observadas as hipóteses legais de sigilo: (Redação dada pelo Decreto nº 11.243, de 2022) Vigência"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "19",
+      "texto": "I - no prazo de trinta dias, contado da data do encerramento da consulta pública: (Incluído pelo Decreto nº 11.243, de 2022) Vigência"
+    },
+    {
+      "tipo": "alinea",
+      "artigo": "19",
+      "texto": "a) as críticas e as sugestões recebidas; e (Incluído pelo Decreto nº 11.243, de 2022) Vigência"
+    },
+    {
+      "tipo": "alinea",
+      "artigo": "19",
+      "texto": "b) os nomes das pessoas, naturais ou jurídicas, que enviaram as manifestações; (Incluído pelo Decreto nº 11.243, de 2022) Vigência"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "19",
+      "texto": "II - no prazo de trinta dias, contado da data da deliberação final quanto à regulação pela autoridade máxima do órgão ou da entidade: (Incluído pelo Decreto nº 11.243, de 2022) Vigência"
+    },
+    {
+      "tipo": "alinea",
+      "artigo": "19",
+      "texto": "a) o posicionamento do órgão ou da entidade sobre as críticas ou as sugestões apresentadas durante o processo de consulta pública; e (Incluído pelo Decreto nº 11.243, de 2022) Vigência"
+    },
+    {
+      "tipo": "alinea",
+      "artigo": "19",
+      "texto": "b) as alterações relevantes feitas no ato normativo desde a sua disponibilização para consulta pública e os fundamentos para as referidas alterações. (Incluído pelo Decreto nº 11.243, de 2022) Vigência"
+    },
+    {
+      "tipo": "paragrafo",
+      "artigo": "19",
+      "texto": "Parágrafo único. O órgão ou entidade não está obrigado a comentar ou considerar individualmente as informações e manifestações recebidas e poderá agrupá-las por conexão ou eliminar as repetitivas e as de conteúdo não conexo ou irrelevante para a matéria em análise."
+    },
+    {
+      "tipo": "artigo",
+      "artigo": "20",
+      "texto": "Art. 20. A competência de que trata o § 7º do art. 9º da Lei nº 13.848, de 2019 , será exercida pela Secretaria de Advocacia da Concorrência e Competitividade da Secretaria Especial de Produtividade, Emprego e Competitividade do Ministério da Economia."
+    },
+    {
+      "tipo": "paragrafo",
+      "artigo": "20",
+      "texto": "Parágrafo único. O disposto no caput não se aplica à competência da Secretaria de Avaliação, Planejamento, Energia e Loteria da Secretaria Especial de Fazenda do Ministério da Economia quando se tratar do setor de energia."
+    },
+    {
+      "tipo": "artigo",
+      "artigo": "21",
+      "texto": "Art. 21. A inobservância ao disposto neste Decreto não constitui escusa válida para o descumprimento da norma editada e nem acarreta a invalidade da norma editada."
+    },
+    {
+      "tipo": "artigo",
+      "artigo": "22",
+      "texto": "Art. 22. A obrigatoriedade de elaboração de AIR não se aplica às propostas de ato normativo que, na data de produção de efeitos deste Decreto, já tenham sido submetidas à consulta pública ou a outro mecanismo de participação social."
+    },
+    {
+      "tipo": "artigo",
+      "artigo": "23",
+      "texto": "Art. 23. Os órgãos e as entidades divulgarão em seu sítio eletrônico, até 14 de outubro de 2022, agenda de ARR a ser concluída até 31 de dezembro de 2022, acompanhada da relação de atos normativos a serem submetidos à ARR, da justificativa para a sua escolha e do cronograma para a elaboração das avaliações."
+    },
+    {
+      "tipo": "artigo",
+      "artigo": "24",
+      "texto": "Art. 24. Este Decreto entra em vigor na data de sua publicação e produz efeitos em:"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "24",
+      "texto": "I - 15 de abril de 2021, para:"
+    },
+    {
+      "tipo": "alinea",
+      "artigo": "24",
+      "texto": "a) o Ministério da Economia;"
+    },
+    {
+      "tipo": "alinea",
+      "artigo": "24",
+      "texto": "b) as agências reguladoras de que trata a Lei nº 13.848, de 2019 ; e"
+    },
+    {
+      "tipo": "alinea",
+      "artigo": "24",
+      "texto": "c) o Instituto Nacional de Metrologia, Qualidade e Tecnologia - Inmetro; e"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "24",
+      "texto": "II - 14 de outubro de 2021, para os demais órgãos e entidades da administração pública federal direta, autárquica e fundacional."
+    },
+    {
+      "tipo": "texto",
+      "artigo": "24",
+      "texto": "Brasília, 30 de junho de 2020; 199º da Independência e 132º da República."
+    },
+    {
+      "tipo": "texto",
+      "artigo": "24",
+      "texto": "JAIR MESSIAS BOLSONARO Paulo Guedes"
+    },
+    {
+      "tipo": "texto",
+      "artigo": "24",
+      "texto": "Este texto não substitui o publicado no DOU de 1º.7.2020."
+    }
+  ]
+}

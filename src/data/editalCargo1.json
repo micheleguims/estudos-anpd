@@ -1,0 +1,1409 @@
+{
+  "concurso": {
+    "orgao": "ANPD — Agência Nacional de Proteção de Dados",
+    "edital": "Edital nº 1 – ANPD, de 18 de dezembro de 2026",
+    "publicacao": "2026-12-21",
+    "banca": "Cebraspe",
+    "cargo": "Cargo 1: Especialista em Regulação de Proteção de Dados – Formação: Dados e Regulação",
+    "vagasImediatas": 10,
+    "vagasTotaisConcurso": 50,
+    "requisito": "Diploma de conclusão de curso de nível superior em qualquer área de formação",
+    "cronograma": {
+      "inscricaoInicio": "2026-12-28",
+      "inscricaoFim": "2027-01-25",
+      "dataProva": "2027-04-18"
+    },
+    "provaObjetiva": {
+      "modelo": "Certo / Errado (1 errada anula 1 certa; em branco = 0)",
+      "itensBasicos": 50,
+      "itensEspecificos": 70,
+      "totalItens": 120,
+      "minimoBasicos": 10,
+      "minimoEspecificos": 21,
+      "minimoTotal": 36
+    },
+    "provaDiscursiva": {
+      "redacaoBasicos": "1 redação de até 20 linhas (Conhecimentos Básicos)",
+      "situacaoEspecificos": "1 situação-problema de até 20 linhas (Conhecimentos Específicos — Cargo 1)"
+    },
+    "demaisEtapas": [
+      "Avaliação de títulos",
+      "Curso de Formação em Brasília/DF"
+    ],
+    "pdfOficialUrl": "https://cdn.cebraspe.org.br/concursos/anpd_26/arquivos/377D9A2E4AD60C674546E6DD5AA50A1989AFE4FCADDB7868CEB38F4B39233F02.pdf",
+    "extraidoEm": "2026-12-28T15:17:16.714Z"
+  },
+  "habilidades": "Os itens das provas poderão avaliar habilidades que vão além do mero conhecimento memorizado, abrangendo compreensão, aplicação, análise, síntese e avaliação, com o intuito de valorizar a capacidade de raciocínio.",
+  "disciplinas": [
+    {
+      "id": "portugues",
+      "bloco": "basicos",
+      "nome": "Língua Portuguesa",
+      "nomeCurto": "Português",
+      "cor": "#2563eb",
+      "pesoSugerido": 3,
+      "legislacoes": [],
+      "textoOriginal": "1 Compreensão e interpretação de textos de gêneros variados. 2 Reconhecimento de tipos e gêneros textuais. 3 Domínio da ortografia oficial. 4 Domínio dos mecanismos de coesão textual. 4.1 Emprego de elementos de referenciação, substituição e repetição, de conectores e de outros elementos de sequenciação textual. 4.2 Emprego de tempos e modos verbais. 5 Domínio da estrutura morfossintática do período. 5.1 Emprego das classes de palavras. 5.2 Relações de coordenação entre orações e entre termos da oração. 5.3 Relações de subordinação entre orações e entre termos da oração. 5.4 Emprego dos sinais de pontuação. 5.5 Concordância verbal e nominal. 5.6 Regência verbal e nominal. 5.7 Emprego do sinal indicativo de crase. 5.8 Colocação dos pronomes átonos. 6 Reescrita de frases e parágrafos do texto. 6.1 Significação das palavras. 6.2 Substituição de palavras ou de trechos de texto. 6.3 Reorganização da estrutura de orações e de períodos do texto. 6.4 Reescrita de textos de diferentes gêneros e níveis de formalidade. 7 Correspondência oficial (conforme Manual de Redação da Presidência da República). 7.1 Aspectos gerais da redação oficial. 7.2 Finalidade dos expedientes oficiais. 7.3 Adequação da linguagem ao tipo de documento. 7.4 Adequação do formato do texto ao gênero.",
+      "topicos": [
+        {
+          "id": "portugues-1",
+          "numero": "1",
+          "titulo": "Compreensão e interpretação de textos de gêneros variados.",
+          "subtopicos": []
+        },
+        {
+          "id": "portugues-2",
+          "numero": "2",
+          "titulo": "Reconhecimento de tipos e gêneros textuais.",
+          "subtopicos": []
+        },
+        {
+          "id": "portugues-3",
+          "numero": "3",
+          "titulo": "Domínio da ortografia oficial.",
+          "subtopicos": []
+        },
+        {
+          "id": "portugues-4",
+          "numero": "4",
+          "titulo": "Domínio dos mecanismos de coesão textual.",
+          "subtopicos": [
+            {
+              "id": "portugues-4-1",
+              "numero": "4.1",
+              "titulo": "Emprego de elementos de referenciação, substituição e repetição, de conectores e de outros elementos de sequenciação textual."
+            },
+            {
+              "id": "portugues-4-2",
+              "numero": "4.2",
+              "titulo": "Emprego de tempos e modos verbais."
+            }
+          ]
+        },
+        {
+          "id": "portugues-5",
+          "numero": "5",
+          "titulo": "Domínio da estrutura morfossintática do período.",
+          "subtopicos": [
+            {
+              "id": "portugues-5-1",
+              "numero": "5.1",
+              "titulo": "Emprego das classes de palavras."
+            },
+            {
+              "id": "portugues-5-2",
+              "numero": "5.2",
+              "titulo": "Relações de coordenação entre orações e entre termos da oração."
+            },
+            {
+              "id": "portugues-5-3",
+              "numero": "5.3",
+              "titulo": "Relações de subordinação entre orações e entre termos da oração."
+            },
+            {
+              "id": "portugues-5-4",
+              "numero": "5.4",
+              "titulo": "Emprego dos sinais de pontuação."
+            },
+            {
+              "id": "portugues-5-5",
+              "numero": "5.5",
+              "titulo": "Concordância verbal e nominal."
+            },
+            {
+              "id": "portugues-5-6",
+              "numero": "5.6",
+              "titulo": "Regência verbal e nominal."
+            },
+            {
+              "id": "portugues-5-7",
+              "numero": "5.7",
+              "titulo": "Emprego do sinal indicativo de crase."
+            },
+            {
+              "id": "portugues-5-8",
+              "numero": "5.8",
+              "titulo": "Colocação dos pronomes átonos."
+            }
+          ]
+        },
+        {
+          "id": "portugues-6",
+          "numero": "6",
+          "titulo": "Reescrita de frases e parágrafos do texto.",
+          "subtopicos": [
+            {
+              "id": "portugues-6-1",
+              "numero": "6.1",
+              "titulo": "Significação das palavras."
+            },
+            {
+              "id": "portugues-6-2",
+              "numero": "6.2",
+              "titulo": "Substituição de palavras ou de trechos de texto."
+            },
+            {
+              "id": "portugues-6-3",
+              "numero": "6.3",
+              "titulo": "Reorganização da estrutura de orações e de períodos do texto."
+            },
+            {
+              "id": "portugues-6-4",
+              "numero": "6.4",
+              "titulo": "Reescrita de textos de diferentes gêneros e níveis de formalidade."
+            }
+          ]
+        },
+        {
+          "id": "portugues-7",
+          "numero": "7",
+          "titulo": "Correspondência oficial (conforme Manual de Redação da Presidência da República).",
+          "subtopicos": [
+            {
+              "id": "portugues-7-1",
+              "numero": "7.1",
+              "titulo": "Aspectos gerais da redação oficial."
+            },
+            {
+              "id": "portugues-7-2",
+              "numero": "7.2",
+              "titulo": "Finalidade dos expedientes oficiais."
+            },
+            {
+              "id": "portugues-7-3",
+              "numero": "7.3",
+              "titulo": "Adequação da linguagem ao tipo de documento."
+            },
+            {
+              "id": "portugues-7-4",
+              "numero": "7.4",
+              "titulo": "Adequação do formato do texto ao gênero."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "etica",
+      "bloco": "basicos",
+      "nome": "Ética Pública e Responsabilidade Profissional",
+      "nomeCurto": "Ética Pública",
+      "cor": "#0d9488",
+      "pesoSugerido": 1,
+      "legislacoes": [
+        "dec-1171",
+        "lei-8112",
+        "lei-12813",
+        "lei-9784"
+      ],
+      "textoOriginal": "1 Decreto 1.171/1994: Fundamentos da ética pública. 1.1 Interesse público, dignidade, justiça e responsabilidade; relações entre deveres, consequências e virtudes profissionais; conflitos entre valores em decisões públicas. 2 Lei 8.112/1990: Deveres profissionais. 2.1 Imparcialidade, probidade, diligência e respeito; autonomia técnica e responsabilidade; limites da obediência hierárquica; uso adequado de informação e recursos públicos. 3 Conflitos de interesses e imparcialidade. 3.1 Identificação de interesses privados em conflito com a função pública e medidas de prevenção, consulta e encaminhamento, nos termos dos arts. 3º a 5º, 8º e 10 da Lei nº 12.813/2013.3.2 Impedimento e suspeição no processo administrativo federal, nos termos dos arts. 18 a 21 da Lei nº 9.784/1999; comunicação e abstenção quando exigidas.",
+      "topicos": [
+        {
+          "id": "etica-1",
+          "numero": "1",
+          "titulo": "Decreto 1.171/1994: Fundamentos da ética pública.",
+          "subtopicos": [
+            {
+              "id": "etica-1-1",
+              "numero": "1.1",
+              "titulo": "Interesse público, dignidade, justiça e responsabilidade; relações entre deveres, consequências e virtudes profissionais; conflitos entre valores em decisões públicas."
+            }
+          ]
+        },
+        {
+          "id": "etica-2",
+          "numero": "2",
+          "titulo": "Lei 8.112/1990: Deveres profissionais.",
+          "subtopicos": [
+            {
+              "id": "etica-2-1",
+              "numero": "2.1",
+              "titulo": "Imparcialidade, probidade, diligência e respeito; autonomia técnica e responsabilidade; limites da obediência hierárquica; uso adequado de informação e recursos públicos."
+            }
+          ]
+        },
+        {
+          "id": "etica-3",
+          "numero": "3",
+          "titulo": "Conflitos de interesses e imparcialidade.",
+          "subtopicos": [
+            {
+              "id": "etica-3-1",
+              "numero": "3.1",
+              "titulo": "Identificação de interesses privados em conflito com a função pública e medidas de prevenção, consulta e encaminhamento, nos termos dos arts. 3º a 5º, 8º e 10 da Lei nº 12.813/2013."
+            },
+            {
+              "id": "etica-3-2",
+              "numero": "3.2",
+              "titulo": "Impedimento e suspeição no processo administrativo federal, nos termos dos arts. 18 a 21 da Lei nº 9.784/1999; comunicação e abstenção quando exigidas."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nocoes-regulacao",
+      "bloco": "basicos",
+      "nome": "Noções de Regulação e Agências Reguladoras",
+      "nomeCurto": "Noções de Regulação",
+      "cor": "#7c3aed",
+      "pesoSugerido": 2,
+      "legislacoes": [
+        "lei-13848",
+        "lindb",
+        "lei-13874"
+      ],
+      "textoOriginal": "1 O papel regulador do Estado. 1.1 pressupostos, objetivos e instrumentos. 1.2 conceitos básicos: regulação econômica e social; externalidades, bens públicos e bens comuns, assimetria de informação (seleção adversa e perigo moral); falhas de mercado (barreiras de entrada). 1.3 Estado e regulação; falhas de governo; conceitos de regulação, desregulação e re-regulação. 2 Lei nº 13.848/2019 (Lei das Agências Reguladoras). 3 Governança regulatória. 4 Intervenções e estratégias regulatórias. 5 Agenda Regulatória e o processo de participação e controle social. 6 Ferramentas de planejamento regulatório. 7 Monitoramento e revisões da Agenda Regulatória. 8 Métodos de avaliação de resultado regulatório. 9 Regulação Responsiva. 10 Agências Reguladoras: Histórico, conceito, características e controle. 11 Entidades reguladoras federais no Brasil. 11.1 Estrutura jurídica e funções. 11.2 Autonomia administrativa e poder normativo. 12 Transformação digital e regulação. 12.1 Uso de dados, tecnologias digitais e inteligência artificial na atuação regulatória e fiscalizatória. 12.2 Limitações, riscos e problemas associados ao uso de novas tecnologias no setor público. 13 LINDB (Decreto-Lei nº 4.657/1942, arts. 20 a 30). 14 Lei nº 13.874/2019 (Lei da Liberdade Econômica).",
+      "topicos": [
+        {
+          "id": "nocoes-regulacao-1",
+          "numero": "1",
+          "titulo": "O papel regulador do Estado.",
+          "subtopicos": [
+            {
+              "id": "nocoes-regulacao-1-1",
+              "numero": "1.1",
+              "titulo": "pressupostos, objetivos e instrumentos."
+            },
+            {
+              "id": "nocoes-regulacao-1-2",
+              "numero": "1.2",
+              "titulo": "conceitos básicos: regulação econômica e social; externalidades, bens públicos e bens comuns, assimetria de informação (seleção adversa e perigo moral); falhas de mercado (barreiras de entrada)."
+            },
+            {
+              "id": "nocoes-regulacao-1-3",
+              "numero": "1.3",
+              "titulo": "Estado e regulação; falhas de governo; conceitos de regulação, desregulação e re-regulação."
+            }
+          ]
+        },
+        {
+          "id": "nocoes-regulacao-2",
+          "numero": "2",
+          "titulo": "Lei nº 13.848/2019 (Lei das Agências Reguladoras).",
+          "subtopicos": []
+        },
+        {
+          "id": "nocoes-regulacao-3",
+          "numero": "3",
+          "titulo": "Governança regulatória.",
+          "subtopicos": []
+        },
+        {
+          "id": "nocoes-regulacao-4",
+          "numero": "4",
+          "titulo": "Intervenções e estratégias regulatórias.",
+          "subtopicos": []
+        },
+        {
+          "id": "nocoes-regulacao-5",
+          "numero": "5",
+          "titulo": "Agenda Regulatória e o processo de participação e controle social.",
+          "subtopicos": []
+        },
+        {
+          "id": "nocoes-regulacao-6",
+          "numero": "6",
+          "titulo": "Ferramentas de planejamento regulatório.",
+          "subtopicos": []
+        },
+        {
+          "id": "nocoes-regulacao-7",
+          "numero": "7",
+          "titulo": "Monitoramento e revisões da Agenda Regulatória.",
+          "subtopicos": []
+        },
+        {
+          "id": "nocoes-regulacao-8",
+          "numero": "8",
+          "titulo": "Métodos de avaliação de resultado regulatório.",
+          "subtopicos": []
+        },
+        {
+          "id": "nocoes-regulacao-9",
+          "numero": "9",
+          "titulo": "Regulação Responsiva.",
+          "subtopicos": []
+        },
+        {
+          "id": "nocoes-regulacao-10",
+          "numero": "10",
+          "titulo": "Agências Reguladoras: Histórico, conceito, características e controle.",
+          "subtopicos": []
+        },
+        {
+          "id": "nocoes-regulacao-11",
+          "numero": "11",
+          "titulo": "Entidades reguladoras federais no Brasil.",
+          "subtopicos": [
+            {
+              "id": "nocoes-regulacao-11-1",
+              "numero": "11.1",
+              "titulo": "Estrutura jurídica e funções."
+            },
+            {
+              "id": "nocoes-regulacao-11-2",
+              "numero": "11.2",
+              "titulo": "Autonomia administrativa e poder normativo."
+            }
+          ]
+        },
+        {
+          "id": "nocoes-regulacao-12",
+          "numero": "12",
+          "titulo": "Transformação digital e regulação.",
+          "subtopicos": [
+            {
+              "id": "nocoes-regulacao-12-1",
+              "numero": "12.1",
+              "titulo": "Uso de dados, tecnologias digitais e inteligência artificial na atuação regulatória e fiscalizatória."
+            },
+            {
+              "id": "nocoes-regulacao-12-2",
+              "numero": "12.2",
+              "titulo": "Limitações, riscos e problemas associados ao uso de novas tecnologias no setor público."
+            }
+          ]
+        },
+        {
+          "id": "nocoes-regulacao-13",
+          "numero": "13",
+          "titulo": "LINDB (Decreto-Lei nº 4.657/1942, arts. 20 a 30).",
+          "subtopicos": []
+        },
+        {
+          "id": "nocoes-regulacao-14",
+          "numero": "14",
+          "titulo": "Lei nº 13.874/2019 (Lei da Liberdade Econômica).",
+          "subtopicos": []
+        }
+      ]
+    },
+    {
+      "id": "direito-adm",
+      "bloco": "basicos",
+      "nome": "Noções de Direito Administrativo",
+      "nomeCurto": "Dir. Administrativo",
+      "cor": "#b45309",
+      "pesoSugerido": 2,
+      "legislacoes": [
+        "lei-8112",
+        "lei-8429",
+        "lei-9784",
+        "lai",
+        "dec-7724",
+        "dec-7845",
+        "lei-9986"
+      ],
+      "textoOriginal": "1 Conceito e fontes do direito administrativo. 1.1 Regime jurídico administrativo: princípios do direito administrativo. 1.2 Princípios da administração pública. 2 Ato administrativo. 2.1 Conceito, requisitos, atributos, classificação e espécies. 2.2 Extinção do ato administrativo: cassação, anulação, revogação e convalidação. 2.3 Decadência administrativa. 3 Agentes públicos. 3.1 Lei nº 8.112/1990.3.2 Disposições constitucionais aplicáveis. 4 Poderes da administração pública. 4.1 Hierárquico, disciplinar, regulamentar e de polícia. 4.2 Uso e abuso do poder. 5 Regime jurídico-administrativo. 5.1 Conceito. 5.2 Princípios expressos e implícitos da administração pública. 6 Organização administrativa. 6.1 Centralização, descentralização, concentração e desconcentração. 6.2 Administração direta e indireta. 6.3 Autarquias, fundações, empresas públicas e sociedades de economia mista. 7 Controle da administração pública. 7.1 Controle exercido pela administração pública. 7.2 Controle judicial. 7.3 Controle legislativo. 7.4 Improbidade administrativa: Lei nº 8.429/1992 e suas alterações. 8 Processo administrativo. 8.1 Lei nº 9.784/1999 e suas alterações. 9 Competência administrativa. 9.1 Conceito e exercício da competência. 9.2 Delegação e avocação. 10 Lei de Acesso à Informação - Lei nº 12.527, de 18 de novembro de 2011, e suas alterações; Decreto nº 7.724/2012 e alterações; Decreto nº 7.845/2012 e alterações. 11 Lei nº 9.986/2000.11.1 Requisitos para investidura dos dirigentes, mandatos não coincidentes, vedações, perda do mandato e período de quarentena.",
+      "topicos": [
+        {
+          "id": "direito-adm-1",
+          "numero": "1",
+          "titulo": "Conceito e fontes do direito administrativo.",
+          "subtopicos": [
+            {
+              "id": "direito-adm-1-1",
+              "numero": "1.1",
+              "titulo": "Regime jurídico administrativo: princípios do direito administrativo."
+            },
+            {
+              "id": "direito-adm-1-2",
+              "numero": "1.2",
+              "titulo": "Princípios da administração pública."
+            }
+          ]
+        },
+        {
+          "id": "direito-adm-2",
+          "numero": "2",
+          "titulo": "Ato administrativo.",
+          "subtopicos": [
+            {
+              "id": "direito-adm-2-1",
+              "numero": "2.1",
+              "titulo": "Conceito, requisitos, atributos, classificação e espécies."
+            },
+            {
+              "id": "direito-adm-2-2",
+              "numero": "2.2",
+              "titulo": "Extinção do ato administrativo: cassação, anulação, revogação e convalidação."
+            },
+            {
+              "id": "direito-adm-2-3",
+              "numero": "2.3",
+              "titulo": "Decadência administrativa."
+            }
+          ]
+        },
+        {
+          "id": "direito-adm-3",
+          "numero": "3",
+          "titulo": "Agentes públicos.",
+          "subtopicos": [
+            {
+              "id": "direito-adm-3-1",
+              "numero": "3.1",
+              "titulo": "Lei nº 8.112/1990."
+            },
+            {
+              "id": "direito-adm-3-2",
+              "numero": "3.2",
+              "titulo": "Disposições constitucionais aplicáveis."
+            }
+          ]
+        },
+        {
+          "id": "direito-adm-4",
+          "numero": "4",
+          "titulo": "Poderes da administração pública.",
+          "subtopicos": [
+            {
+              "id": "direito-adm-4-1",
+              "numero": "4.1",
+              "titulo": "Hierárquico, disciplinar, regulamentar e de polícia."
+            },
+            {
+              "id": "direito-adm-4-2",
+              "numero": "4.2",
+              "titulo": "Uso e abuso do poder."
+            }
+          ]
+        },
+        {
+          "id": "direito-adm-5",
+          "numero": "5",
+          "titulo": "Regime jurídico-administrativo.",
+          "subtopicos": [
+            {
+              "id": "direito-adm-5-1",
+              "numero": "5.1",
+              "titulo": "Conceito."
+            },
+            {
+              "id": "direito-adm-5-2",
+              "numero": "5.2",
+              "titulo": "Princípios expressos e implícitos da administração pública."
+            }
+          ]
+        },
+        {
+          "id": "direito-adm-6",
+          "numero": "6",
+          "titulo": "Organização administrativa.",
+          "subtopicos": [
+            {
+              "id": "direito-adm-6-1",
+              "numero": "6.1",
+              "titulo": "Centralização, descentralização, concentração e desconcentração."
+            },
+            {
+              "id": "direito-adm-6-2",
+              "numero": "6.2",
+              "titulo": "Administração direta e indireta."
+            },
+            {
+              "id": "direito-adm-6-3",
+              "numero": "6.3",
+              "titulo": "Autarquias, fundações, empresas públicas e sociedades de economia mista."
+            }
+          ]
+        },
+        {
+          "id": "direito-adm-7",
+          "numero": "7",
+          "titulo": "Controle da administração pública.",
+          "subtopicos": [
+            {
+              "id": "direito-adm-7-1",
+              "numero": "7.1",
+              "titulo": "Controle exercido pela administração pública."
+            },
+            {
+              "id": "direito-adm-7-2",
+              "numero": "7.2",
+              "titulo": "Controle judicial."
+            },
+            {
+              "id": "direito-adm-7-3",
+              "numero": "7.3",
+              "titulo": "Controle legislativo."
+            },
+            {
+              "id": "direito-adm-7-4",
+              "numero": "7.4",
+              "titulo": "Improbidade administrativa: Lei nº 8.429/1992 e suas alterações."
+            }
+          ]
+        },
+        {
+          "id": "direito-adm-8",
+          "numero": "8",
+          "titulo": "Processo administrativo.",
+          "subtopicos": [
+            {
+              "id": "direito-adm-8-1",
+              "numero": "8.1",
+              "titulo": "Lei nº 9.784/1999 e suas alterações."
+            }
+          ]
+        },
+        {
+          "id": "direito-adm-9",
+          "numero": "9",
+          "titulo": "Competência administrativa.",
+          "subtopicos": [
+            {
+              "id": "direito-adm-9-1",
+              "numero": "9.1",
+              "titulo": "Conceito e exercício da competência."
+            },
+            {
+              "id": "direito-adm-9-2",
+              "numero": "9.2",
+              "titulo": "Delegação e avocação."
+            }
+          ]
+        },
+        {
+          "id": "direito-adm-10",
+          "numero": "10",
+          "titulo": "Lei de Acesso à Informação - Lei nº 12.527, de 18 de novembro de 2011, e suas alterações; Decreto nº 7.724/2012 e alterações; Decreto nº 7.845/2012 e alterações.",
+          "subtopicos": []
+        },
+        {
+          "id": "direito-adm-11",
+          "numero": "11",
+          "titulo": "Lei nº 9.986/2000.",
+          "subtopicos": [
+            {
+              "id": "direito-adm-11-1",
+              "numero": "11.1",
+              "titulo": "Requisitos para investidura dos dirigentes, mandatos não coincidentes, vedações, perda do mandato e período de quarentena."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "protecao-dados",
+      "bloco": "basicos",
+      "nome": "Noções de Proteção de Dados Pessoais, Proteção de Crianças e Adolescentes no Ambiente Digital e Obrigações das Plataformas Digitais",
+      "nomeCurto": "LGPD, ECA Digital e MCI",
+      "cor": "#059669",
+      "pesoSugerido": 4,
+      "legislacoes": [
+        "lgpd",
+        "res-anpd-18",
+        "eca-digital",
+        "dec-12880",
+        "mci",
+        "dec-12975",
+        "dec-12976",
+        "res-anpd-36"
+      ],
+      "textoOriginal": "1 Direitos fundamentais e ambiente digital. 1.1 Privacidade e proteção de dados pessoais. 1.2 Proteção de dados pessoais como direito fundamental. 2 Lei Geral de Proteção de Dados Pessoais (Lei nº 13.709/2018 e alterações). 2.1 Conceitos fundamentais, âmbito de aplicação e hipóteses de não aplicação. 2.2 Dados pessoais, dados pessoais sensíveis, dados anonimizados e pseudonimização. 2.3 Princípios da proteção de dados pessoais. 2.4 Hipóteses legais para o tratamento de dados pessoais. 2.5 Direitos dos titulares. 2.6 Agentes de tratamento e suas responsabilidades. 2.7 Encarregado pelo tratamento de dados pessoais. 2.8. Resolução CD/ANPD nº 18, de 16 de julho de 2024.2.9 Segurança, boas práticas e comunicação de incidentes de segurança. 2.10 Noções de transferência internacional de dados pessoais. 2.11 Noções de fiscalização e sanções administrativas. 2.12 Proteção de dados pessoais no setor público. 3 Proteção de crianças e adolescentes em ambientes Digitais – Lei nº 15.211/2025 (e alterações) e Decreto nº 12.880/2026.3.1 Doutrina da proteção integral. 3.2 Princípio do melhor interesse da criança e do adolescente. 3.3 Direitos de crianças e adolescentes no ambiente digital. 3.4 Tratamento de dados pessoais de crianças e adolescentes. 3.5 Âmbito de aplicação e conceitos: produtos e serviços direcionados a crianças e adolescentes ou de acesso provável por eles; perfilamento; caixas de recompensa; lojas de aplicações. 3.6 Deveres de prevenção: configurações padrão mais protetivas, gestão de riscos e uso compulsivo. 3.7 Mecanismos de aferição de idade. 3.8 Supervisão parental. 3.9 Jogos eletrônicos, publicidade digital e redes sociais. 3.10 Prevenção de violações graves, canais de notificação e remoção de conteúdo. 3.11 Transparência e prestação de contas. 3.12 Governança e sanções. 4 Marco Civil da Internet (Lei nº 12.965/2014), Decreto nº 12.975/2026 e Decreto nº 12.976/2026.4.1. Competências da ANPD na implementação do Marco Civil da Internet; proteção de mulheres no ambiente digital; regulação de plataformas digitais. 4.2 Regime de responsabilidade dos provedores de aplicação por conteúdo gerado por terceiros e interpretação do Supremo Tribunal Federal. 4.3 Obrigações de transparência, prestação de contas, canais de denúncia e gestão de riscos sistêmicos dos provedores. 5 Agência Nacional de Proteção de Dados. 5.1 Competências e atribuições institucionais. 5.2 Atuação regulatória e fiscalizatória em matéria de proteção de dados pessoais, de proteção de crianças e adolescentes no ambiente digital e de obrigações de plataformas digitais. 5.3 Regimento interno da ANPD (Resolução CD/ANPD nº 36/2026).",
+      "topicos": [
+        {
+          "id": "protecao-dados-1",
+          "numero": "1",
+          "titulo": "Direitos fundamentais e ambiente digital.",
+          "subtopicos": [
+            {
+              "id": "protecao-dados-1-1",
+              "numero": "1.1",
+              "titulo": "Privacidade e proteção de dados pessoais."
+            },
+            {
+              "id": "protecao-dados-1-2",
+              "numero": "1.2",
+              "titulo": "Proteção de dados pessoais como direito fundamental."
+            }
+          ]
+        },
+        {
+          "id": "protecao-dados-2",
+          "numero": "2",
+          "titulo": "Lei Geral de Proteção de Dados Pessoais (Lei nº 13.709/2018 e alterações).",
+          "subtopicos": [
+            {
+              "id": "protecao-dados-2-1",
+              "numero": "2.1",
+              "titulo": "Conceitos fundamentais, âmbito de aplicação e hipóteses de não aplicação."
+            },
+            {
+              "id": "protecao-dados-2-2",
+              "numero": "2.2",
+              "titulo": "Dados pessoais, dados pessoais sensíveis, dados anonimizados e pseudonimização."
+            },
+            {
+              "id": "protecao-dados-2-3",
+              "numero": "2.3",
+              "titulo": "Princípios da proteção de dados pessoais."
+            },
+            {
+              "id": "protecao-dados-2-4",
+              "numero": "2.4",
+              "titulo": "Hipóteses legais para o tratamento de dados pessoais."
+            },
+            {
+              "id": "protecao-dados-2-5",
+              "numero": "2.5",
+              "titulo": "Direitos dos titulares."
+            },
+            {
+              "id": "protecao-dados-2-6",
+              "numero": "2.6",
+              "titulo": "Agentes de tratamento e suas responsabilidades."
+            },
+            {
+              "id": "protecao-dados-2-7",
+              "numero": "2.7",
+              "titulo": "Encarregado pelo tratamento de dados pessoais."
+            },
+            {
+              "id": "protecao-dados-2-8",
+              "numero": "2.8",
+              "titulo": "Resolução CD/ANPD nº 18, de 16 de julho de 2024."
+            },
+            {
+              "id": "protecao-dados-2-9",
+              "numero": "2.9",
+              "titulo": "Segurança, boas práticas e comunicação de incidentes de segurança."
+            },
+            {
+              "id": "protecao-dados-2-10",
+              "numero": "2.10",
+              "titulo": "Noções de transferência internacional de dados pessoais."
+            },
+            {
+              "id": "protecao-dados-2-11",
+              "numero": "2.11",
+              "titulo": "Noções de fiscalização e sanções administrativas."
+            },
+            {
+              "id": "protecao-dados-2-12",
+              "numero": "2.12",
+              "titulo": "Proteção de dados pessoais no setor público."
+            }
+          ]
+        },
+        {
+          "id": "protecao-dados-3",
+          "numero": "3",
+          "titulo": "Proteção de crianças e adolescentes em ambientes Digitais – Lei nº 15.211/2025 (e alterações) e Decreto nº 12.880/2026.",
+          "subtopicos": [
+            {
+              "id": "protecao-dados-3-1",
+              "numero": "3.1",
+              "titulo": "Doutrina da proteção integral."
+            },
+            {
+              "id": "protecao-dados-3-2",
+              "numero": "3.2",
+              "titulo": "Princípio do melhor interesse da criança e do adolescente."
+            },
+            {
+              "id": "protecao-dados-3-3",
+              "numero": "3.3",
+              "titulo": "Direitos de crianças e adolescentes no ambiente digital."
+            },
+            {
+              "id": "protecao-dados-3-4",
+              "numero": "3.4",
+              "titulo": "Tratamento de dados pessoais de crianças e adolescentes."
+            },
+            {
+              "id": "protecao-dados-3-5",
+              "numero": "3.5",
+              "titulo": "Âmbito de aplicação e conceitos: produtos e serviços direcionados a crianças e adolescentes ou de acesso provável por eles; perfilamento; caixas de recompensa; lojas de aplicações."
+            },
+            {
+              "id": "protecao-dados-3-6",
+              "numero": "3.6",
+              "titulo": "Deveres de prevenção: configurações padrão mais protetivas, gestão de riscos e uso compulsivo."
+            },
+            {
+              "id": "protecao-dados-3-7",
+              "numero": "3.7",
+              "titulo": "Mecanismos de aferição de idade."
+            },
+            {
+              "id": "protecao-dados-3-8",
+              "numero": "3.8",
+              "titulo": "Supervisão parental."
+            },
+            {
+              "id": "protecao-dados-3-9",
+              "numero": "3.9",
+              "titulo": "Jogos eletrônicos, publicidade digital e redes sociais."
+            },
+            {
+              "id": "protecao-dados-3-10",
+              "numero": "3.10",
+              "titulo": "Prevenção de violações graves, canais de notificação e remoção de conteúdo."
+            },
+            {
+              "id": "protecao-dados-3-11",
+              "numero": "3.11",
+              "titulo": "Transparência e prestação de contas."
+            },
+            {
+              "id": "protecao-dados-3-12",
+              "numero": "3.12",
+              "titulo": "Governança e sanções."
+            }
+          ]
+        },
+        {
+          "id": "protecao-dados-4",
+          "numero": "4",
+          "titulo": "Marco Civil da Internet (Lei nº 12.965/2014), Decreto nº 12.975/2026 e Decreto nº 12.976/2026.",
+          "subtopicos": [
+            {
+              "id": "protecao-dados-4-1",
+              "numero": "4.1",
+              "titulo": "Competências da ANPD na implementação do Marco Civil da Internet; proteção de mulheres no ambiente digital; regulação de plataformas digitais."
+            },
+            {
+              "id": "protecao-dados-4-2",
+              "numero": "4.2",
+              "titulo": "Regime de responsabilidade dos provedores de aplicação por conteúdo gerado por terceiros e interpretação do Supremo Tribunal Federal."
+            },
+            {
+              "id": "protecao-dados-4-3",
+              "numero": "4.3",
+              "titulo": "Obrigações de transparência, prestação de contas, canais de denúncia e gestão de riscos sistêmicos dos provedores."
+            }
+          ]
+        },
+        {
+          "id": "protecao-dados-5",
+          "numero": "5",
+          "titulo": "Agência Nacional de Proteção de Dados.",
+          "subtopicos": [
+            {
+              "id": "protecao-dados-5-1",
+              "numero": "5.1",
+              "titulo": "Competências e atribuições institucionais."
+            },
+            {
+              "id": "protecao-dados-5-2",
+              "numero": "5.2",
+              "titulo": "Atuação regulatória e fiscalizatória em matéria de proteção de dados pessoais, de proteção de crianças e adolescentes no ambiente digital e de obrigações de plataformas digitais."
+            },
+            {
+              "id": "protecao-dados-5-3",
+              "numero": "5.3",
+              "titulo": "Regimento interno da ANPD (Resolução CD/ANPD nº 36/2026)."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "estatistica-prog",
+      "bloco": "especificos",
+      "nome": "Estatística, Programação e Análise de Dados",
+      "nomeCurto": "Estatística e Python",
+      "cor": "#0284c7",
+      "pesoSugerido": 4,
+      "legislacoes": [],
+      "textoOriginal": "1 Exploração e descrição. Tipos de dados e variáveis; distribuições de frequências, medidas de posição e dispersão; exploração e visualização; comparação de grupos e períodos; identificação de padrões, anomalias e limites das fontes. 2 Probabilidade e inferência. 2.1 Probabilidade e distribuições em aplicações; amostragem, estimação, intervalos de confiança e testes de hipóteses. 2.2 Pressupostos, incerteza e erros de inferência; significância estatística e relevância prática. 3 Relações entre variáveis. 3.1 Correlação, regressão e análise de variância; pressupostos, tamanho de efeito e interpretação de resultados. 3.2 Associação, predição e causalidade; seleção, representatividade e explicações alternativas em dados administrativos. 4 Programação para análise. 4.1 Python 3: estruturas de dados, controle de fluxo, funções, módulos, arquivos e exceções; leitura, análise e depuração de rotinas de manipulação de dados; organização modular, testes e reprodutibilidade de análises. 5 Preparação e transformação. 5.1 Valores ausentes, inconsistências, duplicações, outliers e desbalanceamento; transformação, codificação, normalização e padronização; engenharia e seleção de atributos; prevenção de vazamento de informação na preparação dos dados.",
+      "topicos": [
+        {
+          "id": "estatistica-prog-1",
+          "numero": "1",
+          "titulo": "Exploração e descrição. Tipos de dados e variáveis; distribuições de frequências, medidas de posição e dispersão; exploração e visualização; comparação de grupos e períodos; identificação de padrões, anomalias e limites das fontes.",
+          "subtopicos": []
+        },
+        {
+          "id": "estatistica-prog-2",
+          "numero": "2",
+          "titulo": "Probabilidade e inferência.",
+          "subtopicos": [
+            {
+              "id": "estatistica-prog-2-1",
+              "numero": "2.1",
+              "titulo": "Probabilidade e distribuições em aplicações; amostragem, estimação, intervalos de confiança e testes de hipóteses."
+            },
+            {
+              "id": "estatistica-prog-2-2",
+              "numero": "2.2",
+              "titulo": "Pressupostos, incerteza e erros de inferência; significância estatística e relevância prática."
+            }
+          ]
+        },
+        {
+          "id": "estatistica-prog-3",
+          "numero": "3",
+          "titulo": "Relações entre variáveis.",
+          "subtopicos": [
+            {
+              "id": "estatistica-prog-3-1",
+              "numero": "3.1",
+              "titulo": "Correlação, regressão e análise de variância; pressupostos, tamanho de efeito e interpretação de resultados."
+            },
+            {
+              "id": "estatistica-prog-3-2",
+              "numero": "3.2",
+              "titulo": "Associação, predição e causalidade; seleção, representatividade e explicações alternativas em dados administrativos."
+            }
+          ]
+        },
+        {
+          "id": "estatistica-prog-4",
+          "numero": "4",
+          "titulo": "Programação para análise.",
+          "subtopicos": [
+            {
+              "id": "estatistica-prog-4-1",
+              "numero": "4.1",
+              "titulo": "Python 3: estruturas de dados, controle de fluxo, funções, módulos, arquivos e exceções; leitura, análise e depuração de rotinas de manipulação de dados; organização modular, testes e reprodutibilidade de análises."
+            }
+          ]
+        },
+        {
+          "id": "estatistica-prog-5",
+          "numero": "5",
+          "titulo": "Preparação e transformação.",
+          "subtopicos": [
+            {
+              "id": "estatistica-prog-5-1",
+              "numero": "5.1",
+              "titulo": "Valores ausentes, inconsistências, duplicações, outliers e desbalanceamento; transformação, codificação, normalização e padronização; engenharia e seleção de atributos; prevenção de vazamento de informação na preparação dos dados."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ml-ia",
+      "bloco": "especificos",
+      "nome": "Aprendizado de Máquina e Inteligência Artificial",
+      "nomeCurto": "ML e IA",
+      "cor": "#4f46e5",
+      "pesoSugerido": 4,
+      "legislacoes": [],
+      "textoOriginal": "1 Seleção e construção de modelos. 1.1 Aprendizado supervisionado e não supervisionado; noções e limites de abordagens semi-supervisionadas e por reforço. 1.2 Regressão, classificação, agrupamento, redução de dimensionalidade e detecção de anomalias; regularização, ensembles, sobreajuste e subajuste; comparação com soluções simples. 2 Validação e generalização. 2.1 Separação de treino, validação e teste. 2.2 Validação cruzada e temporal. 2.3 Vazamento de informação. 2.4 Viés e variância. 2.5 Generalização e estabilidade dos resultados. 2.6 Comparação de modelos e adequação ao uso pretendido. 3 Métricas e efeitos das decisões. 3.1 Precisão, sensibilidade, especificidade, calibração e métricas de regressão. 3.2 Custos dos falsos positivos e falsos negativos. 3.3 Desempenho por grupos, discriminação e incerteza. 3.4 Explicabilidade e interpretabilidade. 3.5 Limites do uso de escores para priorização e tomada de decisão. 4 Redes neurais. 4.1 Perceptron e redes multicamadas. 4.2 Funções de ativação e perda, otimização, retropropagação e regularização em nível conceitual e de interpretação de resultados. 4.3 Redes convolucionais, recorrentes e transformers. 4.4 Adequação ao tipo de dado, custo, limitações e alternativas. 4.5 Transferência de aprendizado e ajuste de modelos. 5 Linguagem natural e modelos generativos. 5.1 Pré-processamento e classificação de textos. 5.2 Representações vetoriais, embeddings e similaridade semântica. 5.3 Modelos de linguagem e LLMs. 5.4 Prompts, recuperação de informação para geração de respostas e ajuste de modelos. 5.5 Avaliação de respostas, fontes, alucinações e limitações. 6 Agentes e uso seguro de ferramentas. 6.1 Agentes de IA e integração com ferramentas e fontes. 6.2 Autorização, rastreabilidade e supervisão. 6.3 Proteção contra instruções maliciosas em conteúdo externo, exposição de dados e uso indevido de ferramentas. 6.4 Avaliação dos resultados e limites de autonomia.",
+      "topicos": [
+        {
+          "id": "ml-ia-1",
+          "numero": "1",
+          "titulo": "Seleção e construção de modelos.",
+          "subtopicos": [
+            {
+              "id": "ml-ia-1-1",
+              "numero": "1.1",
+              "titulo": "Aprendizado supervisionado e não supervisionado; noções e limites de abordagens semi-supervisionadas e por reforço."
+            },
+            {
+              "id": "ml-ia-1-2",
+              "numero": "1.2",
+              "titulo": "Regressão, classificação, agrupamento, redução de dimensionalidade e detecção de anomalias; regularização, ensembles, sobreajuste e subajuste; comparação com soluções simples."
+            }
+          ]
+        },
+        {
+          "id": "ml-ia-2",
+          "numero": "2",
+          "titulo": "Validação e generalização.",
+          "subtopicos": [
+            {
+              "id": "ml-ia-2-1",
+              "numero": "2.1",
+              "titulo": "Separação de treino, validação e teste."
+            },
+            {
+              "id": "ml-ia-2-2",
+              "numero": "2.2",
+              "titulo": "Validação cruzada e temporal."
+            },
+            {
+              "id": "ml-ia-2-3",
+              "numero": "2.3",
+              "titulo": "Vazamento de informação."
+            },
+            {
+              "id": "ml-ia-2-4",
+              "numero": "2.4",
+              "titulo": "Viés e variância."
+            },
+            {
+              "id": "ml-ia-2-5",
+              "numero": "2.5",
+              "titulo": "Generalização e estabilidade dos resultados."
+            },
+            {
+              "id": "ml-ia-2-6",
+              "numero": "2.6",
+              "titulo": "Comparação de modelos e adequação ao uso pretendido."
+            }
+          ]
+        },
+        {
+          "id": "ml-ia-3",
+          "numero": "3",
+          "titulo": "Métricas e efeitos das decisões.",
+          "subtopicos": [
+            {
+              "id": "ml-ia-3-1",
+              "numero": "3.1",
+              "titulo": "Precisão, sensibilidade, especificidade, calibração e métricas de regressão."
+            },
+            {
+              "id": "ml-ia-3-2",
+              "numero": "3.2",
+              "titulo": "Custos dos falsos positivos e falsos negativos."
+            },
+            {
+              "id": "ml-ia-3-3",
+              "numero": "3.3",
+              "titulo": "Desempenho por grupos, discriminação e incerteza."
+            },
+            {
+              "id": "ml-ia-3-4",
+              "numero": "3.4",
+              "titulo": "Explicabilidade e interpretabilidade."
+            },
+            {
+              "id": "ml-ia-3-5",
+              "numero": "3.5",
+              "titulo": "Limites do uso de escores para priorização e tomada de decisão."
+            }
+          ]
+        },
+        {
+          "id": "ml-ia-4",
+          "numero": "4",
+          "titulo": "Redes neurais.",
+          "subtopicos": [
+            {
+              "id": "ml-ia-4-1",
+              "numero": "4.1",
+              "titulo": "Perceptron e redes multicamadas."
+            },
+            {
+              "id": "ml-ia-4-2",
+              "numero": "4.2",
+              "titulo": "Funções de ativação e perda, otimização, retropropagação e regularização em nível conceitual e de interpretação de resultados."
+            },
+            {
+              "id": "ml-ia-4-3",
+              "numero": "4.3",
+              "titulo": "Redes convolucionais, recorrentes e transformers."
+            },
+            {
+              "id": "ml-ia-4-4",
+              "numero": "4.4",
+              "titulo": "Adequação ao tipo de dado, custo, limitações e alternativas."
+            },
+            {
+              "id": "ml-ia-4-5",
+              "numero": "4.5",
+              "titulo": "Transferência de aprendizado e ajuste de modelos."
+            }
+          ]
+        },
+        {
+          "id": "ml-ia-5",
+          "numero": "5",
+          "titulo": "Linguagem natural e modelos generativos.",
+          "subtopicos": [
+            {
+              "id": "ml-ia-5-1",
+              "numero": "5.1",
+              "titulo": "Pré-processamento e classificação de textos."
+            },
+            {
+              "id": "ml-ia-5-2",
+              "numero": "5.2",
+              "titulo": "Representações vetoriais, embeddings e similaridade semântica."
+            },
+            {
+              "id": "ml-ia-5-3",
+              "numero": "5.3",
+              "titulo": "Modelos de linguagem e LLMs."
+            },
+            {
+              "id": "ml-ia-5-4",
+              "numero": "5.4",
+              "titulo": "Prompts, recuperação de informação para geração de respostas e ajuste de modelos."
+            },
+            {
+              "id": "ml-ia-5-5",
+              "numero": "5.5",
+              "titulo": "Avaliação de respostas, fontes, alucinações e limitações."
+            }
+          ]
+        },
+        {
+          "id": "ml-ia-6",
+          "numero": "6",
+          "titulo": "Agentes e uso seguro de ferramentas.",
+          "subtopicos": [
+            {
+              "id": "ml-ia-6-1",
+              "numero": "6.1",
+              "titulo": "Agentes de IA e integração com ferramentas e fontes."
+            },
+            {
+              "id": "ml-ia-6-2",
+              "numero": "6.2",
+              "titulo": "Autorização, rastreabilidade e supervisão."
+            },
+            {
+              "id": "ml-ia-6-3",
+              "numero": "6.3",
+              "titulo": "Proteção contra instruções maliciosas em conteúdo externo, exposição de dados e uso indevido de ferramentas."
+            },
+            {
+              "id": "ml-ia-6-4",
+              "numero": "6.4",
+              "titulo": "Avaliação dos resultados e limites de autonomia."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ciencia-dados",
+      "bloco": "especificos",
+      "nome": "Ciência de Dados",
+      "nomeCurto": "Ciência de Dados",
+      "cor": "#0891b2",
+      "pesoSugerido": 4,
+      "legislacoes": [],
+      "textoOriginal": "1 Dado, informação, conhecimento e inteligência. 1.1 Dados estruturados e não estruturados. 1.2 Dados abertos. 2 Coleta, tratamento, armazenamento, integração e recuperação de dados. 3 Bancos de dados relacionais. 3.1 Conceitos e características. 3.2 Metadados, tabelas, visões, índices, chaves e relacionamentos. 4 Modelagem relacional, dimensional e multidimensional. 5 Planilhas e SQL. 6 Processo de ciência de dados. 6.1 Modelo de referência CRISP-DM. 6.2 Técnicas de pré-processamento de dados. 7 Visualização e análise exploratória de dados. 8 Mineração de dados. 8.1 Classificação. 8.2 Regras de associação. 8.3 Regressão. 8.4 Análise de agrupamentos (clusterização). 8.5 Detecção de anomalias. 8.6 Modelagem preditiva. 9 Aprendizado de máquina: fundamentos, principais algoritmos e métricas de desempenho. 10 Big Data: conceitos, premissas e aplicações; soluções de big data. 11 Business Intelligence e engenharia de dados. 11.1 Arquitetura de Inteligência de Negócio. Data Warehouse, Data Mart, Data Lake, Data Mesh. 11.2. Técnicas de modelagem dimensional e otimização de bases de dados para BI. 11.3 Tratamento e Qualidade dos dados. 11.4 Visualização e análise exploratória de dados. 11.5 Elaboração de painéis, dashboard e relatórios analíticos. 11.6 Noções de geoprocessamento. 11.7 Governança de Dados. 11.8 Conectores e integração com fontes de dados.",
+      "topicos": [
+        {
+          "id": "ciencia-dados-1",
+          "numero": "1",
+          "titulo": "Dado, informação, conhecimento e inteligência.",
+          "subtopicos": [
+            {
+              "id": "ciencia-dados-1-1",
+              "numero": "1.1",
+              "titulo": "Dados estruturados e não estruturados."
+            },
+            {
+              "id": "ciencia-dados-1-2",
+              "numero": "1.2",
+              "titulo": "Dados abertos."
+            }
+          ]
+        },
+        {
+          "id": "ciencia-dados-2",
+          "numero": "2",
+          "titulo": "Coleta, tratamento, armazenamento, integração e recuperação de dados.",
+          "subtopicos": []
+        },
+        {
+          "id": "ciencia-dados-3",
+          "numero": "3",
+          "titulo": "Bancos de dados relacionais.",
+          "subtopicos": [
+            {
+              "id": "ciencia-dados-3-1",
+              "numero": "3.1",
+              "titulo": "Conceitos e características."
+            },
+            {
+              "id": "ciencia-dados-3-2",
+              "numero": "3.2",
+              "titulo": "Metadados, tabelas, visões, índices, chaves e relacionamentos."
+            }
+          ]
+        },
+        {
+          "id": "ciencia-dados-4",
+          "numero": "4",
+          "titulo": "Modelagem relacional, dimensional e multidimensional.",
+          "subtopicos": []
+        },
+        {
+          "id": "ciencia-dados-5",
+          "numero": "5",
+          "titulo": "Planilhas e SQL.",
+          "subtopicos": []
+        },
+        {
+          "id": "ciencia-dados-6",
+          "numero": "6",
+          "titulo": "Processo de ciência de dados.",
+          "subtopicos": [
+            {
+              "id": "ciencia-dados-6-1",
+              "numero": "6.1",
+              "titulo": "Modelo de referência CRISP-DM."
+            },
+            {
+              "id": "ciencia-dados-6-2",
+              "numero": "6.2",
+              "titulo": "Técnicas de pré-processamento de dados."
+            }
+          ]
+        },
+        {
+          "id": "ciencia-dados-7",
+          "numero": "7",
+          "titulo": "Visualização e análise exploratória de dados.",
+          "subtopicos": []
+        },
+        {
+          "id": "ciencia-dados-8",
+          "numero": "8",
+          "titulo": "Mineração de dados.",
+          "subtopicos": [
+            {
+              "id": "ciencia-dados-8-1",
+              "numero": "8.1",
+              "titulo": "Classificação."
+            },
+            {
+              "id": "ciencia-dados-8-2",
+              "numero": "8.2",
+              "titulo": "Regras de associação."
+            },
+            {
+              "id": "ciencia-dados-8-3",
+              "numero": "8.3",
+              "titulo": "Regressão."
+            },
+            {
+              "id": "ciencia-dados-8-4",
+              "numero": "8.4",
+              "titulo": "Análise de agrupamentos (clusterização)."
+            },
+            {
+              "id": "ciencia-dados-8-5",
+              "numero": "8.5",
+              "titulo": "Detecção de anomalias."
+            },
+            {
+              "id": "ciencia-dados-8-6",
+              "numero": "8.6",
+              "titulo": "Modelagem preditiva."
+            }
+          ]
+        },
+        {
+          "id": "ciencia-dados-9",
+          "numero": "9",
+          "titulo": "Aprendizado de máquina: fundamentos, principais algoritmos e métricas de desempenho.",
+          "subtopicos": []
+        },
+        {
+          "id": "ciencia-dados-10",
+          "numero": "10",
+          "titulo": "Big Data: conceitos, premissas e aplicações; soluções de big data.",
+          "subtopicos": []
+        },
+        {
+          "id": "ciencia-dados-11",
+          "numero": "11",
+          "titulo": "Business Intelligence e engenharia de dados.",
+          "subtopicos": [
+            {
+              "id": "ciencia-dados-11-1",
+              "numero": "11.1",
+              "titulo": "Arquitetura de Inteligência de Negócio. Data Warehouse, Data Mart, Data Lake, Data Mesh."
+            },
+            {
+              "id": "ciencia-dados-11-2",
+              "numero": "11.2",
+              "titulo": "Técnicas de modelagem dimensional e otimização de bases de dados para BI."
+            },
+            {
+              "id": "ciencia-dados-11-3",
+              "numero": "11.3",
+              "titulo": "Tratamento e Qualidade dos dados."
+            },
+            {
+              "id": "ciencia-dados-11-4",
+              "numero": "11.4",
+              "titulo": "Visualização e análise exploratória de dados."
+            },
+            {
+              "id": "ciencia-dados-11-5",
+              "numero": "11.5",
+              "titulo": "Elaboração de painéis, dashboard e relatórios analíticos."
+            },
+            {
+              "id": "ciencia-dados-11-6",
+              "numero": "11.6",
+              "titulo": "Noções de geoprocessamento."
+            },
+            {
+              "id": "ciencia-dados-11-7",
+              "numero": "11.7",
+              "titulo": "Governança de Dados."
+            },
+            {
+              "id": "ciencia-dados-11-8",
+              "numero": "11.8",
+              "titulo": "Conectores e integração com fontes de dados."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "economia",
+      "bloco": "especificos",
+      "nome": "Economia",
+      "nomeCurto": "Economia",
+      "cor": "#c2410c",
+      "pesoSugerido": 2,
+      "legislacoes": [],
+      "textoOriginal": "1 Fundamentos de microeconomia. 1.1 Escassez, eficiência produtiva e alocativa, curva de possibilidades de produção, custos de oportunidade. 1.2 Estrutura dos mercados de bens: concorrencial, oligopolista e monopolista. 1.3 Falhas de Mercado: poder de mercado, bens públicos, semipúblicos, bens privados, externalidades, informação assimétrica. 2. Economia do Setor Público. 2.1 Evolução das Funções do Governo. 2.2 Papel do Governo na economia: estabilização econômica, promoção do desenvolvimento. 3 Regulação. 3.1 O Estado Regulador. 3.2 A criação das Agências Reguladoras. 3.3 Teoria econômica da regulação, teoria da captura, teoria do agente principal e condicionamentos políticos da regulação. 3.4 Modelos regulatórios.",
+      "topicos": [
+        {
+          "id": "economia-1",
+          "numero": "1",
+          "titulo": "Fundamentos de microeconomia.",
+          "subtopicos": [
+            {
+              "id": "economia-1-1",
+              "numero": "1.1",
+              "titulo": "Escassez, eficiência produtiva e alocativa, curva de possibilidades de produção, custos de oportunidade."
+            },
+            {
+              "id": "economia-1-2",
+              "numero": "1.2",
+              "titulo": "Estrutura dos mercados de bens: concorrencial, oligopolista e monopolista."
+            },
+            {
+              "id": "economia-1-3",
+              "numero": "1.3",
+              "titulo": "Falhas de Mercado: poder de mercado, bens públicos, semipúblicos, bens privados, externalidades, informação assimétrica."
+            }
+          ]
+        },
+        {
+          "id": "economia-2",
+          "numero": "2",
+          "titulo": "Economia do Setor Público.",
+          "subtopicos": [
+            {
+              "id": "economia-2-1",
+              "numero": "2.1",
+              "titulo": "Evolução das Funções do Governo. 2.2 Papel do Governo na economia: estabilização econômica, promoção do desenvolvimento."
+            }
+          ]
+        },
+        {
+          "id": "economia-3",
+          "numero": "3",
+          "titulo": "Regulação.",
+          "subtopicos": [
+            {
+              "id": "economia-3-1",
+              "numero": "3.1",
+              "titulo": "O Estado Regulador."
+            },
+            {
+              "id": "economia-3-2",
+              "numero": "3.2",
+              "titulo": "A criação das Agências Reguladoras."
+            },
+            {
+              "id": "economia-3-3",
+              "numero": "3.3",
+              "titulo": "Teoria econômica da regulação, teoria da captura, teoria do agente principal e condicionamentos políticos da regulação."
+            },
+            {
+              "id": "economia-3-4",
+              "numero": "3.4",
+              "titulo": "Modelos regulatórios."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "regulacao",
+      "bloco": "especificos",
+      "nome": "Regulação",
+      "nomeCurto": "Regulação (Espec.)",
+      "cor": "#9333ea",
+      "pesoSugerido": 3,
+      "legislacoes": [
+        "dec-10411",
+        "lei-13848"
+      ],
+      "textoOriginal": "1 Modelos regulatórios. 1.1 Abordagens: teoria econômica da regulação, teoria da captura, teoria do agente principal. 2 Regulação e Agências Reguladoras. 3 Regulação e formação de preços para estruturas de mercado de concorrência imperfeita. 4 Regulamentação versus desregulamentação: tendências nacionais e internacionais. 5 Governança Regulatória. 5.1 Fiscalização Responsiva. 5.2 Regulação por incentivos. 5.3 Regulação para competição. 5.4 Intervenções e estratégias regulatórias. 5.5 Ambiente regulatório experimental (Sandbox Regulatório). 6 Agenda Regulatória, ferramentas de planejamento regulatório, Análise do Impacto Regulatório e Avaliação de Resultado Regulatório. Decreto nº 10.411/2020.",
+      "topicos": [
+        {
+          "id": "regulacao-1",
+          "numero": "1",
+          "titulo": "Modelos regulatórios.",
+          "subtopicos": [
+            {
+              "id": "regulacao-1-1",
+              "numero": "1.1",
+              "titulo": "Abordagens: teoria econômica da regulação, teoria da captura, teoria do agente principal."
+            }
+          ]
+        },
+        {
+          "id": "regulacao-2",
+          "numero": "2",
+          "titulo": "Regulação e Agências Reguladoras.",
+          "subtopicos": []
+        },
+        {
+          "id": "regulacao-3",
+          "numero": "3",
+          "titulo": "Regulação e formação de preços para estruturas de mercado de concorrência imperfeita.",
+          "subtopicos": []
+        },
+        {
+          "id": "regulacao-4",
+          "numero": "4",
+          "titulo": "Regulamentação versus desregulamentação: tendências nacionais e internacionais.",
+          "subtopicos": []
+        },
+        {
+          "id": "regulacao-5",
+          "numero": "5",
+          "titulo": "Governança Regulatória.",
+          "subtopicos": [
+            {
+              "id": "regulacao-5-1",
+              "numero": "5.1",
+              "titulo": "Fiscalização Responsiva."
+            },
+            {
+              "id": "regulacao-5-2",
+              "numero": "5.2",
+              "titulo": "Regulação por incentivos."
+            },
+            {
+              "id": "regulacao-5-3",
+              "numero": "5.3",
+              "titulo": "Regulação para competição."
+            },
+            {
+              "id": "regulacao-5-4",
+              "numero": "5.4",
+              "titulo": "Intervenções e estratégias regulatórias."
+            },
+            {
+              "id": "regulacao-5-5",
+              "numero": "5.5",
+              "titulo": "Ambiente regulatório experimental (Sandbox Regulatório)."
+            }
+          ]
+        },
+        {
+          "id": "regulacao-6",
+          "numero": "6",
+          "titulo": "Agenda Regulatória, ferramentas de planejamento regulatório, Análise do Impacto Regulatório e Avaliação de Resultado Regulatório. Decreto nº 10.411/2020.",
+          "subtopicos": []
+        }
+      ]
+    }
+  ]
+}

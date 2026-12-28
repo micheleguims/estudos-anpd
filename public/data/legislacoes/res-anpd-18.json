@@ -1,0 +1,549 @@
+{
+  "id": "res-anpd-18",
+  "titulo": "Resolução CD/ANPD nº 18/2024",
+  "subtitulo": "Regulamento sobre a atuação do encarregado (DPO)",
+  "eixo": "Proteção de Dados e Ambiente Digital",
+  "disciplinas": [
+    "protecao-dados"
+  ],
+  "url": "https://www.in.gov.br/en/web/dou/-/resolucao-cd/anpd-n-18-de-16-de-julho-de-2024-572632074",
+  "artigosDestaque": [],
+  "atualizadoEm": "2026-12-28T15:19:07.249Z",
+  "totalParagrafos": 102,
+  "totalArtigos": 21,
+  "artigosDisponiveis": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    "10",
+    "11",
+    "12",
+    "13",
+    "14",
+    "15",
+    "16",
+    "17",
+    "18",
+    "19",
+    "20",
+    "21"
+  ],
+  "paragrafos": [
+    {
+      "tipo": "artigo",
+      "artigo": "1",
+      "texto": "Art. 1º Fica aprovado o Regulamento sobre a atuação do encarregado pelo tratamento de dados pessoais, na forma do Anexo desta Resolução."
+    },
+    {
+      "tipo": "artigo",
+      "artigo": "2",
+      "texto": "Art. 2º Esta Resolução entra em vigor na data de sua publicação."
+    },
+    {
+      "tipo": "texto",
+      "artigo": "2",
+      "texto": "WALDEMAR GONÇALVES ORTUNHO JUNIOR"
+    },
+    {
+      "tipo": "texto",
+      "artigo": "2",
+      "texto": "Diretor-Presidente"
+    },
+    {
+      "tipo": "titulo",
+      "artigo": null,
+      "texto": "ANEXO"
+    },
+    {
+      "tipo": "texto",
+      "artigo": "2",
+      "texto": "REGULAMENTO SOBRE A ATUAÇÃO DO ENCARREGADO PELO TRATAMENTO DE DADOS PESSOAIS"
+    },
+    {
+      "tipo": "titulo",
+      "artigo": null,
+      "texto": "CAPÍTULO I"
+    },
+    {
+      "tipo": "titulo",
+      "artigo": null,
+      "texto": "DISPOSIÇÕES PRELIMINARES"
+    },
+    {
+      "tipo": "artigo",
+      "artigo": "1",
+      "texto": "Art. 1º Este Regulamento estabelece normas complementares sobre a indicação, a definição, as atribuições e a atuação do encarregado, de que trata a Lei nº 13.709, de 14 de agosto de 2018."
+    },
+    {
+      "tipo": "artigo",
+      "artigo": "2",
+      "texto": "Art. 2º Para fins deste Regulamento adotam-se as seguintes definições:"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "2",
+      "texto": "I - agentes de tratamento: o controlador e o operador;"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "2",
+      "texto": "II - conflito de interesse: a situação que possa comprometer, influenciar ou afetar, de maneira imprópria, a objetividade e o julgamento técnico no desempenho das atribuições do encarregado;"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "2",
+      "texto": "III - controlador: pessoa natural ou jurídica, de direito público ou privado, a quem competem as decisões referentes ao tratamento de dados pessoais;"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "2",
+      "texto": "IV - dado pessoal: informação relacionada a pessoa natural identificada ou identificável;"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "2",
+      "texto": "V - encarregado: pessoa indicada pelo controlador e operador para atuar como canal de comunicação entre o controlador, os titulares dos dados e a Autoridade Nacional de Proteção de Dados (ANPD);"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "2",
+      "texto": "VI - operador: pessoa natural ou jurídica, de direito público ou privado, que realiza o tratamento de dados pessoais em nome do controlador;"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "2",
+      "texto": "VII - titular: pessoa natural a quem se referem os dados pessoais que são objeto de tratamento; e"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "2",
+      "texto": "VIII - tratamento: toda operação realizada com dados pessoais, como as que se referem a coleta, produção, recepção, classificação, utilização, acesso, reprodução, transmissão, distribuição, processamento, arquivamento, armazenamento, eliminação, avaliação ou controle da informação, modificação, comunicação, transferência, difusão ou extração."
+    },
+    {
+      "tipo": "titulo",
+      "artigo": null,
+      "texto": "CAPÍTULO II"
+    },
+    {
+      "tipo": "texto",
+      "artigo": "2",
+      "texto": "DOS AGENTES DE TRATAMENTO"
+    },
+    {
+      "tipo": "titulo",
+      "artigo": null,
+      "texto": "Seção I"
+    },
+    {
+      "tipo": "texto",
+      "artigo": "2",
+      "texto": "Da Indicação do Encarregado"
+    },
+    {
+      "tipo": "artigo",
+      "artigo": "3",
+      "texto": "Art. 3º A indicação do encarregado deve ser realizada por ato formal do agente de tratamento, do qual constem as formas de atuação e as atividades a serem desempenhadas."
+    },
+    {
+      "tipo": "paragrafo",
+      "artigo": "3",
+      "texto": "§ 1º Entende-se por ato formal o documento escrito, datado e assinado, que, de maneira clara e inequívoca, demonstre a intenção do agente de tratamento em designar como encarregado uma pessoa natural ou uma pessoa jurídica."
+    },
+    {
+      "tipo": "paragrafo",
+      "artigo": "3",
+      "texto": "§ 2º O documento referido no caput deverá ser apresentado à ANPD, quando solicitado."
+    },
+    {
+      "tipo": "paragrafo",
+      "artigo": "3",
+      "texto": "§ 3º Os Agentes de Tratamento de Pequeno Porte dispensados de indicar encarregado devem disponibilizar um canal de comunicação com o titular de dados, nos termos do art. 11 do Regulamento de aplicação da LGPD para Agentes de Tratamento de Pequeno Porte, aprovado pela Resolução CD/ANPD nº 2, de 27 de janeiro de 2022."
+    },
+    {
+      "tipo": "artigo",
+      "artigo": "4",
+      "texto": "Art. 4º Nas ausências, impedimentos e vacâncias do encarregado, a função será exercida por substituto formalmente designado."
+    },
+    {
+      "tipo": "paragrafo",
+      "artigo": "4",
+      "texto": "Parágrafo único. As situações referidas no caput não poderão consistir em obstáculos para o exercício dos direitos dos titulares ou para o atendimento às comunicações da ANPD."
+    },
+    {
+      "tipo": "artigo",
+      "artigo": "5",
+      "texto": "Art. 5º As pessoas jurídicas de direito público referidas no art. 1º, parágrafo único, da Lei nº 12.527, de 18 de novembro de 2011, deverão indicar encarregado quando realizarem operações de tratamento de dados pessoais, recaindo a indicação, preferencialmente, sobre servidores ou empregados públicos detentores de reputação ilibada."
+    },
+    {
+      "tipo": "paragrafo",
+      "artigo": "5",
+      "texto": "§ 1º A indicação deverá ser publicada em Diário Oficial da União, do Estado, do Distrito Federal ou do Município, a depender da esfera de atuação do agente de tratamento."
+    },
+    {
+      "tipo": "paragrafo",
+      "artigo": "5",
+      "texto": "§ 2º Entes despersonalizados da Administração Pública que detenham obrigações típicas de controlador poderão indicar encarregado próprio, considerando o contexto e o volume dos tratamentos de dados pessoais realizados e a necessidade de desconcentração administrativa, observadas as obrigações previstas neste Regulamento."
+    },
+    {
+      "tipo": "paragrafo",
+      "artigo": "5",
+      "texto": "§ 3º A indicação de encarregado nos termos do § 2º faz presumir sua competência sobre toda a estrutura organizacional subordinada ao órgão, exceto em caso de ressalva expressa no ato de indicação."
+    },
+    {
+      "tipo": "artigo",
+      "artigo": "6",
+      "texto": "Art. 6º A indicação de encarregado por operadores é facultativa e será considerada política de boas práticas de governança para fins do disposto no art. 52, § 1º, inciso IX, da Lei nº 13.709, de 14 de agosto de 2018, e no art. 13, inciso II, do anexo da Resolução CD/ANPD nº 4, de 24 de fevereiro de 2023, desde que observadas as normas deste Regulamento."
+    },
+    {
+      "tipo": "artigo",
+      "artigo": "7",
+      "texto": "Art. 7º Cabe ao agente de tratamento estabelecer as qualificações profissionais necessárias para o desempenho das atribuições do encarregado, considerando seus conhecimentos sobre a legislação de proteção de dados pessoais, bem como o contexto, o volume e o risco das operações de tratamento realizadas."
+    },
+    {
+      "tipo": "titulo",
+      "artigo": null,
+      "texto": "Seção II"
+    },
+    {
+      "tipo": "texto",
+      "artigo": "7",
+      "texto": "Da Identidade e das Informações de Contato do Encarregado"
+    },
+    {
+      "tipo": "artigo",
+      "artigo": "8",
+      "texto": "Art. 8º O agente de tratamento deverá divulgar e manter atualizadas a identidade e as informações de contato do encarregado."
+    },
+    {
+      "tipo": "artigo",
+      "artigo": "9",
+      "texto": "Art. 9º A identidade e as informações de contato do encarregado deverão ser divulgadas publicamente, de forma clara e objetiva, em local de destaque e de fácil acesso, no sítio eletrônico do agente de tratamento, ressalvada a hipótese do § 3º deste artigo."
+    },
+    {
+      "tipo": "paragrafo",
+      "artigo": "9",
+      "texto": "§ 1º A divulgação da identidade do encarregado abrangerá, no mínimo:"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "9",
+      "texto": "I - o nome completo, se for pessoa natural; ou"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "9",
+      "texto": "II - o nome empresarial ou o título do estabelecimento, bem como o nome completo da pessoa natural responsável, se pessoa jurídica."
+    },
+    {
+      "tipo": "paragrafo",
+      "artigo": "9",
+      "texto": "§ 2º A divulgação das informações de contato do encarregado abrangerá, no mínimo, os dados referentes aos meios de comunicação que viabilizem o exercício dos direitos dos titulares junto ao controlador e possibilitem o recebimento de comunicações da ANPD."
+    },
+    {
+      "tipo": "paragrafo",
+      "artigo": "9",
+      "texto": "§ 3º O agente de tratamento que não possuir sítio eletrônico poderá realizar a divulgação da identidade e das informações de contato do encarregado por quaisquer outros meios de comunicação disponíveis, especialmente aqueles usualmente utilizados para contato com os titulares."
+    },
+    {
+      "tipo": "titulo",
+      "artigo": null,
+      "texto": "Seção III"
+    },
+    {
+      "tipo": "titulo",
+      "artigo": null,
+      "texto": "Dos Deveres dos Agentes de Tratamento"
+    },
+    {
+      "tipo": "artigo",
+      "artigo": "10",
+      "texto": "Art. 10. O agente de tratamento deverá"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "10",
+      "texto": "I - prover os meios necessários para o exercício das atribuições do encarregado, neles compreendidos, entre outros, recursos humanos, técnicos e administrativos;"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "10",
+      "texto": "II - solicitar assistência e orientação do encarregado quando da realização de atividades e tomada de decisões estratégicas referentes ao tratamento de dados pessoais;"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "10",
+      "texto": "III - garantir ao encarregado a autonomia técnica necessária para cumprir suas atividades, livre de interferências indevidas, especialmente na orientação a respeito das práticas a serem tomadas em relação à proteção de dados pessoais;"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "10",
+      "texto": "IV - assegurar aos titulares meios céleres, eficazes e adequados para viabilizar a comunicação com o encarregado e o exercício de direitos;"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "10",
+      "texto": "V - garantir ao encarregado acesso direto às pessoas de maior nível hierárquico dentro da organização, aos responsáveis pela tomada de decisões estratégicas que afetem ou envolvam o tratamento de dados pessoais, bem como às demais áreas da organização."
+    },
+    {
+      "tipo": "artigo",
+      "artigo": "11",
+      "texto": "Art. 11. O agente de tratamento é o responsável pela conformidade do tratamento dos dados pessoais, nos termos da Lei nº 13.709, de 14 de agosto de 2018."
+    },
+    {
+      "tipo": "titulo",
+      "artigo": null,
+      "texto": "CAPÍTULO III"
+    },
+    {
+      "tipo": "texto",
+      "artigo": "11",
+      "texto": "DO ENCARREGADO"
+    },
+    {
+      "tipo": "titulo",
+      "artigo": null,
+      "texto": "Seção I"
+    },
+    {
+      "tipo": "texto",
+      "artigo": "11",
+      "texto": "Das Características"
+    },
+    {
+      "tipo": "artigo",
+      "artigo": "12",
+      "texto": "Art. 12. O encarregado poderá ser:"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "12",
+      "texto": "I - uma pessoa natural, integrante do quadro organizacional do agente de tratamento ou externo a esse; ou"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "12",
+      "texto": "II - uma pessoa jurídica."
+    },
+    {
+      "tipo": "artigo",
+      "artigo": "13",
+      "texto": "Art. 13. O encarregado deverá ser capaz de comunicar-se com os titulares e com a ANPD, de forma clara e precisa e em língua portuguesa."
+    },
+    {
+      "tipo": "artigo",
+      "artigo": "14",
+      "texto": "Art. 14. O exercício da atividade de encarregado não pressupõe a inscrição em qualquer entidade nem qualquer certificação ou formação profissional específica."
+    },
+    {
+      "tipo": "titulo",
+      "artigo": null,
+      "texto": "Seção II"
+    },
+    {
+      "tipo": "texto",
+      "artigo": "14",
+      "texto": "Das Atividades e das Atribuições"
+    },
+    {
+      "tipo": "artigo",
+      "artigo": "15",
+      "texto": "Art. 15. As atividades do encarregado consistem em:"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "15",
+      "texto": "I - aceitar reclamações e comunicações dos titulares, prestar esclarecimentos e adotar providências cabíveis;"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "15",
+      "texto": "II - receber comunicações da ANPD e adotar providências;"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "15",
+      "texto": "III - orientar os funcionários e os contratados do agente de tratamento a respeito das práticas a serem tomadas em relação à proteção de dados pessoais; e"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "15",
+      "texto": "IV - executar as demais atribuições determinadas pelo agente de tratamento ou estabelecidas em normas complementares."
+    },
+    {
+      "tipo": "paragrafo",
+      "artigo": "15",
+      "texto": "Parágrafo único. Ao receber comunicações da ANPD, o encarregado deverá adotar as medidas necessárias para o atendimento da solicitação e para o fornecimento das informações pertinentes, adotando, entre outras, as seguintes providências:"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "15",
+      "texto": "I - encaminhar internamente a demanda para as unidades competentes;"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "15",
+      "texto": "II - fornecer a orientação e a assistência necessárias ao agente de tratamento; e"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "15",
+      "texto": "III - indicar expressamente o representante do agente de tratamento perante a ANPD para fins de atuação em processos administrativos, quando esta função não for exercida pelo próprio encarregado."
+    },
+    {
+      "tipo": "artigo",
+      "artigo": "16",
+      "texto": "Art. 16. Cabe, ainda, ao encarregado, nos termos do art. 10, inciso II, deste Regulamento, prestar assistência e orientação ao agente de tratamento na elaboração, definição e implementação, conforme o caso, de:"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "16",
+      "texto": "I - registro e comunicação de incidente de segurança;"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "16",
+      "texto": "II - registro das operações de tratamento de dados pessoais;"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "16",
+      "texto": "III - relatório de impacto à proteção de dados pessoais;"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "16",
+      "texto": "IV - mecanismos internos de supervisão e de mitigação de riscos relativos ao tratamento de dados pessoais;"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "16",
+      "texto": "V - medidas de segurança, técnicas e administrativas, aptas a proteger os dados pessoais de acessos não autorizados e de situações acidentais ou ilícitas de destruição, perda, alteração, comunicação ou qualquer forma de tratamento inadequado ou ilícito;"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "16",
+      "texto": "VI - processos e políticas internas que assegurem o cumprimento da Lei nº 13.709, de 14 de agosto de 2018, e dos regulamentos e orientações da ANPD;"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "16",
+      "texto": "VII - instrumentos contratuais que disciplinem questões relacionadas ao tratamento de dados pessoais;"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "16",
+      "texto": "VIII - transferências internacionais de dados;"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "16",
+      "texto": "IX - regras de boas práticas e de governança e de programa de governança em privacidade, nos termos do art. 50 da Lei nº 13.709, de 14 de agosto de 2018;"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "16",
+      "texto": "X - produtos e serviços que adotem padrões de design compatíveis com os princípios previstos na LGPD, incluindo a privacidade por padrão e a limitação da coleta de dados pessoais ao mínimo necessário para a realização de suas finalidades; e"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "16",
+      "texto": "XI - outras atividades e tomada de decisões estratégicas referentes ao tratamento de dados pessoais."
+    },
+    {
+      "tipo": "artigo",
+      "artigo": "17",
+      "texto": "Art. 17. O desempenho das atividades e das atribuições dispostas nos arts. 15 e 16 não confere ao encarregado a responsabilidade, perante a ANPD, pela conformidade do tratamento dos dados pessoais realizado pelo controlador."
+    },
+    {
+      "tipo": "titulo",
+      "artigo": null,
+      "texto": "Seção III"
+    },
+    {
+      "tipo": "texto",
+      "artigo": "17",
+      "texto": "Do Conflito de Interesse"
+    },
+    {
+      "tipo": "artigo",
+      "artigo": "18",
+      "texto": "Art. 18. O encarregado deverá atuar com ética, integridade e autonomia técnica, evitando situações que possam configurar conflito de interesse."
+    },
+    {
+      "tipo": "artigo",
+      "artigo": "19",
+      "texto": "Art. 19. O encarregado poderá acumular funções e exercer as suas atividades para mais de um agente de tratamento, desde que seja possível o pleno atendimento de suas atribuições relacionadas a cada agente de tratamento e inexista conflito de interesse."
+    },
+    {
+      "tipo": "paragrafo",
+      "artigo": "19",
+      "texto": "§ 1º O conflito de interesse pode se configurar:"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "19",
+      "texto": "I - entre as atribuições exercidas internamente em um agente de tratamento ou no exercício da atividade de encarregado em agentes de tratamento distintos; ou"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "19",
+      "texto": "II - com o acúmulo das atividades de encarregado com outras que envolvam a tomada de decisões estratégicas sobre o tratamento de dados pessoais pelo controlador, ressalvadas as operações com dados pessoais inerentes às atribuições do encarregado."
+    },
+    {
+      "tipo": "paragrafo",
+      "artigo": "19",
+      "texto": "§ 2º A existência de conflito de interesse será objeto de verificação no caso concreto e poderá ensejar a aplicação de sanção ao agente de tratamento nos termos do art. 52 da Lei nº 13.709, de 14 de agosto de 2018."
+    },
+    {
+      "tipo": "artigo",
+      "artigo": "20",
+      "texto": "Art. 20. O encarregado deverá declarar ao agente de tratamento qualquer situação que possa configurar conflito de interesse, responsabilizando-se pela veracidade das informações prestadas."
+    },
+    {
+      "tipo": "artigo",
+      "artigo": "21",
+      "texto": "Art. 21. O agente de tratamento deve atentar para que o encarregado não exerça atribuições que acarretem conflito de interesse."
+    },
+    {
+      "tipo": "paragrafo",
+      "artigo": "21",
+      "texto": "Parágrafo único. Uma vez constatada a possibilidade de conflito de interesse, o agente de tratamento deverá adotar as seguintes providências, conforme o caso:"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "21",
+      "texto": "I - não indicar a pessoa para exercer a função de encarregado;"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "21",
+      "texto": "II - implementar medidas para afastar o risco de conflito de interesse; ou"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "21",
+      "texto": "III - substituir a pessoa designada para exercer a função de encarregado."
+    },
+    {
+      "tipo": "texto",
+      "artigo": "21",
+      "texto": "Este conteúdo não substitui o publicado na versão certificada."
+    },
+    {
+      "tipo": "texto",
+      "artigo": "21",
+      "texto": "Borda do rodapé"
+    },
+    {
+      "tipo": "texto",
+      "artigo": "21",
+      "texto": "Logo da Imprensa"
+    }
+  ]
+}

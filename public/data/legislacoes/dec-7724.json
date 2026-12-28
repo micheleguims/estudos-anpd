@@ -1,0 +1,1743 @@
+{
+  "id": "dec-7724",
+  "titulo": "Decreto nº 7.724/2012",
+  "subtitulo": "Regulamenta a Lei de Acesso à Informação (LAI)",
+  "eixo": "Direito Administrativo, Ética e Transparência",
+  "disciplinas": [
+    "direito-adm"
+  ],
+  "url": "https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2012/decreto/d7724.htm",
+  "artigosDestaque": [],
+  "atualizadoEm": "2026-12-28T15:19:07.394Z",
+  "totalParagrafos": 332,
+  "totalArtigos": 65,
+  "artigosDisponiveis": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    "10",
+    "11",
+    "11-A",
+    "12",
+    "13",
+    "14",
+    "15",
+    "16",
+    "17",
+    "18",
+    "19",
+    "20",
+    "21",
+    "22",
+    "23",
+    "24",
+    "25",
+    "26",
+    "27",
+    "28",
+    "29",
+    "30",
+    "31",
+    "32",
+    "33",
+    "34",
+    "35",
+    "36",
+    "37",
+    "38",
+    "39",
+    "40",
+    "41",
+    "42",
+    "43",
+    "44",
+    "45",
+    "46",
+    "47",
+    "48",
+    "49",
+    "50",
+    "51",
+    "52",
+    "53",
+    "54",
+    "55",
+    "56",
+    "57",
+    "58",
+    "59",
+    "60",
+    "61",
+    "62",
+    "63",
+    "64"
+  ],
+  "paragrafos": [
+    {
+      "tipo": "texto",
+      "artigo": null,
+      "texto": "DECRETO Nº 7.724, DE 16 DE MAIO DE 2012"
+    },
+    {
+      "tipo": "texto",
+      "artigo": null,
+      "texto": "Vigência"
+    },
+    {
+      "tipo": "texto",
+      "artigo": null,
+      "texto": "Regulamenta a Lei nº 12.527, de 18 de novembro de 2011, que dispõe sobre o acesso a informações previsto no inciso XXXIII do caput do art. 5º , no inciso II do § 3º do art. 37 e no § 2º do art. 216 da Constituição."
+    },
+    {
+      "tipo": "texto",
+      "artigo": null,
+      "texto": "A PRESIDENTA DA REPÚBLICA, no uso das atribuições que lhe confere o art. 84, caput, incisos IV e VI, alínea “a”, da Constituição, e tendo em vista o disposto na Lei nº 12.527, de 18 de novembro de 2011,"
+    },
+    {
+      "tipo": "texto",
+      "artigo": null,
+      "texto": "DECRETA:"
+    },
+    {
+      "tipo": "titulo",
+      "artigo": null,
+      "texto": "CAPÍTULO I"
+    },
+    {
+      "tipo": "titulo",
+      "artigo": null,
+      "texto": "DISPOSIÇÕES GERAIS"
+    },
+    {
+      "tipo": "artigo",
+      "artigo": "1",
+      "texto": "Art. 1º Este Decreto regulamenta, no âmbito do Poder Executivo federal, os procedimentos para a garantia do acesso à informação e para a classificação de informações sob restrição de acesso, observados grau e prazo de sigilo, conforme o disposto na Lei nº 12.527, de 18 de novembro de 2011, que dispõe sobre o acesso a informações previsto no inciso XXXIII do caput do art. 5º , no inciso II do § 3º do art. 37 e no § 2º do art. 216 da Constituição."
+    },
+    {
+      "tipo": "artigo",
+      "artigo": "2",
+      "texto": "Art. 2º Os órgãos e as entidades do Poder Executivo federal assegurarão, às pessoas naturais e jurídicas, o direito de acesso à informação, que será proporcionado mediante procedimentos objetivos e ágeis, de forma transparente, clara e em linguagem de fácil compreensão, observados os princípios da administração pública e as diretrizes previstas na Lei nº 12.527, de 2011."
+    },
+    {
+      "tipo": "artigo",
+      "artigo": "3",
+      "texto": "Art. 3º Para os efeitos deste Decreto, considera-se:"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "3",
+      "texto": "I - informação - dados, processados ou não, que podem ser utilizados para produção e transmissão de conhecimento, contidos em qualquer meio, suporte ou formato;"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "3",
+      "texto": "II - dados processados - dados submetidos a qualquer operação ou tratamento por meio de processamento eletrônico ou por meio automatizado com o emprego de tecnologia da informação;"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "3",
+      "texto": "III - documento - unidade de registro de informações, qualquer que seja o suporte ou formato;"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "3",
+      "texto": "IV - informação sigilosa - informação submetida temporariamente à restrição de acesso público em razão de sua imprescindibilidade para a segurança da sociedade e do Estado, e aquelas abrangidas pelas demais hipóteses legais de sigilo;"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "3",
+      "texto": "V - informação pessoal - informação relacionada à pessoa natural identificada ou identificável, relativa à intimidade, vida privada, honra e imagem;"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "3",
+      "texto": "VI - tratamento da informação - conjunto de ações referentes à produção, recepção, classificação, utilização, acesso, reprodução, transporte, transmissão, distribuição, arquivamento, armazenamento, eliminação, avaliação, destinação ou controle da informação;"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "3",
+      "texto": "VII - disponibilidade - qualidade da informação que pode ser conhecida e utilizada por indivíduos, equipamentos ou sistemas autorizados;"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "3",
+      "texto": "VIII - autenticidade - qualidade da informação que tenha sido produzida, expedida, recebida ou modificada por determinado indivíduo, equipamento ou sistema;"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "3",
+      "texto": "IX - integridade - qualidade da informação não modificada, inclusive quanto à origem, trânsito e destino;"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "3",
+      "texto": "X - primariedade - qualidade da informação coletada na fonte, com o máximo de detalhamento possível, sem modificações;"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "3",
+      "texto": "XI - informação atualizada - informação que reúne os dados mais recentes sobre o tema, de acordo com sua natureza, com os prazos previstos em normas específicas ou conforme a periodicidade estabelecida nos sistemas informatizados que a organizam; e"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "3",
+      "texto": "XII - documento preparatório - documento formal utilizado como fundamento da tomada de decisão ou de ato administrativo, a exemplo de pareceres e notas técnicas."
+    },
+    {
+      "tipo": "artigo",
+      "artigo": "4",
+      "texto": "Art. 4º A busca e o fornecimento da informação são gratuitos, ressalvada a cobrança do valor referente ao custo dos serviços e dos materiais utilizados, tais como reprodução de documentos, mídias digitais e postagem."
+    },
+    {
+      "tipo": "paragrafo",
+      "artigo": "4",
+      "texto": "Parágrafo único. Está isento de ressarcir os custos dos serviços e dos materiais utilizados aquele cuja situação econômica não lhe permita fazê-lo sem prejuízo do sustento próprio ou da família, declarada nos termos da Lei nº 7.115, de 29 de agosto de 1983."
+    },
+    {
+      "tipo": "titulo",
+      "artigo": null,
+      "texto": "CAPÍTULO II"
+    },
+    {
+      "tipo": "texto",
+      "artigo": "4",
+      "texto": "DA ABRANGÊNCIA"
+    },
+    {
+      "tipo": "artigo",
+      "artigo": "5",
+      "texto": "Art. 5º Sujeitam-se ao disposto neste Decreto os órgãos da administração direta, as autarquias, as fundações públicas, as empresas públicas, as sociedades de economia mista e as demais entidades controladas direta ou indiretamente pela União."
+    },
+    {
+      "tipo": "paragrafo",
+      "artigo": "5",
+      "texto": "§ 1º A divulgação de informações de empresas públicas, sociedade de economia mista e demais entidades controladas pela União que atuem em regime de concorrência, sujeitas ao disposto no art. 173 da Constituição, estará submetida às normas pertinentes da Comissão de Valores Mobiliários, a fim de assegurar sua competitividade, governança corporativa e, quando houver, os interesses de acionistas minoritários."
+    },
+    {
+      "tipo": "paragrafo",
+      "artigo": "5",
+      "texto": "§ 2º Não se sujeitam ao disposto neste Decreto as informações relativas à atividade empresarial de pessoas físicas ou jurídicas de direito privado obtidas pelo Banco Central do Brasil, pelas agências reguladoras ou por outros órgãos ou entidades no exercício de atividade de controle, regulação e supervisão da atividade econômica cuja divulgação possa representar vantagem competitiva a outros agentes econômicos."
+    },
+    {
+      "tipo": "artigo",
+      "artigo": "6",
+      "texto": "Art. 6º O acesso à informação disciplinado neste Decreto não se aplica:"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "6",
+      "texto": "I - às hipóteses de sigilo previstas na legislação, como fiscal, bancário, de operações e serviços no mercado de capitais, comercial, profissional, industrial e segredo de justiça; e"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "6",
+      "texto": "II - às informações referentes a projetos de pesquisa e desenvolvimento científicos ou tecnológicos cujo sigilo seja imprescindível à segurança da sociedade e do Estado, na forma do §1º do art. 7º da Lei nº 12.527, de 2011."
+    },
+    {
+      "tipo": "titulo",
+      "artigo": null,
+      "texto": "CAPÍTULO III"
+    },
+    {
+      "tipo": "texto",
+      "artigo": "6",
+      "texto": "DA TRANSPARÊNCIA ATIVA"
+    },
+    {
+      "tipo": "artigo",
+      "artigo": "7",
+      "texto": "Art. 7º É dever dos órgãos e entidades promover, independente de requerimento, a divulgação em seus sítios na Internet de informações de interesse coletivo ou geral por eles produzidas ou custodiadas, observado o disposto nos arts. 7º e 8º da Lei nº 12.527, de 2011."
+    },
+    {
+      "tipo": "paragrafo",
+      "artigo": "7",
+      "texto": "§ 1º Os órgãos e entidades deverão implementar em seus sítios na Internet seção específica para a divulgação das informações de que trata o caput."
+    },
+    {
+      "tipo": "paragrafo",
+      "artigo": "7",
+      "texto": "§ 2º Serão disponibilizados nos sítios na Internet dos órgãos e entidades, conforme padrão estabelecido pela Secretaria de Comunicação Social da Presidência da República:"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "7",
+      "texto": "I - banner na página inicial, que dará acesso à seção específica de que trata o § 1º ; e"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "7",
+      "texto": "II - barra de identidade do Governo federal, contendo ferramenta de redirecionamento de página para o Portal Brasil e para o sítio principal sobre a Lei nº 12.527, de 2011."
+    },
+    {
+      "tipo": "paragrafo",
+      "artigo": "7",
+      "texto": "§ 3º Deverão ser divulgadas, na seção específica de que trata o § 1º , informações sobre:"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "7",
+      "texto": "I - estrutura organizacional, competências, legislação aplicável, principais cargos e seus ocupantes, endereço e telefones das unidades, horários de atendimento ao público;"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "7",
+      "texto": "II - programas, projetos, ações, obras e atividades, com indicação da unidade responsável, principais metas e resultados e, quando existentes, indicadores de resultado e impacto;"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "7",
+      "texto": "III - repasses ou transferências de recursos financeiros;"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "7",
+      "texto": "IV - execução orçamentária e financeira detalhada;"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "7",
+      "texto": "V - licitações realizadas e em andamento, com editais, anexos e resultados, além dos contratos firmados e notas de empenho emitidas;"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "7",
+      "texto": "VI - remuneração e subsídio recebidos por ocupante de cargo, posto, graduação, função e emprego público, incluídos os auxílios, as ajudas de custo, os jetons e outras vantagens pecuniárias, além dos proventos de aposentadoria e das pensões daqueles servidores e empregados públicos que estiverem na ativa, de maneira individualizada, conforme estabelecido em ato do Ministro de Estado da Gestão e da Inovação em Serviços Públicos; (Redação dada pelo Decreto nº 11.527, de 2023)"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "7",
+      "texto": "VII - respostas a perguntas mais frequentes da sociedade; (Redação dada pelo Decreto nº 8.408, de 2015)"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "7",
+      "texto": "VIII - contato da autoridade de monitoramento, designada nos termos do art. 40 da Lei nº 12.527, de 2011 , e telefone e correio eletrônico do Serviço de Informações ao Cidadão - SIC; e (Redação dada pelo Decreto nº 8.408, de 2015)"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "7",
+      "texto": "IX - programas financiados pelo Fundo de Amparo ao Trabalhador - FAT. (Incluído pelo Decreto nº 8.408, de 2015)"
+    },
+    {
+      "tipo": "paragrafo",
+      "artigo": "7",
+      "texto": "§ 4º As informações poderão ser disponibilizadas por meio de ferramenta de redirecionamento de página na Internet, quando estiverem disponíveis em outros sítios governamentais."
+    },
+    {
+      "tipo": "paragrafo",
+      "artigo": "7",
+      "texto": "§ 5º No caso das empresas públicas, sociedades de economia mista e demais entidades controladas pela União que atuem em regime de concorrência, sujeitas ao disposto no art. 173 da Constituição, aplica-se o disposto no § 1º do art. 5º ."
+    },
+    {
+      "tipo": "paragrafo",
+      "artigo": "7",
+      "texto": "§ 6º O Banco Central do Brasil divulgará periodicamente informações relativas às operações de crédito praticadas pelas instituições financeiras, inclusive as taxas de juros mínima, máxima e média e as respectivas tarifas bancárias."
+    },
+    {
+      "tipo": "paragrafo",
+      "artigo": "7",
+      "texto": "§ 7º A divulgação das informações previstas no § 3º não exclui outras hipóteses de publicação e divulgação de informações previstas na legislação."
+    },
+    {
+      "tipo": "paragrafo",
+      "artigo": "7",
+      "texto": "§ 8º Ato conjunto do Ministro de Estado da Controladoria-Geral da União e do Ministro de Estado do Trabalho e Emprego disporá sobre a divulgação dos programas de que trata o inciso IX do § 3º, que será feita, observado o disposto no Capítulo VII: (Redação dada pelo Decreto nº 11.527, de 2023)"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "7",
+      "texto": "I - de maneira individualizada; (Incluído pelo Decreto nº 8.408, de 2015)"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "7",
+      "texto": "II - por meio de informações consolidadas disponibilizadas no sítio eletrônico do Ministério do Trabalho e Emprego; e (Redação dada pelo Decreto nº 11.527, de 2023)"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "7",
+      "texto": "III - por meio de disponibilização de variáveis das bases de dados para execução de cruzamentos, para fins de estudos e pesquisas, observado o disposto no art. 13. (Incluído pelo Decreto nº 8.408, de 2015)"
+    },
+    {
+      "tipo": "artigo",
+      "artigo": "8",
+      "texto": "Art. 8º Os sítios eletrônicos dos órgãos e das entidades, em cumprimento às normas estabelecidas pelo Ministério da Gestão e da Inovação em Serviços Públicos, atenderão aos seguintes requisitos, entre outros: (Redação dada pelo Decreto nº 11.527, de 2023)"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "8",
+      "texto": "I - conter formulário para pedido de acesso à informação;"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "8",
+      "texto": "II - conter ferramenta de pesquisa de conteúdo que permita o acesso à informação de forma objetiva, transparente, clara e em linguagem de fácil compreensão;"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "8",
+      "texto": "III - possibilitar gravação de relatórios em diversos formatos eletrônicos, inclusive abertos e não proprietários, tais como planilhas e texto, de modo a facilitar a análise das informações;"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "8",
+      "texto": "IV - possibilitar acesso automatizado por sistemas externos em formatos abertos, estruturados e legíveis por máquina;"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "8",
+      "texto": "V - divulgar em detalhes os formatos utilizados para estruturação da informação;"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "8",
+      "texto": "VI - garantir autenticidade e integridade das informações disponíveis para acesso;"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "8",
+      "texto": "VII - indicar instruções que permitam ao requerente comunicar-se, por via eletrônica ou telefônica, com o órgão ou entidade; e"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "8",
+      "texto": "VIII - garantir a acessibilidade de conteúdo para pessoas com deficiência."
+    },
+    {
+      "tipo": "titulo",
+      "artigo": null,
+      "texto": "CAPÍTULO IV"
+    },
+    {
+      "tipo": "texto",
+      "artigo": "8",
+      "texto": "DA TRANSPARÊNCIA PASSIVA"
+    },
+    {
+      "tipo": "titulo",
+      "artigo": null,
+      "texto": "Seção I"
+    },
+    {
+      "tipo": "texto",
+      "artigo": "8",
+      "texto": "Do Serviço de Informação ao Cidadão"
+    },
+    {
+      "tipo": "artigo",
+      "artigo": "9",
+      "texto": "Art. 9º Os órgãos e entidades deverão criar Serviço de Informações ao Cidadão - SIC, com o objetivo de:"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "9",
+      "texto": "I - atender e orientar o público quanto ao acesso à informação;"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "9",
+      "texto": "II - informar sobre a tramitação de documentos nas unidades; e"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "9",
+      "texto": "III - receber e registrar pedidos de acesso à informação."
+    },
+    {
+      "tipo": "paragrafo",
+      "artigo": "9",
+      "texto": "Parágrafo único. Compete ao SIC:"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "9",
+      "texto": "I - o recebimento do pedido de acesso e, sempre que possível, o fornecimento imediato da informação;"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "9",
+      "texto": "II - o registro do pedido de acesso em sistema eletrônico específico e a entrega de número do protocolo, que conterá a data de apresentação do pedido; e"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "9",
+      "texto": "III - o encaminhamento do pedido recebido e registrado à unidade responsável pelo fornecimento da informação, quando couber."
+    },
+    {
+      "tipo": "artigo",
+      "artigo": "10",
+      "texto": "Art. 10. O SIC será instalado em unidade física identificada, de fácil acesso e aberta ao público."
+    },
+    {
+      "tipo": "paragrafo",
+      "artigo": "10",
+      "texto": "§ 1º Nas unidades descentralizadas em que não houver SIC será oferecido serviço de recebimento e registro dos pedidos de acesso à informação."
+    },
+    {
+      "tipo": "paragrafo",
+      "artigo": "10",
+      "texto": "§ 2º Se a unidade descentralizada não detiver a informação, o pedido será encaminhado ao SIC do órgão ou entidade central, que comunicará ao requerente o número do protocolo e a data de recebimento do pedido, a partir da qual se inicia o prazo de resposta."
+    },
+    {
+      "tipo": "titulo",
+      "artigo": null,
+      "texto": "Seção II"
+    },
+    {
+      "tipo": "texto",
+      "artigo": "10",
+      "texto": "Do Pedido de Acesso à Informação"
+    },
+    {
+      "tipo": "artigo",
+      "artigo": "11",
+      "texto": "Art. 11. Qualquer pessoa, natural ou jurídica, poderá formular pedido de acesso à informação."
+    },
+    {
+      "tipo": "paragrafo",
+      "artigo": "11",
+      "texto": "§ 1º O pedido será apresentado em formulário padrão, por meio de sistema eletrônico específico ou presencialmente no SIC dos órgãos e das entidades. (Redação dada pelo Decreto nº 11.527, de 2023)"
+    },
+    {
+      "tipo": "paragrafo",
+      "artigo": "11",
+      "texto": "§ 2º O prazo de resposta será contado a partir da data de apresentação do pedido ao SIC."
+    },
+    {
+      "tipo": "paragrafo",
+      "artigo": "11",
+      "texto": "§ 3º É facultado aos órgãos e entidades o recebimento de pedidos de acesso à informação por qualquer outro meio legítimo, como contato telefônico, correspondência eletrônica ou física, desde que atendidos os requisitos do art. 12."
+    },
+    {
+      "tipo": "paragrafo",
+      "artigo": "11",
+      "texto": "§ 4º Na hipótese do § 3º , será enviada ao requerente comunicação com o número de protocolo e a data do recebimento do pedido pelo SIC, a partir da qual se inicia o prazo de resposta."
+    },
+    {
+      "tipo": "artigo",
+      "artigo": "11-A",
+      "texto": "Art. 11-A. A Controladoria-Geral da União manterá sistema eletrônico específico, disponível na internet, para o registro e o atendimento aos pedidos de acesso à informação, de uso obrigatório pelos órgãos e pelas entidades de que trata o art. 5º. (Incluído pelo Decreto nº 11.527, de 2023)"
+    },
+    {
+      "tipo": "paragrafo",
+      "artigo": "11-A",
+      "texto": "§ 1º A obrigatoriedade de uso do sistema eletrônico de que trata o caput não exclui a possibilidade de que os órgãos e as entidades utilizem sistemas próprios para a organização dos fluxos internos de tratamento dos pedidos de acesso à informação. (Incluído pelo Decreto nº 11.527, de 2023)"
+    },
+    {
+      "tipo": "paragrafo",
+      "artigo": "11-A",
+      "texto": "§ 2º Os pedidos recebidos pelos órgãos e pelas entidades na forma do disposto no § 3º do art. 11 serão registrados no sistema eletrônico específico de que trata o caput na data do seu recebimento. (Incluído pelo Decreto nº 11.527, de 2023)"
+    },
+    {
+      "tipo": "artigo",
+      "artigo": "12",
+      "texto": "Art. 12. O pedido de acesso à informação deverá conter:"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "12",
+      "texto": "I - nome do requerente;"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "12",
+      "texto": "II - número de documento de identificação válido;"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "12",
+      "texto": "III - especificação, de forma clara e precisa, da informação requerida; e"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "12",
+      "texto": "IV - endereço físico ou eletrônico do requerente, para recebimento de comunicações ou da informação requerida."
+    },
+    {
+      "tipo": "paragrafo",
+      "artigo": "12",
+      "texto": "Parágrafo único. Será facultado ao requerente de acesso à informação, devidamente identificado no sistema eletrônico previsto no art. 11-A, optar pela preservação de sua identidade perante os órgãos ou as entidades demandados. (Incluído pelo Decreto nº 11.527, de 2023)"
+    },
+    {
+      "tipo": "artigo",
+      "artigo": "13",
+      "texto": "Art. 13. Não serão atendidos pedidos de acesso à informação:"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "13",
+      "texto": "I - genéricos;"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "13",
+      "texto": "II - desproporcionais ou desarrazoados; ou"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "13",
+      "texto": "III - que exijam trabalhos adicionais de análise, interpretação ou consolidação de dados e informações, ou serviço de produção ou tratamento de dados que não seja de competência do órgão ou entidade."
+    },
+    {
+      "tipo": "paragrafo",
+      "artigo": "13",
+      "texto": "Parágrafo único. Na hipótese do inciso III do caput, o órgão ou entidade deverá, caso tenha conhecimento, indicar o local onde se encontram as informações a partir das quais o requerente poderá realizar a interpretação, consolidação ou tratamento de dados."
+    },
+    {
+      "tipo": "artigo",
+      "artigo": "14",
+      "texto": "Art. 14. São vedadas exigências relativas aos motivos do pedido de acesso à informação."
+    },
+    {
+      "tipo": "titulo",
+      "artigo": null,
+      "texto": "Seção III"
+    },
+    {
+      "tipo": "texto",
+      "artigo": "14",
+      "texto": "Do Procedimento de Acesso à Informação"
+    },
+    {
+      "tipo": "artigo",
+      "artigo": "15",
+      "texto": "Art. 15. Recebido o pedido e estando a informação disponível, o acesso será imediato."
+    },
+    {
+      "tipo": "paragrafo",
+      "artigo": "15",
+      "texto": "§ 1º Caso não seja possível o acesso imediato, o órgão ou entidade deverá, no prazo de até vinte dias:"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "15",
+      "texto": "I - enviar a informação ao endereço físico ou eletrônico informado;"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "15",
+      "texto": "II - comunicar data, local e modo para realizar consulta à informação, efetuar reprodução ou obter certidão relativa à informação;"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "15",
+      "texto": "III - comunicar que não possui a informação ou que não tem conhecimento de sua existência;"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "15",
+      "texto": "IV - indicar, caso tenha conhecimento, o órgão ou entidade responsável pela informação ou que a detenha; ou"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "15",
+      "texto": "V - indicar as razões da negativa, total ou parcial, do acesso."
+    },
+    {
+      "tipo": "paragrafo",
+      "artigo": "15",
+      "texto": "§ 2º Nas hipóteses em que o pedido de acesso demandar manuseio de grande volume de documentos, ou a movimentação do documento puder comprometer sua regular tramitação, será adotada a medida prevista no inciso II do § 1º ."
+    },
+    {
+      "tipo": "paragrafo",
+      "artigo": "15",
+      "texto": "§ 3º Quando a manipulação puder prejudicar a integridade da informação ou do documento, o órgão ou entidade deverá indicar data, local e modo para consulta, ou disponibilizar cópia, com certificação de que confere com o original."
+    },
+    {
+      "tipo": "paragrafo",
+      "artigo": "15",
+      "texto": "§ 4º Na impossibilidade de obtenção de cópia de que trata o § 3º , o requerente poderá solicitar que, às suas expensas e sob supervisão de servidor público, a reprodução seja feita por outro meio que não ponha em risco a integridade do documento original."
+    },
+    {
+      "tipo": "artigo",
+      "artigo": "16",
+      "texto": "Art. 16. O prazo para resposta do pedido poderá ser prorrogado por dez dias, mediante justificativa encaminhada ao requerente antes do término do prazo inicial de vinte dias."
+    },
+    {
+      "tipo": "artigo",
+      "artigo": "17",
+      "texto": "Art. 17. Caso a informação esteja disponível ao público em formato impresso, eletrônico ou em outro meio de acesso universal, o órgão ou entidade deverá orientar o requerente quanto ao local e modo para consultar, obter ou reproduzir a informação."
+    },
+    {
+      "tipo": "paragrafo",
+      "artigo": "17",
+      "texto": "Parágrafo único. Na hipótese do caput o órgão ou entidade desobriga-se do fornecimento direto da informação, salvo se o requerente declarar não dispor de meios para consultar, obter ou reproduzir a informação."
+    },
+    {
+      "tipo": "artigo",
+      "artigo": "18",
+      "texto": "Art. 18. Quando o fornecimento da informação implicar reprodução de documentos, o órgão ou entidade, observado o prazo de resposta ao pedido, disponibilizará ao requerente Guia de Recolhimento da União - GRU ou documento equivalente, para pagamento dos custos dos serviços e dos materiais utilizados."
+    },
+    {
+      "tipo": "paragrafo",
+      "artigo": "18",
+      "texto": "Parágrafo único. A reprodução de documentos ocorrerá no prazo de dez dias, contado da comprovação do pagamento pelo requerente ou da entrega de declaração de pobreza por ele firmada, nos termos da Lei nº 7.115, de 1983, ressalvadas hipóteses justificadas em que, devido ao volume ou ao estado dos documentos, a reprodução demande prazo superior."
+    },
+    {
+      "tipo": "artigo",
+      "artigo": "19",
+      "texto": "Art. 19. Negado o pedido de acesso à informação, será enviada ao requerente, no prazo de resposta, comunicação com:"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "19",
+      "texto": "I - razões da negativa de acesso e seu fundamento legal;"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "19",
+      "texto": "II - possibilidade e prazo de recurso, com indicação da autoridade que o apreciará; e"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "19",
+      "texto": "III - possibilidade de apresentação de pedido de desclassificação da informação, quando for o caso, com indicação da autoridade classificadora que o apreciará."
+    },
+    {
+      "tipo": "paragrafo",
+      "artigo": "19",
+      "texto": "§1º As razões de negativa de acesso a informação classificada indicarão o fundamento legal da classificação, a autoridade que a classificou e o código de indexação do documento classificado."
+    },
+    {
+      "tipo": "paragrafo",
+      "artigo": "19",
+      "texto": "§ 2º Os órgãos e entidades disponibilizarão formulário padrão para apresentação de recurso e de pedido de desclassificação."
+    },
+    {
+      "tipo": "artigo",
+      "artigo": "20",
+      "texto": "Art. 20. O acesso a documento preparatório ou informação nele contida, utilizados como fundamento de tomada de decisão ou de ato administrativo, será assegurado a partir da edição do ato ou decisão."
+    },
+    {
+      "tipo": "paragrafo",
+      "artigo": "20",
+      "texto": "Parágrafo único. O Ministério da Fazenda e o Banco Central do Brasil classificarão os documentos que embasarem decisões de política econômica, tais como fiscal, tributária, monetária e regulatória."
+    },
+    {
+      "tipo": "titulo",
+      "artigo": null,
+      "texto": "Seção IV"
+    },
+    {
+      "tipo": "texto",
+      "artigo": "20",
+      "texto": "Dos Recursos"
+    },
+    {
+      "tipo": "artigo",
+      "artigo": "21",
+      "texto": "Art. 21. No caso de negativa de acesso à informação ou de não fornecimento das razões da negativa do acesso, poderá o requerente apresentar recurso no prazo de dez dias, contado da ciência da decisão, à autoridade hierarquicamente superior à que adotou a decisão, que deverá apreciá-lo no prazo de cinco dias, contado da sua apresentação."
+    },
+    {
+      "tipo": "paragrafo",
+      "artigo": "21",
+      "texto": "Parágrafo único. Desprovido o recurso de que trata o caput, poderá o requerente apresentar recurso no prazo de dez dias, contado da ciência da decisão, à autoridade máxima do órgão ou entidade, que deverá se manifestar em cinco dias contados do recebimento do recurso."
+    },
+    {
+      "tipo": "artigo",
+      "artigo": "22",
+      "texto": "Art. 22. No caso de omissão de resposta ao pedido de acesso à informação, o requerente poderá apresentar reclamação no prazo de dez dias à autoridade de monitoramento de que trata o art. 40 da Lei nº 12.527, de 2011, que deverá se manifestar no prazo de cinco dias, contado do recebimento da reclamação."
+    },
+    {
+      "tipo": "paragrafo",
+      "artigo": "22",
+      "texto": "§ 1º O prazo para apresentar reclamação começará trinta dias após a apresentação do pedido."
+    },
+    {
+      "tipo": "paragrafo",
+      "artigo": "22",
+      "texto": "§ 2º A autoridade máxima do órgão ou entidade poderá designar outra autoridade que lhe seja diretamente subordinada como responsável pelo recebimento e apreciação da reclamação."
+    },
+    {
+      "tipo": "artigo",
+      "artigo": "23",
+      "texto": "Art. 23. Desprovido o recurso de que trata o parágrafo único do art. 21 ou infrutífera a reclamação de que trata o art. 22, poderá o requerente apresentar recurso no prazo de dez dias, contado da ciência da decisão, à Controladoria-Geral da União, que deverá se manifestar no prazo de cinco dias, contado do recebimento do recurso."
+    },
+    {
+      "tipo": "paragrafo",
+      "artigo": "23",
+      "texto": "§ 1º A Controladoria-Geral da União poderá determinar que o órgão ou entidade preste esclarecimentos."
+    },
+    {
+      "tipo": "paragrafo",
+      "artigo": "23",
+      "texto": "§ 2º Provido o recurso, a Controladoria-Geral da União fixará prazo para o cumprimento da decisão pelo órgão ou entidade."
+    },
+    {
+      "tipo": "artigo",
+      "artigo": "24",
+      "texto": "Art. 24. No caso de negativa de acesso à informação, ou às razões da negativa do acesso de que trata o caput do art. 21, desprovido o recurso pela Controladoria-Geral da União, o requerente poderá apresentar, no prazo de dez dias, contado da ciência da decisão, recurso à Comissão Mista de Reavaliação de Informações, observados os procedimentos previstos no Capítulo VI."
+    },
+    {
+      "tipo": "titulo",
+      "artigo": null,
+      "texto": "CAPÍTULO V"
+    },
+    {
+      "tipo": "texto",
+      "artigo": "24",
+      "texto": "DAS INFORMAÇÕES CLASSIFICADAS EM GRAU DE SIGILO"
+    },
+    {
+      "tipo": "titulo",
+      "artigo": null,
+      "texto": "Seção I"
+    },
+    {
+      "tipo": "texto",
+      "artigo": "24",
+      "texto": "Da Classificação de Informações quanto ao Grau e Prazos de Sigilo"
+    },
+    {
+      "tipo": "artigo",
+      "artigo": "25",
+      "texto": "Art. 25. São passíveis de classificação as informações consideradas imprescindíveis à segurança da sociedade ou do Estado, cuja divulgação ou acesso irrestrito possam:"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "25",
+      "texto": "I - pôr em risco a defesa e a soberania nacionais ou a integridade do território nacional;"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "25",
+      "texto": "II - prejudicar ou pôr em risco a condução de negociações ou as relações internacionais do País;"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "25",
+      "texto": "III - prejudicar ou pôr em risco informações fornecidas em caráter sigiloso por outros Estados e organismos internacionais;"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "25",
+      "texto": "IV - pôr em risco a vida, a segurança ou a saúde da população;"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "25",
+      "texto": "V - oferecer elevado risco à estabilidade financeira, econômica ou monetária do País;"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "25",
+      "texto": "VI - prejudicar ou causar risco a planos ou operações estratégicos das Forças Armadas;"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "25",
+      "texto": "VII - prejudicar ou causar risco a projetos de pesquisa e desenvolvimento científico ou tecnológico, assim como a sistemas, bens, instalações ou áreas de interesse estratégico nacional, observado o disposto no inciso II do caput do art. 6º ;"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "25",
+      "texto": "VIII - pôr em risco a segurança de instituições ou de altas autoridades nacionais ou estrangeiras e seus familiares; ou"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "25",
+      "texto": "IX - comprometer atividades de inteligência, de investigação ou de fiscalização em andamento, relacionadas com prevenção ou repressão de infrações."
+    },
+    {
+      "tipo": "artigo",
+      "artigo": "26",
+      "texto": "Art. 26. A informação em poder dos órgãos e entidades, observado o seu teor e em razão de sua imprescindibilidade à segurança da sociedade ou do Estado, poderá ser classificada no grau ultrassecreto, secreto ou reservado."
+    },
+    {
+      "tipo": "artigo",
+      "artigo": "27",
+      "texto": "Art. 27. Para a classificação da informação em grau de sigilo, deverá ser observado o interesse público da informação e utilizado o critério menos restritivo possível, considerados:"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "27",
+      "texto": "I - a gravidade do risco ou dano à segurança da sociedade e do Estado; e"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "27",
+      "texto": "II - o prazo máximo de classificação em grau de sigilo ou o evento que defina seu termo final."
+    },
+    {
+      "tipo": "artigo",
+      "artigo": "28",
+      "texto": "Art. 28. Os prazos máximos de classificação são os seguintes:"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "28",
+      "texto": "I - grau ultrassecreto: vinte e cinco anos;"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "28",
+      "texto": "II - grau secreto: quinze anos; e"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "28",
+      "texto": "III - grau reservado: cinco anos."
+    },
+    {
+      "tipo": "texto",
+      "artigo": "28",
+      "texto": "(Revogado pelo Decreto nº 11.527, de 2023)"
+    },
+    {
+      "tipo": "paragrafo",
+      "artigo": "28",
+      "texto": "§ 1º Poderá ser estabelecida como termo final de restrição de acesso a ocorrência de determinado evento, observados os prazos máximos de classificação. (Incluído pelo Decreto nº 11.527, de 2023)"
+    },
+    {
+      "tipo": "paragrafo",
+      "artigo": "28",
+      "texto": "§ 2º Expirado o prazo de classificação sem que o órgão ou a entidade tenha tornado a informação de acesso público, nos termos do disposto no § 4º do art. 24 da Lei nº 12.527, de 2011 , a Controladoria-Geral da União notificará a autoridade competente para que adote as providências cabíveis no prazo de trinta dias. (Incluído pelo Decreto nº 11.527, de 2023)"
+    },
+    {
+      "tipo": "artigo",
+      "artigo": "29",
+      "texto": "Art. 29. As informações que puderem colocar em risco a segurança do Presidente da República, Vice-Presidente e seus cônjuges e filhos serão classificadas no grau reservado e ficarão sob sigilo até o término do mandato em exercício ou do último mandato, em caso de reeleição."
+    },
+    {
+      "tipo": "artigo",
+      "artigo": "30",
+      "texto": "Art. 30. A classificação de informação é de competência:"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "30",
+      "texto": "I - no grau ultrassecreto, das seguintes autoridades:"
+    },
+    {
+      "tipo": "alinea",
+      "artigo": "30",
+      "texto": "a) Presidente da República;"
+    },
+    {
+      "tipo": "alinea",
+      "artigo": "30",
+      "texto": "b) Vice-Presidente da República;"
+    },
+    {
+      "tipo": "alinea",
+      "artigo": "30",
+      "texto": "c) Ministros de Estado e autoridades com as mesmas prerrogativas;"
+    },
+    {
+      "tipo": "alinea",
+      "artigo": "30",
+      "texto": "d) Comandantes da Marinha, do Exército, da Aeronáutica; e"
+    },
+    {
+      "tipo": "alinea",
+      "artigo": "30",
+      "texto": "e) Chefes de Missões Diplomáticas e Consulares permanentes no exterior;"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "30",
+      "texto": "II - no grau secreto, das autoridades referidas no inciso I do caput, dos titulares de autarquias, fundações, empresas públicas e sociedades de economia mista; e"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "30",
+      "texto": "III - no grau reservado, das autoridades referidas nos incisos I e II do caput e das que exerçam funções de direção, comando ou chefia do Grupo-Direção e Assessoramento Superiores - DAS , nível DAS 101.5 ou superior, e seus equivalentes."
+    },
+    {
+      "tipo": "paragrafo",
+      "artigo": "30",
+      "texto": "§ 1º É vedada a delegação da competência de classificação nos graus de sigilo ultrassecreto ou secreto, ressalvado o disposto no § 7º. (Redação dada pelo Decreto nº 11.133, de 2022)"
+    },
+    {
+      "tipo": "paragrafo",
+      "artigo": "30",
+      "texto": "§ 2º O dirigente máximo do órgão ou entidade poderá delegar a competência para classificação no grau reservado a agente público que exerça função de direção, comando ou chefia. (Repristinado pelo Decreto nº 9.716, de 2019)"
+    },
+    {
+      "tipo": "paragrafo",
+      "artigo": "30",
+      "texto": "§ 3º É vedada a subdelegação da competência de que trata o § 2º . (Repristinado pelo Decreto nº 9.716, de 2019)"
+    },
+    {
+      "tipo": "paragrafo",
+      "artigo": "30",
+      "texto": "§ 4º Os agentes públicos referidos no § 2º deverão dar ciência do ato de classificação à autoridade delegante, no prazo de noventa dias. (Repristinado pelo Decreto nº 9.716, de 2019)"
+    },
+    {
+      "tipo": "paragrafo",
+      "artigo": "30",
+      "texto": "§ 5º A classificação de informação no grau ultrassecreto pelas autoridades previstas nas alíneas “d” e “e” do inciso I do caput deverá ser ratificada pelo Ministro de Estado, no prazo de trinta dias."
+    },
+    {
+      "tipo": "paragrafo",
+      "artigo": "30",
+      "texto": "§ 6º Enquanto não ratificada, a classificação de que trata o § 5º considera-se válida, para todos os efeitos legais."
+    },
+    {
+      "tipo": "paragrafo",
+      "artigo": "30",
+      "texto": "§ 7º Fica delegada ao Presidente do Banco Central do Brasil a competência de que trata a alínea “a” do inciso I do caput , para a classificação de informação no grau ultrassecreto no âmbito do Banco Central do Brasil, vedada a subdelegação. (Incluído pelo Decreto nº 11.133, de 2022)"
+    },
+    {
+      "tipo": "titulo",
+      "artigo": null,
+      "texto": "Seção II"
+    },
+    {
+      "tipo": "texto",
+      "artigo": "30",
+      "texto": "Dos Procedimentos para Classificação de Informação"
+    },
+    {
+      "tipo": "artigo",
+      "artigo": "31",
+      "texto": "Art. 31. A decisão que classificar a informação em qualquer grau de sigilo deverá ser formalizada no Termo de Classificação de Informação - TCI, conforme modelo contido no Anexo, e conterá o seguinte:"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "31",
+      "texto": "I - código de indexação de documento;"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "31",
+      "texto": "II - grau de sigilo;"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "31",
+      "texto": "III - categoria na qual se enquadra a informação;"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "31",
+      "texto": "IV - tipo de documento;"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "31",
+      "texto": "V - data da produção do documento;"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "31",
+      "texto": "VI - indicação de dispositivo legal que fundamenta a classificação;"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "31",
+      "texto": "VII - razões da classificação, observados os critérios estabelecidos no art. 27, com a justificativa para o grau de sigilo adotado; (Redação dada pelo Decreto nº 11.527, de 2023)"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "31",
+      "texto": "VII-A - assunto a que se refere a informação, com a descrição de elementos mínimos que permitam a identificação do tema de que trata a classificação; (Incluído pelo Decreto nº 11.527, de 2023)"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "31",
+      "texto": "VIII - indicação do prazo de sigilo, contado em anos, meses ou dias, ou do evento que defina o seu termo final, observados os limites previstos no art. 28;"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "31",
+      "texto": "IX - data da classificação; e"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "31",
+      "texto": "X - identificação da autoridade que classificou a informação."
+    },
+    {
+      "tipo": "paragrafo",
+      "artigo": "31",
+      "texto": "§ 1º O TCI seguirá anexo à informação."
+    },
+    {
+      "tipo": "paragrafo",
+      "artigo": "31",
+      "texto": "§ 2º As informações previstas no inciso VII do caput deverão ser mantidas no mesmo grau de sigilo que a informação classificada."
+    },
+    {
+      "tipo": "paragrafo",
+      "artigo": "31",
+      "texto": "§ 3º A ratificação da classificação de que trata o § 5º do art. 30 deverá ser registrada no TCI."
+    },
+    {
+      "tipo": "artigo",
+      "artigo": "32",
+      "texto": "Art. 32. A autoridade classificadora ou outro agente público que classificar a informação deverá enviar, no prazo de trinta dias, contado da data da decisão de classificação ou de sua ratificação, as informações previstas no caput do art. 31 à: (Redação dada pelo Decreto nº 11.527, de 2023)"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "32",
+      "texto": "I - Comissão Mista de Reavaliação de Informações, no caso de informações classificadas no grau ultrassecreto ou secreto; ou (Incluído pelo Decreto nº 11.527, de 2023)"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "32",
+      "texto": "II - Controladoria-Geral da União, no caso de informações classificadas em qualquer grau de sigilo, ressalvado o envio das informações de que trata o inciso VII do caput do art. 31. (Incluído pelo Decreto nº 11.527, de 2023) Vigência"
+    },
+    {
+      "tipo": "paragrafo",
+      "artigo": "32",
+      "texto": "§ 1º Na hipótese de que trata o inciso II do caput , quando identificar, no desempenho das competências previstas no art. 68, a partir do exame dos elementos públicos que compõem o TCI, indícios de erro na classificação da informação, a Controladoria-Geral da União deverá: (Incluído pelo Decreto nº 11.527, de 2023)"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "32",
+      "texto": "I - notificar a autoridade classificadora, que decidirá sobre a reavaliação da classificação no prazo de trinta dias; e (Incluído pelo Decreto nº 11.527, de 2023)"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "32",
+      "texto": "II - informar a Comissão Mista de Reavaliação de Informações, no caso de informações classificadas no grau ultrassecreto ou secreto, para fins do disposto no inciso I do caput do art. 47. (Incluído pelo Decreto nº 11.527, de 2023)"
+    },
+    {
+      "tipo": "paragrafo",
+      "artigo": "32",
+      "texto": "§ 2º Os indícios de erro a que se refere o § 1º serão considerados quanto: (Incluído pelo Decreto nº 11.527, de 2023)"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "32",
+      "texto": "I - ao não enquadramento do assunto de que trata o inciso VII-A do caput do art. 31 nas hipóteses legais de sigilo; e (Incluído pelo Decreto nº 11.527, de 2023)"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "32",
+      "texto": "II - a não adequação do grau de sigilo. (Incluído pelo Decreto nº 11.527, de 2023)"
+    },
+    {
+      "tipo": "artigo",
+      "artigo": "33",
+      "texto": "Art. 33. Na hipótese de documento que contenha informações classificadas em diferentes graus de sigilo, será atribuído ao documento tratamento do grau de sigilo mais elevado, ficando assegurado o acesso às partes não classificadas por meio de certidão, extrato ou cópia, com ocultação da parte sob sigilo ."
+    },
+    {
+      "tipo": "artigo",
+      "artigo": "34",
+      "texto": "Art. 34. Os órgãos e entidades poderão constituir Comissão Permanente de Avaliação de Documentos Sigilosos - CPADS, com as seguintes atribuições:"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "34",
+      "texto": "I - opinar sobre a informação produzida no âmbito de sua atuação para fins de classificação em qualquer grau de sigilo;"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "34",
+      "texto": "II - assessorar a autoridade classificadora ou a autoridade hierarquicamente superior quanto à desclassificação, reclassificação ou reavaliação de informação classificada em qualquer grau de sigilo;"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "34",
+      "texto": "III - propor o destino final das informações desclassificadas, indicando os documentos para guarda permanente, observado o disposto na Lei nº 8.159, de 8 de janeiro de 1991 ; e"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "34",
+      "texto": "IV - subsidiar a elaboração do rol anual de informações desclassificadas e documentos classificados em cada grau de sigilo, a ser disponibilizado na Internet."
+    },
+    {
+      "tipo": "titulo",
+      "artigo": null,
+      "texto": "Seção III"
+    },
+    {
+      "tipo": "texto",
+      "artigo": "34",
+      "texto": "Da Desclassificação e Reavaliação da Informação Classificada em Grau de Sigilo"
+    },
+    {
+      "tipo": "artigo",
+      "artigo": "35",
+      "texto": "Art. 35. A classificação das informações será reavaliada pela autoridade classificadora ou por autoridade hierarquicamente superior, mediante provocação ou de ofício, para desclassificação ou redução do prazo de sigilo."
+    },
+    {
+      "tipo": "paragrafo",
+      "artigo": "35",
+      "texto": "Parágrafo único. Para o cumprimento do disposto no caput, além do disposto no art. 27, deverá ser observado:"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "35",
+      "texto": "I - o prazo máximo de restrição de acesso à informação, previsto no art. 28;"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "35",
+      "texto": "II - o prazo máximo de quatro anos para revisão de ofício das informações classificadas no grau ultrassecreto ou secreto, previsto no inciso I do caput do art. 47;"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "35",
+      "texto": "III - a permanência das razões da classificação;"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "35",
+      "texto": "IV - a possibilidade de danos ou riscos decorrentes da divulgação ou acesso irrestrito da informação; e"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "35",
+      "texto": "V - a peculiaridade das informações produzidas no exterior por autoridades ou agentes públicos."
+    },
+    {
+      "tipo": "artigo",
+      "artigo": "36",
+      "texto": "Art. 36. O pedido de desclassificação ou de reavaliação da classificação poderá ser apresentado aos órgãos e entidades independente de existir prévio pedido de acesso à informação."
+    },
+    {
+      "tipo": "paragrafo",
+      "artigo": "36",
+      "texto": "Parágrafo único. O pedido de que trata o caput será endereçado à autoridade classificadora, que decidirá no prazo de trinta dias."
+    },
+    {
+      "tipo": "artigo",
+      "artigo": "37",
+      "texto": "Art. 37. Negado o pedido de desclassificação ou de reavaliação pela autoridade classificadora, o requerente poderá apresentar recurso no prazo de dez dias, contado da ciência da negativa, ao Ministro de Estado ou à autoridade com as mesmas prerrogativas , que decidirá no prazo de trinta dias."
+    },
+    {
+      "tipo": "paragrafo",
+      "artigo": "37",
+      "texto": "§ 1º Nos casos em que a autoridade classificadora esteja vinculada a autarquia, fundação, empresa pública ou sociedade de economia mista, o recurso será apresentado ao dirigente máximo da entidade ."
+    },
+    {
+      "tipo": "paragrafo",
+      "artigo": "37",
+      "texto": "§ 2º No caso das Forças Armadas, o recurso será apresentado primeiramente perante o respectivo Comandante, e, em caso de negativa, ao Ministro de Estado da Defesa."
+    },
+    {
+      "tipo": "paragrafo",
+      "artigo": "37",
+      "texto": "§ 3º No caso de informações produzidas por autoridades ou agentes públicos no exterior, o requerimento de desclassificação e reavaliação será apreciado pela autoridade hierarquicamente superior que estiver em território brasileiro."
+    },
+    {
+      "tipo": "paragrafo",
+      "artigo": "37",
+      "texto": "§ 4º Desprovido o recurso de que tratam o caput e os §§1º a 3º , poderá o requerente apresentar recurso à Comissão Mista de Reavaliação de Informações, no prazo de dez dias, contado da ciência da decisão."
+    },
+    {
+      "tipo": "artigo",
+      "artigo": "38",
+      "texto": "Art. 38. A decisão da desclassificação, reclassificação ou redução do prazo de sigilo de informações classificadas deverá constar das capas dos processos, se houver, e de campo apropriado no TCI."
+    },
+    {
+      "tipo": "titulo",
+      "artigo": null,
+      "texto": "Seção IV"
+    },
+    {
+      "tipo": "titulo",
+      "artigo": null,
+      "texto": "Disposições Gerais"
+    },
+    {
+      "tipo": "artigo",
+      "artigo": "39",
+      "texto": "Art. 39. As informações classificadas no grau ultrassecreto ou secreto serão definitivamente preservadas, nos termos da Lei nº 8.159, de 1991, observados os procedimentos de restrição de acesso enquanto vigorar o prazo da classificação."
+    },
+    {
+      "tipo": "artigo",
+      "artigo": "40",
+      "texto": "Art. 40. As informações classificadas como documentos de guarda permanente que forem objeto de desclassificação serão encaminhadas ao Arquivo Nacional, ao arquivo permanente do órgão público, da entidade pública ou da instituição de caráter público, para fins de organização, preservação e acesso."
+    },
+    {
+      "tipo": "artigo",
+      "artigo": "41",
+      "texto": "Art. 41. As informações sobre condutas que impliquem violação dos direitos humanos praticada por agentes públicos ou a mando de autoridades públicas não poderão ser objeto de classificação em qualquer grau de sigilo nem ter seu acesso negado."
+    },
+    {
+      "tipo": "artigo",
+      "artigo": "42",
+      "texto": "Art. 42. Não poderá ser negado acesso às informações necessárias à tutela judicial ou administrativa de direitos fundamentais."
+    },
+    {
+      "tipo": "paragrafo",
+      "artigo": "42",
+      "texto": "Parágrafo único. O requerente deverá apresentar razões que demonstrem a existência de nexo entre as informações requeridas e o direito que se pretende proteger."
+    },
+    {
+      "tipo": "artigo",
+      "artigo": "43",
+      "texto": "Art. 43. O acesso, a divulgação e o tratamento de informação classificada em qualquer grau de sigilo ficarão restritos a pessoas que tenham necessidade de conhecê-la e que sejam credenciadas segundo as normas fixadas pelo Núcleo de Segurança e Credenciamento, instituído no âmbito do Gabinete de Segurança Institucional da Presidência da República, sem prejuízo das atribuições de agentes públicos autorizados por lei."
+    },
+    {
+      "tipo": "artigo",
+      "artigo": "44",
+      "texto": "Art. 44. As autoridades do Poder Executivo federal adotarão as providências necessárias para que o pessoal a elas subordinado conheça as normas e observe as medidas e procedimentos de segurança para tratamento de informações classificadas em qualquer grau de sigilo."
+    },
+    {
+      "tipo": "paragrafo",
+      "artigo": "44",
+      "texto": "Parágrafo único. A pessoa natural ou entidade privada que, em razão de qualquer vínculo com o Poder Público, executar atividades de tratamento de informações classificadas, adotará as providências necessárias para que seus empregados, prepostos ou representantes observem as medidas e procedimentos de segurança das informações."
+    },
+    {
+      "tipo": "artigo",
+      "artigo": "45",
+      "texto": "Art. 45. A autoridade máxima de cada órgão ou entidade publicará anualmente, até o dia 1º de junho, em sítio na Internet:"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "45",
+      "texto": "I - rol das informações desclassificadas nos últimos doze meses;"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "45",
+      "texto": "II - rol das informações classificadas em cada grau de sigilo, que deverá conter:"
+    },
+    {
+      "tipo": "alinea",
+      "artigo": "45",
+      "texto": "a) código de indexação de documento;"
+    },
+    {
+      "tipo": "alinea",
+      "artigo": "45",
+      "texto": "b) categoria na qual se enquadra a informação;"
+    },
+    {
+      "tipo": "alinea",
+      "artigo": "45",
+      "texto": "c) indicação de dispositivo legal que fundamenta a classificação; (Redação dada pelo Decreto nº 11.527, de 2023)"
+    },
+    {
+      "tipo": "alinea",
+      "artigo": "45",
+      "texto": "d) data da produção da informação, data da classificação e prazo da classificação; e (Redação dada pelo Decreto nº 11.527, de 2023)"
+    },
+    {
+      "tipo": "alinea",
+      "artigo": "45",
+      "texto": "e) assunto da informação classificada de que trata o inciso VII-A do caput do art. 31; (Incluído pelo Decreto nº 11.527, de 2023) Vigência"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "45",
+      "texto": "III - relatório estatístico com a quantidade de pedidos de acesso à informação recebidos, atendidos e indeferidos; e"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "45",
+      "texto": "IV - informações estatísticas agregadas dos requerentes."
+    },
+    {
+      "tipo": "paragrafo",
+      "artigo": "45",
+      "texto": "Parágrafo único. Qualquer revisão ou reavaliação das informações classificadas, quanto ao grau de sigilo ou ao prazo de classificação, será atualizada, no prazo de trinta dias, no rol previsto no inciso II do caput . (Redação dada pelo Decreto nº 11.527, de 2023)"
+    },
+    {
+      "tipo": "titulo",
+      "artigo": null,
+      "texto": "CAPÍTULO VI"
+    },
+    {
+      "tipo": "titulo",
+      "artigo": null,
+      "texto": "DA COMISSÃO MISTA DE REAVALIAÇÃO DE INFORMAÇÕES CLASSIFICADAS"
+    },
+    {
+      "tipo": "artigo",
+      "artigo": "46",
+      "texto": "Art. 46. A Comissão Mista de Reavaliação de Informações, instituída nos termos do § 1º do art. 35 da Lei nº 12.527, de 2011, será integrada pelos titulares dos seguintes órgãos:"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "46",
+      "texto": "I - Casa Civil da Presidência da República, que a presidirá;"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "46",
+      "texto": "II - Advocacia-Geral da União; (Redação dada pelo Decreto nº 11.489, de 2023)"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "46",
+      "texto": "III - Controladoria-Geral da União; (Redação dada pelo Decreto nº 11.489, de 2023)"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "46",
+      "texto": "IV - Gabinete de Segurança Institucional da Presidência da República; (Redação dada pelo Decreto nº 11.489, de 2023)"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "46",
+      "texto": "V - M"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "46",
+      "texto": "V - Ministério da Defesa; (Redação dada pelo Decreto nº 11.489, de 2023)"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "46",
+      "texto": "VI - Ministério dos Direitos Humanos e da Cidadania; (Redação dada pelo Decreto nº 11.489, de 2023)"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "46",
+      "texto": "VII - Ministério da Fazenda; (Redação dada pelo Decreto nº 11.489, de 2023)"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "46",
+      "texto": "VIII - Ministério da Gestão e da Inovação em Serviços Públicos; (Redação dada pelo Decreto nº 11.489, de 2023)"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "46",
+      "texto": "IX - Ministério da Justiça e Segurança Pública; e (Redação dada pelo Decreto nº 11.489, de 2023)"
+    },
+    {
+      "tipo": "texto",
+      "artigo": "46",
+      "texto": "(Revogado pelo Decreto nº 9.690, de 2019)"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "46",
+      "texto": "XI - Ministério das Relações Exteriores. (Incluído pelo Decreto nº 11.489, de 2023)"
+    },
+    {
+      "tipo": "paragrafo",
+      "artigo": "46",
+      "texto": "Parágrafo único. Cada integrante indicará suplente a ser designado por ato do Presidente da Comissão."
+    },
+    {
+      "tipo": "artigo",
+      "artigo": "47",
+      "texto": "Art. 47. Compete à Comissão Mista de Reavaliação de Informações :"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "47",
+      "texto": "I - rever, de ofício ou mediante provocação, a classificação de informação no grau ultrassecreto ou secreto ou sua reavaliação, no máximo a cada quatro anos;"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "47",
+      "texto": "II - requisitar da autoridade que classificar informação no grau ultrassecreto ou secreto esclarecimento ou conteúdo, parcial ou integral, da informação, quando as informações constantes do TCI não forem suficientes para a revisão da classificação;"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "47",
+      "texto": "III - decidir recursos apresentados contra decisão proferida:"
+    },
+    {
+      "tipo": "alinea",
+      "artigo": "47",
+      "texto": "a) pela Controladoria-Geral da União, em grau recursal, a pedido de acesso à informação ou de abertura de base de dados, ou às razões da negativa de acesso à informação ou de abertura de base de dados; ou (Redação dada pelo Decreto nº 9.690, de 2019)"
+    },
+    {
+      "tipo": "alinea",
+      "artigo": "47",
+      "texto": "b) pelo Ministro de Estado ou autoridade com a mesma prerrogativa, em grau recursal, a pedido de desclassificação ou reavaliação de informação classificada;"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "47",
+      "texto": "IV - prorrogar por uma única vez, e por período determinado não superior a vinte e cinco anos, o prazo de sigilo de informação classificada no grau ultrassecreto, enquanto seu acesso ou divulgação puder ocasionar ameaça externa à soberania nacional, à integridade do território nacional ou grave risco às relações internacionais do País, limitado ao máximo de cinquenta anos o prazo total da classificação; e"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "47",
+      "texto": "V - estabelecer orientações normativas de caráter geral a fim de suprir eventuais lacunas na aplicação da Lei nº 12.527, de 2011."
+    },
+    {
+      "tipo": "paragrafo",
+      "artigo": "47",
+      "texto": "Parágrafo único. A não deliberação sobre a revisão de ofício no prazo previsto no inciso I do caput implicará a desclassificação automática das informações."
+    },
+    {
+      "tipo": "artigo",
+      "artigo": "48",
+      "texto": "Art. 48. A Comissão Mista de Reavaliação de Informações se reunirá, ordinariamente, uma vez por mês, e, extraordinariamente, sempre que convocada por seu Presidente."
+    },
+    {
+      "tipo": "paragrafo",
+      "artigo": "48",
+      "texto": "Parágrafo único. As reuniões serão realizadas com a presença de no mínimo seis integrantes."
+    },
+    {
+      "tipo": "artigo",
+      "artigo": "49",
+      "texto": "Art. 49. Os requerimentos de prorrogação do prazo de classificação de informação no grau ultrassecreto, a que se refere o inciso IV do caput do art. 47, deverão ser encaminhados à Comissão Mista de Reavaliação de Informações em até um ano antes do vencimento do termo final de restrição de acesso."
+    },
+    {
+      "tipo": "paragrafo",
+      "artigo": "49",
+      "texto": "Parágrafo único. O requerimento de prorrogação do prazo de sigilo de informação classificada no grau ultrassecreto deverá ser apreciado, impreterivelmente, em até três sessões subsequentes à data de sua autuação, ficando sobrestadas, até que se ultime a votação, todas as demais deliberações da Comissão."
+    },
+    {
+      "tipo": "artigo",
+      "artigo": "50",
+      "texto": "Art. 50. A Comissão Mista de Reavaliação de Informações deverá apreciar os recursos previstos no inciso III do caput do art. 47, impreterivelmente, até a terceira reunião ordinária subsequente à data de sua autuação."
+    },
+    {
+      "tipo": "artigo",
+      "artigo": "51",
+      "texto": "Art. 51. A revisão de ofício da informação classificada no grau ultrassecreto ou secreto será apreciada em até três sessões anteriores à data de sua desclassificação automática."
+    },
+    {
+      "tipo": "artigo",
+      "artigo": "52",
+      "texto": "Art. 52. As deliberações da Comissão Mista de Reavaliação de Informações serão tomadas:"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "52",
+      "texto": "I - por maioria absoluta, quando envolverem as competências previstas nos incisos I e IV do caput do art.47; e"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "52",
+      "texto": "II - por maioria simples dos votos, nos demais casos."
+    },
+    {
+      "tipo": "paragrafo",
+      "artigo": "52",
+      "texto": "Parágrafo único. A Casa Civil da Presidência da República poderá exercer, além do voto ordinário, o voto de qualidade para desempate."
+    },
+    {
+      "tipo": "artigo",
+      "artigo": "53",
+      "texto": "Art. 53. A Casa Civil da Presidência da República exercerá as funções de Secretaria-Executiva da Comissão Mista de Reavaliação de Informações , cujas competências serão definidas em regimento interno."
+    },
+    {
+      "tipo": "artigo",
+      "artigo": "54",
+      "texto": "Art. 54. A Comissão Mista de Reavaliação de Informações aprovará, por maioria absoluta, regimento interno que disporá sobre sua organização e funcionamento."
+    },
+    {
+      "tipo": "paragrafo",
+      "artigo": "54",
+      "texto": "Parágrafo único. O regimento interno deverá ser publicado no Diário Oficial da União no prazo de noventa dias após a instalação da Comissão."
+    },
+    {
+      "tipo": "titulo",
+      "artigo": null,
+      "texto": "CAPÍTULO VII"
+    },
+    {
+      "tipo": "texto",
+      "artigo": "54",
+      "texto": "DAS INFORMAÇÕES PESSOAIS"
+    },
+    {
+      "tipo": "artigo",
+      "artigo": "55",
+      "texto": "Art. 55. As informações pessoais relativas à intimidade, vida privada, honra e imagem detidas pelos órgãos e entidades:"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "55",
+      "texto": "I - terão acesso restrito a agentes públicos legalmente autorizados e a pessoa a que se referirem, independentemente de classificação de sigilo, pelo prazo máximo de cem anos a contar da data de sua produção; e"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "55",
+      "texto": "II - poderão ter sua divulgação ou acesso por terceiros autorizados por previsão legal ou consentimento expresso da pessoa a que se referirem."
+    },
+    {
+      "tipo": "paragrafo",
+      "artigo": "55",
+      "texto": "Parágrafo único. Caso o titular das informações pessoais esteja morto ou ausente, os direitos de que trata este artigo assistem ao cônjuge ou companheiro, aos descendentes ou ascendentes, conforme o disposto no parágrafo único do art. 20 da Lei nº 10.406, de 10 de janeiro de 2002, e na Lei nº 9.278, de 10 de maio de 1996."
+    },
+    {
+      "tipo": "artigo",
+      "artigo": "56",
+      "texto": "Art. 56. O tratamento das informações pessoais deve ser feito de forma transparente e com respeito à intimidade, vida privada, honra e imagem das pessoas, bem como às liberdades e garantias individuais."
+    },
+    {
+      "tipo": "artigo",
+      "artigo": "57",
+      "texto": "Art. 57. O consentimento referido no inciso II do caput do art. 55 não será exigido quando o acesso à informação pessoal for necessário:"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "57",
+      "texto": "I - à prevenção e diagnóstico médico, quando a pessoa estiver física ou legalmente incapaz, e para utilização exclusivamente para o tratamento médico;"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "57",
+      "texto": "II - à realização de estatísticas e pesquisas científicas de evidente interesse público ou geral, previstos em lei, vedada a identificação da pessoa a que a informação se referir;"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "57",
+      "texto": "III - ao cumprimento de decisão judicial;"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "57",
+      "texto": "IV - à defesa de direitos humanos de terceiros; ou"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "57",
+      "texto": "V - à proteção do interesse público geral e preponderante."
+    },
+    {
+      "tipo": "artigo",
+      "artigo": "58",
+      "texto": "Art. 58. A restrição de acesso a informações pessoais de que trata o art. 55 não poderá ser invocada quando: (Redação dada pelo Decreto nº 11.527, de 2023)"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "58",
+      "texto": "I - houver o intuito de prejudicar processo de apuração de irregularidades conduzido pelo Poder Público, em que o titular das informações seja parte ou interessado; (Redação dada pelo Decreto nº 11.527, de 2023)"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "58",
+      "texto": "II - as informações pessoais não classificadas estiverem contidas em conjuntos de documentos necessários à recuperação de fatos históricos de maior relevância; ou (Redação dada pelo Decreto nº 11.527, de 2023)"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "58",
+      "texto": "III - for possível o tratamento e a proteção do dado por meio da ocultação, da anonimização ou da pseudonimização das informações pessoais relativas à intimidade, à vida privada, à honra e à imagem. (Incluído pelo Decreto nº 11.527, de 2023)"
+    },
+    {
+      "tipo": "artigo",
+      "artigo": "59",
+      "texto": "Art. 59. O dirigente máximo do órgão ou entidade poderá, de ofício ou mediante provocação, reconhecer a incidência da hipótese do inciso II do caput do art. 58, de forma fundamentada, sobre documentos que tenha produzido ou acumulado, e que estejam sob sua guarda."
+    },
+    {
+      "tipo": "paragrafo",
+      "artigo": "59",
+      "texto": "§ 1º Para subsidiar a decisão de reconhecimento de que trata o caput, o órgão ou entidade poderá solicitar a universidades, instituições de pesquisa ou outras entidades com notória experiência em pesquisa historiográfica a emissão de parecer sobre a questão."
+    },
+    {
+      "tipo": "paragrafo",
+      "artigo": "59",
+      "texto": "§ 2º A decisão de reconhecimento de que trata o caput será precedida de publicação de extrato da informação, com descrição resumida do assunto, origem e período do conjunto de documentos a serem considerados de acesso irrestrito, com antecedência de no mínimo trinta dias."
+    },
+    {
+      "tipo": "paragrafo",
+      "artigo": "59",
+      "texto": "§ 3º Após a decisão de reconhecimento de que trata o § 2º , os documentos serão considerados de acesso irrestrito ao público."
+    },
+    {
+      "tipo": "paragrafo",
+      "artigo": "59",
+      "texto": "§ 4º Na hipótese de documentos de elevado valor histórico destinados à guarda permanente, caberá ao dirigente máximo do Arquivo Nacional, ou à autoridade responsável pelo arquivo do órgão ou entidade pública que os receber, decidir, após seu recolhimento, sobre o reconhecimento, observado o procedimento previsto neste artigo."
+    },
+    {
+      "tipo": "artigo",
+      "artigo": "60",
+      "texto": "Art. 60. O pedido de acesso a informações pessoais observará os procedimentos previstos no Capítulo IV e estará condicionado à comprovação da identidade do requerente."
+    },
+    {
+      "tipo": "paragrafo",
+      "artigo": "60",
+      "texto": "Parágrafo único. O pedido de acesso a informações pessoais por terceiros deverá ainda estar acompanhado de:"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "60",
+      "texto": "I - comprovação do consentimento expresso de que trata o inciso II do caput do art. 55, por meio de procuração;"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "60",
+      "texto": "II - comprovação das hipóteses previstas no art. 58;"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "60",
+      "texto": "III - demonstração do interesse pela recuperação de fatos históricos de maior relevância, observados os procedimentos previstos no art. 59; ou"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "60",
+      "texto": "IV - demonstração da necessidade do acesso à informação requerida para a defesa dos direitos humanos ou para a proteção do interesse público e geral preponderante."
+    },
+    {
+      "tipo": "artigo",
+      "artigo": "61",
+      "texto": "Art. 61. O acesso à informação pessoal por terceiros será condicionado à assinatura de um termo de responsabilidade, que disporá sobre a finalidade e a destinação que fundamentaram sua autorização, sobre as obrigações a que se submeterá o requerente."
+    },
+    {
+      "tipo": "paragrafo",
+      "artigo": "61",
+      "texto": "§ 1º A utilização de informação pessoal por terceiros vincula-se à finalidade e à destinação que fundamentaram a autorização do acesso, vedada sua utilização de maneira diversa."
+    },
+    {
+      "tipo": "paragrafo",
+      "artigo": "61",
+      "texto": "§ 2º Aquele que obtiver acesso às informações pessoais de terceiros será responsabilizado por seu uso indevido, na forma da lei."
+    },
+    {
+      "tipo": "artigo",
+      "artigo": "62",
+      "texto": "Art. 62. Aplica-se, no que couber, a Lei nº 9.507, de 12 de novembro de 1997, em relação à informação de pessoa, natural ou jurídica, constante de registro ou banco de dados de órgãos ou entidades governamentais ou de caráter público."
+    },
+    {
+      "tipo": "titulo",
+      "artigo": null,
+      "texto": "CAPÍTULO VIII"
+    },
+    {
+      "tipo": "texto",
+      "artigo": "62",
+      "texto": "DAS ENTIDADES PRIVADAS SEM FINS LUCRATIVOS"
+    },
+    {
+      "tipo": "artigo",
+      "artigo": "63",
+      "texto": "Art. 63. As entidades privadas sem fins lucrativos que receberem recursos públicos para realização de ações de interesse público deverão dar publicidade às seguintes informações:"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "63",
+      "texto": "I - cópia do estatuto social atualizado da entidade;"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "63",
+      "texto": "II - relação nominal atualizada dos dirigentes da entidade; e"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "63",
+      "texto": "III - cópia integral dos convênios, contratos, termos de parcerias, acordos, ajustes ou instrumentos congêneres realizados com o Poder Executivo federal, respectivos aditivos, e relatórios finais de prestação de contas, na forma da legislação aplicável."
+    },
+    {
+      "tipo": "paragrafo",
+      "artigo": "63",
+      "texto": "§ 1º As informações de que trata o caput serão divulgadas em sítio na Internet da entidade privada e em quadro de avisos de amplo acesso público em sua sede."
+    },
+    {
+      "tipo": "paragrafo",
+      "artigo": "63",
+      "texto": "§ 2º A divulgação em sítio na Internet referida no §1º poderá ser dispensada, por decisão do órgão ou entidade pública, e mediante expressa justificação da entidade, nos casos de entidades privadas sem fins lucrativos que não disponham de meios para realizá-la."
+    },
+    {
+      "tipo": "paragrafo",
+      "artigo": "63",
+      "texto": "§ 3º As informações de que trata o caput deverão ser publicadas a partir da celebração do convênio, contrato, termo de parceria, acordo, ajuste ou instrumento congênere, serão atualizadas periodicamente e ficarão disponíveis até cento e oitenta dias após a entrega da prestação de contas final."
+    },
+    {
+      "tipo": "artigo",
+      "artigo": "64",
+      "texto": "Art. 64. Os pedidos de informação referentes aos convênios, contratos, termos de parcerias, acordos, ajustes ou instrumentos congêneres previstos no art. 63 deverão ser apresentados diretamente aos órgãos e entidades responsáveis pelo repasse de recursos."
+    },
+    {
+      "tipo": "texto",
+      "artigo": "64",
+      "texto": "(Revogado pelo Decreto nº 11.527, de 2023)"
+    }
+  ]
+}

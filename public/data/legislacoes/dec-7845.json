@@ -1,0 +1,1577 @@
+{
+  "id": "dec-7845",
+  "titulo": "Decreto nº 7.845/2012",
+  "subtitulo": "Procedimentos para credenciamento de segurança e tratamento de informação classificada",
+  "eixo": "Direito Administrativo, Ética e Transparência",
+  "disciplinas": [
+    "direito-adm"
+  ],
+  "url": "https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2012/decreto/d7845.htm",
+  "artigosDestaque": [],
+  "atualizadoEm": "2026-12-28T15:19:07.405Z",
+  "totalParagrafos": 300,
+  "totalArtigos": 59,
+  "artigosDisponiveis": [
+    "1",
+    "2",
+    "3",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    "10",
+    "11",
+    "12",
+    "13",
+    "14",
+    "15",
+    "16",
+    "17",
+    "18",
+    "19",
+    "20",
+    "21",
+    "22",
+    "23",
+    "24",
+    "25",
+    "26",
+    "27",
+    "28",
+    "29",
+    "30",
+    "31",
+    "32",
+    "33",
+    "34",
+    "35",
+    "36",
+    "37",
+    "38",
+    "39",
+    "40",
+    "41",
+    "42",
+    "43",
+    "44",
+    "45",
+    "46",
+    "47",
+    "48",
+    "49",
+    "50",
+    "51",
+    "52",
+    "53",
+    "54",
+    "55",
+    "56",
+    "57",
+    "58",
+    "59",
+    "60"
+  ],
+  "paragrafos": [
+    {
+      "tipo": "texto",
+      "artigo": null,
+      "texto": "DECRETO Nº 7.845, DE 14 DE NOVEMBRO DE 2012"
+    },
+    {
+      "tipo": "texto",
+      "artigo": null,
+      "texto": "Regulamenta procedimentos para credenciamento de segurança e tratamento de informação classificada em qualquer grau de sigilo, e dispõe sobre o Núcleo de Segurança e Credenciamento."
+    },
+    {
+      "tipo": "texto",
+      "artigo": null,
+      "texto": "A PRESIDENTA DA REPÚBLICA , no uso das atribuições que lhe confere o art. 84, caput, incisos IV e VI, alínea “a”, da Constituição, e tendo em vista o disposto nos arts. 25, 27, 29, 35, § 5º , e 37 da Lei nº 12.527, de 18 de novembro de 2011,"
+    },
+    {
+      "tipo": "texto",
+      "artigo": null,
+      "texto": "DECRETA:"
+    },
+    {
+      "tipo": "titulo",
+      "artigo": null,
+      "texto": "CAPÍTULO I"
+    },
+    {
+      "tipo": "titulo",
+      "artigo": null,
+      "texto": "DISPOSIÇÕES GERAIS"
+    },
+    {
+      "tipo": "artigo",
+      "artigo": "1",
+      "texto": "Art. 1 º Este Decreto regulamenta procedimentos para o credenciamento de segurança e tratamento de informação classificada em qualquer grau de sigilo no âmbito do Poder Executivo federal, e dispõe sobre o Núcleo de Segurança e Credenciamento, conforme o disposto nos arts. 25, 27, 29, 35, § 5º , e 37 da Lei nº 12.527, de 18 de novembro de 2011."
+    },
+    {
+      "tipo": "artigo",
+      "artigo": "2",
+      "texto": "Art. 2º Para os efeitos deste Decreto, considera-se:"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "2",
+      "texto": "I - algoritmo de Estado - função matemática utilizada na cifração e na decifração, desenvolvido pelo Estado, para uso exclusivo em interesse do serviço de órgãos ou entidades do Poder Executivo federal;"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "2",
+      "texto": "II - cifração - ato de cifrar mediante uso de algoritmo simétrico ou assimétrico, com recurso criptográfico, para substituir sinais de linguagem clara por outros ininteligíveis por pessoas não autorizadas a conhecê-la;"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "2",
+      "texto": "III - código de indexação - código alfanumérico que indexa documento com informação classificada em qualquer grau de sigilo;"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "2",
+      "texto": "IV - comprometimento - perda de segurança resultante do acesso não autorizado;"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "2",
+      "texto": "V - contrato sigiloso - ajuste, convênio ou termo de cooperação cujo objeto ou execução implique tratamento de informação classificada;"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "2",
+      "texto": "VI - credencial de segurança - certificado que autoriza pessoa para o tratamento de informação classificada;"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "2",
+      "texto": "VII - credenciamento de segurança - processo utilizado para habilitar órgão ou entidade pública ou privada, e para credenciar pessoa para o tratamento de informação classificada;"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "2",
+      "texto": "VIII - decifração - ato de decifrar mediante uso de algoritmo simétrico ou assimétrico, com recurso criptográfico, para reverter processo de cifração original;"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "2",
+      "texto": "IX - dispositivos móveis - equipamentos portáteis dotados de capacidade computacional ou dispositivos removíveis de memória para armazenamento;"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "2",
+      "texto": "X - gestor de segurança e credenciamento - responsável pela segurança da informação classificada em qualquer grau de sigilo no órgão de registro e posto de controle;"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "2",
+      "texto": "XI - marcação - aposição de marca que indica o grau de sigilo da informação classificada;"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "2",
+      "texto": "XII - medidas de segurança - medidas destinadas a garantir sigilo, inviolabilidade, integridade, autenticidade e disponibilidade da informação classificada em qualquer grau de sigilo;"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "2",
+      "texto": "XIII - órgão de registro nível 1 - ministério ou órgão de nível equivalente habilitado pelo Núcleo de Segurança e Credenciamento;"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "2",
+      "texto": "XIV - órgão de registro nível 2 - órgão ou entidade pública vinculada a órgão de registro nível 1 e por este habilitado;"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "2",
+      "texto": "XV - posto de controle - unidade de órgão ou entidade pública ou privada, habilitada, responsável pelo armazenamento de informação classificada em qualquer grau de sigilo;"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "2",
+      "texto": "XVI - quebra de segurança - ação ou omissão que implica comprometimento ou risco de comprometimento de informação classificada em qualquer grau de sigilo;"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "2",
+      "texto": "XVII - recurso criptográfico - sistema, programa, processo, equipamento isolado ou em rede que utiliza algoritmo simétrico ou assimétrico para realizar cifração ou decifração; e"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "2",
+      "texto": "XVIII - tratamento da informação classificada - conjunto de ações referentes a produção, recepção, classificação, utilização, acesso, reprodução, transporte, transmissão, distribuição, arquivamento, armazenamento, eliminação, avaliação, destinação ou controle de informação classificada em qualquer grau de sigilo."
+    },
+    {
+      "tipo": "titulo",
+      "artigo": null,
+      "texto": "CAPÍTULO II"
+    },
+    {
+      "tipo": "texto",
+      "artigo": "2",
+      "texto": "DO CREDENCIAMENTO DE SEGURANÇA"
+    },
+    {
+      "tipo": "titulo",
+      "artigo": null,
+      "texto": "Seção I"
+    },
+    {
+      "tipo": "texto",
+      "artigo": "2",
+      "texto": "Dos Órgãos"
+    },
+    {
+      "tipo": "artigo",
+      "artigo": "3",
+      "texto": "Art. 3º Compete ao Núcleo de Segurança e Credenciamento, órgão central de credenciamento de segurança, instituído no âmbito do Gabinete de Segurança Institucional da Presidência da República, nos termos do art. 37 da Lei nº 12.527, de 2011 :"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "3",
+      "texto": "I - habilitar os órgãos de registro nível 1 para o credenciamento de segurança de órgãos e entidades públicas e privadas, e pessoas para o tratamento de informação classificada;"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "3",
+      "texto": "II - habilitar postos de controle dos órgãos de registro nível 1 para armazenamento de informação classificada em qualquer grau de sigilo;"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "3",
+      "texto": "III - habilitar entidade privada que mantenha vínculo de qualquer natureza com o Gabinete de Segurança Institucional da Presidência da República para o tratamento de informação classificada;"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "3",
+      "texto": "IV - credenciar pessoa que mantenha vínculo de qualquer natureza com o Gabinete de Segurança Institucional da Presidência da República para o tratamento de informação classificada;"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "3",
+      "texto": "V - realizar inspeção e investigação para credenciamento de segurança necessárias à execução do previsto, respectivamente, nos incisos III e IV do caput ; e"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "3",
+      "texto": "VI - fiscalizar o cumprimento das normas e procedimentos de credenciamento de segurança e tratamento de informação classificada."
+    },
+    {
+      "tipo": "texto",
+      "artigo": "3",
+      "texto": "(Revogado pelo Decreto nº 9.832, de 2019)"
+    },
+    {
+      "tipo": "texto",
+      "artigo": "3",
+      "texto": "(Revogado pelo Decreto nº 9.832, de 2019)"
+    },
+    {
+      "tipo": "texto",
+      "artigo": "3",
+      "texto": "(Revogado pelo Decreto nº 9.832, de 2019)"
+    },
+    {
+      "tipo": "texto",
+      "artigo": "3",
+      "texto": "(Revogado pelo Decreto nº 9.832, de 2019)"
+    },
+    {
+      "tipo": "texto",
+      "artigo": "3",
+      "texto": "(Revogado pelo Decreto nº 9.832, de 2019)"
+    },
+    {
+      "tipo": "texto",
+      "artigo": "3",
+      "texto": "(Revogado pelo Decreto nº 9.832, de 2019)"
+    },
+    {
+      "tipo": "texto",
+      "artigo": "3",
+      "texto": "(Revogado pelo Decreto nº 9.832, de 2019)"
+    },
+    {
+      "tipo": "texto",
+      "artigo": "3",
+      "texto": "(Revogado pelo Decreto nº 9.832, de 2019)"
+    },
+    {
+      "tipo": "texto",
+      "artigo": "3",
+      "texto": "(Revogado pelo Decreto nº 9.832, de 2019)"
+    },
+    {
+      "tipo": "texto",
+      "artigo": "3",
+      "texto": "(Revogado pelo Decreto nº 9.832, de 2019)"
+    },
+    {
+      "tipo": "texto",
+      "artigo": "3",
+      "texto": "(Revogado pelo Decreto nº 9.832, de 2019)"
+    },
+    {
+      "tipo": "texto",
+      "artigo": "3",
+      "texto": "(Revogado pelo Decreto nº 9.832, de 2019)"
+    },
+    {
+      "tipo": "artigo",
+      "artigo": "5",
+      "texto": "Art. 5º Compete ao Comitê Gestor da Segurança da Informação instituído pelo Decreto nº 9.637, de 26 de dezembro de 2018 : (Redação dada pelo Decreto nº 9.832, de 2019)"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "5",
+      "texto": "I - propor diretrizes gerais de credenciamento de segurança para tratamento de informação classificada;"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "5",
+      "texto": "II - definir parâmetros e requisitos mínimos para:"
+    },
+    {
+      "tipo": "alinea",
+      "artigo": "5",
+      "texto": "a) qualificação técnica de órgãos e entidades públicas e privadas, para credenciamento de segurança, nos termos dos arts. 10 e 11; e"
+    },
+    {
+      "tipo": "alinea",
+      "artigo": "5",
+      "texto": "b) concessão de credencial de segurança para pessoas, nos termos do art. 12; e"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "5",
+      "texto": "III - avaliar periodicamente o cumprimento do disposto neste Decreto."
+    },
+    {
+      "tipo": "artigo",
+      "artigo": "6",
+      "texto": "Art. 6º Compete ao Gabinete de Segurança Institucional da Presidência da República:"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "6",
+      "texto": "I - expedir atos complementares e estabelecer procedimentos para o credenciamento de segurança e para o tratamento de informação classificada;"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "6",
+      "texto": "II - participar de negociações de tratados, acordos ou atos internacionais relacionados com o tratamento de informação classificada, em articulação com o Ministério das Relações Exteriores;"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "6",
+      "texto": "III - acompanhar averiguações e processos de avaliação e recuperação dos danos decorrentes de quebra de segurança;"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "6",
+      "texto": "IV - informar sobre eventuais danos referidos no inciso III do caput ao país ou à organização internacional de origem, sempre que necessário, pela via diplomática; e"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "6",
+      "texto": "V - assessorar o Presidente da República nos assuntos relacionados com credenciamento de segurança para o tratamento de informação classificada, inclusive no que se refere a tratados, acordos ou atos internacionais, observadas as competências do Ministério das Relações Exteriores."
+    },
+    {
+      "tipo": "paragrafo",
+      "artigo": "6",
+      "texto": "Parágrafo único. O Gabinete de Segurança Institucional da Presidência da República exercerá as funções de autoridade nacional de segurança para tratamento de informação classificada decorrente de tratados, acordos ou atos internacionais."
+    },
+    {
+      "tipo": "artigo",
+      "artigo": "7",
+      "texto": "Art. 7º Compete ao órgão de registro nível 1:"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "7",
+      "texto": "I - habilitar órgão de registro nível 2 para credenciar pessoa para o tratamento de informação classificada;"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "7",
+      "texto": "II - habilitar posto de controle dos órgãos e entidades públicas ou privadas que com ele mantenham vínculo de qualquer natureza, para o armazenamento de informação classificada em qualquer grau de sigilo;"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "7",
+      "texto": "III - credenciar pessoa que com ele mantenha vínculo de qualquer natureza para o tratamento de informação classificada;"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "7",
+      "texto": "IV- realizar inspeção e investigação para credenciamento de segurança necessárias à execução do previsto no inciso III do caput ; e"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "7",
+      "texto": "V - fiscalizar o cumprimento das normas e procedimentos de credenciamento de segurança e tratamento de informação classificada, no âmbito de suas competências."
+    },
+    {
+      "tipo": "artigo",
+      "artigo": "8",
+      "texto": "Art. 8º Compete ao órgão de registro nível 2 realizar investigação e credenciar pessoa que com ele mantenha vínculo de qualquer natureza para o tratamento de informação classificada."
+    },
+    {
+      "tipo": "paragrafo",
+      "artigo": "8",
+      "texto": "Parágrafo único. A competência para realização de inspeção e investigação de que trata o inciso IV do caput do art. 7º poderá ser delegada a órgão de registro nível 2."
+    },
+    {
+      "tipo": "artigo",
+      "artigo": "9",
+      "texto": "Art. 9º Compete ao posto de controle:"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "9",
+      "texto": "I - realizar o controle das credenciais de segurança das pessoas que com ele mantenham vínculo de qualquer natureza; e"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "9",
+      "texto": "II - garantir a segurança da informação classificada em qualquer grau de sigilo sob sua responsabilidade."
+    },
+    {
+      "tipo": "titulo",
+      "artigo": null,
+      "texto": "Seção II"
+    },
+    {
+      "tipo": "texto",
+      "artigo": "9",
+      "texto": "Dos procedimentos"
+    },
+    {
+      "tipo": "artigo",
+      "artigo": "10",
+      "texto": "Art. 10. A habilitação dos órgãos e entidades públicas para o credenciamento de segurança fica condicionada aos seguintes requisitos:"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "10",
+      "texto": "I - comprovação de qualificação técnica necessária à segurança de informação classificada em qualquer grau de sigilo; e"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "10",
+      "texto": "II - designação de gestor de segurança e credenciamento, e de seu substituto."
+    },
+    {
+      "tipo": "artigo",
+      "artigo": "11",
+      "texto": "Art. 11. A concessão de habilitação de entidade privada como posto de controle fica condicionada aos seguintes requisitos:"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "11",
+      "texto": "I - regularidade fiscal;"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "11",
+      "texto": "II - comprovação de qualificação técnica necessária à segurança de informação classificada em qualquer grau de sigilo;"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "11",
+      "texto": "III - expectativa de assinatura de contrato sigiloso;"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "11",
+      "texto": "IV - designação de gestor de segurança e credenciamento, e de seu substituto; e"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "11",
+      "texto": "V - aprovação em inspeção para habilitação de segurança."
+    },
+    {
+      "tipo": "artigo",
+      "artigo": "12",
+      "texto": "Art. 12. A concessão de credencial de segurança a uma pessoa fica condicionada aos seguintes requisitos:"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "12",
+      "texto": "I - solicitação do órgão ou entidade pública ou privada em que a pessoa exerce atividade;"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "12",
+      "texto": "II - preenchimento de formulário com dados pessoais e autorização para investigação;"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "12",
+      "texto": "III - aptidão para o tratamento da informação classificada, verificada na investigação; e"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "12",
+      "texto": "IV - declaração de conhecimento das normas e procedimentos de credenciamento de segurança e de tratamento de informação classificada."
+    },
+    {
+      "tipo": "artigo",
+      "artigo": "13",
+      "texto": "Art. 13. A habilitação para credenciamento de segurança e a concessão de credencial de segurança resultarão da análise objetiva dos requisitos previstos neste Decreto."
+    },
+    {
+      "tipo": "artigo",
+      "artigo": "14",
+      "texto": "Art. 14. Os órgãos de registro nível 1 e nível 2 poderão firmar ajustes, convênios ou termos de cooperação com outros órgãos ou entidades públicas, habilitados, para:"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "14",
+      "texto": "I - credenciamento de segurança e tratamento de informação classificada; e"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "14",
+      "texto": "II - realização de inspeção e investigação para credenciamento de segurança."
+    },
+    {
+      "tipo": "artigo",
+      "artigo": "15",
+      "texto": "Art. 15. Cada órgão de registro terá no mínimo um posto de controle, habilitado."
+    },
+    {
+      "tipo": "artigo",
+      "artigo": "16",
+      "texto": "Art. 16. Na hipótese de troca e tratamento de informação classificada em qualquer grau de sigilo com país ou organização estrangeira, o credenciamento de segurança no território nacional se dará somente se houver tratado, acordo, memorando de entendimento ou ajuste técnico firmado entre o país ou organização estrangeira e a República Federativa do Brasil."
+    },
+    {
+      "tipo": "titulo",
+      "artigo": null,
+      "texto": "CAPÍTULO III"
+    },
+    {
+      "tipo": "texto",
+      "artigo": "16",
+      "texto": "DO TRATAMENTO DE INFORMAÇÃO CLASSIFICADA"
+    },
+    {
+      "tipo": "titulo",
+      "artigo": null,
+      "texto": "Seção I"
+    },
+    {
+      "tipo": "titulo",
+      "artigo": null,
+      "texto": "Disposições Gerais"
+    },
+    {
+      "tipo": "artigo",
+      "artigo": "17",
+      "texto": "Art. 17. Os órgãos e entidades adotarão providências para que os agentes públicos conheçam as normas e observem os procedimentos de credenciamento de segurança e de tratamento de informação classificada."
+    },
+    {
+      "tipo": "paragrafo",
+      "artigo": "17",
+      "texto": "Parágrafo único. O disposto no caput se aplica à pessoa ou entidade privada que, em razão de qualquer vínculo com o Poder Público, execute atividade de credenciamento de segurança ou de tratamento de informação classificada."
+    },
+    {
+      "tipo": "artigo",
+      "artigo": "18",
+      "texto": "Art. 18. O acesso, a divulgação e o tratamento de informação classificada ficarão restritos a pessoas com necessidade de conhecê-la e que sejam credenciadas na forma deste Decreto, sem prejuízo das atribuições dos agentes públicos autorizados na legislação."
+    },
+    {
+      "tipo": "paragrafo",
+      "artigo": "18",
+      "texto": "Parágrafo único. O acesso à informação classificada em qualquer grau de sigilo a pessoa não credenciada ou não autorizada por legislação poderá, excepcionalmente, ser permitido mediante assinatura de Termo de Compromisso de Manutenção de Sigilo - TCMS, constante do Anexo I, pelo qual a pessoa se obrigará a manter o sigilo da informação, sob pena de responsabilidade penal, civil e administrativa, na forma da lei ."
+    },
+    {
+      "tipo": "artigo",
+      "artigo": "19",
+      "texto": "Art. 19. A decisão de classificação, desclassificação, reclassificação ou redução do prazo de sigilo de informação classificada em qualquer grau de sigilo observará os procedimentos previstos nos arts. 31 e 32 do Decreto nº 7.724 de 16 de maio de 2012, e deverá ser formalizada em decisão consubstanciada em Termo de Classificação de Informação."
+    },
+    {
+      "tipo": "artigo",
+      "artigo": "20",
+      "texto": "Art. 20. A publicação de atos normativos relativos a informação classificada em qualquer grau de sigilo ou protegida por sigilo legal ou judicial poderá limitar-se, quando necessário, aos seus respectivos números, datas de expedição e ementas, redigidos de modo a não comprometer o sigilo."
+    },
+    {
+      "tipo": "titulo",
+      "artigo": null,
+      "texto": "Seção II"
+    },
+    {
+      "tipo": "texto",
+      "artigo": "20",
+      "texto": "Do Documento Controlado"
+    },
+    {
+      "tipo": "artigo",
+      "artigo": "21",
+      "texto": "Art. 21. Para o tratamento de documento com informação classificada em qualquer grau de sigilo ou prevista na legislação como sigilosa o órgão ou entidade poderá adotar os seguintes procedimentos adicionais de controle:"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "21",
+      "texto": "I - identificação dos destinatários em protocolo e recibo específicos;"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "21",
+      "texto": "II - lavratura de termo de custódia e registro em protocolo específico;"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "21",
+      "texto": "III - lavratura anual de termo de inventário, pelo órgão ou entidade expedidor e pelo órgão ou entidade receptor; e"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "21",
+      "texto": "IV - lavratura de termo de transferência de custódia ou guarda."
+    },
+    {
+      "tipo": "paragrafo",
+      "artigo": "21",
+      "texto": "§ 1º O documento previsto no caput será denominado Documento Controlado - DC."
+    },
+    {
+      "tipo": "paragrafo",
+      "artigo": "21",
+      "texto": "§ 2º O termo de inventário previsto no inciso III do caput deverá conter no mínimo os seguintes elementos:"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "21",
+      "texto": "I - numeração sequencial e data;"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "21",
+      "texto": "II - órgãos produtor e custodiante do DC;"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "21",
+      "texto": "III - rol de documentos controlados; e"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "21",
+      "texto": "IV - local e assinatura."
+    },
+    {
+      "tipo": "paragrafo",
+      "artigo": "21",
+      "texto": "§ 3º O termo de transferência previsto no inciso IV do caput deverá conter no mínimo os seguintes elementos:"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "21",
+      "texto": "I – numeração sequencial e data;"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "21",
+      "texto": "II - agentes públicos substituto e substituído;"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "21",
+      "texto": "III - identificação dos documentos ou termos de inventário a serem transferidos; e"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "21",
+      "texto": "IV - local e assinatura."
+    },
+    {
+      "tipo": "artigo",
+      "artigo": "22",
+      "texto": "Art. 22. O documento ultrassecreto é considerado DC desde sua classificação ou reclassificação."
+    },
+    {
+      "tipo": "titulo",
+      "artigo": null,
+      "texto": "Seção III"
+    },
+    {
+      "tipo": "texto",
+      "artigo": "22",
+      "texto": "Da Marcação"
+    },
+    {
+      "tipo": "artigo",
+      "artigo": "23",
+      "texto": "Art. 23. A marcação será feita nos cabeçalhos e rodapés das páginas que contiverem informação classificada e nas capas do documento."
+    },
+    {
+      "tipo": "paragrafo",
+      "artigo": "23",
+      "texto": "§ 1º As páginas serão numeradas seguidamente, devendo cada uma conter indicação do total de páginas que compõe o documento."
+    },
+    {
+      "tipo": "paragrafo",
+      "artigo": "23",
+      "texto": "§ 2º A marcação deverá ser feita de modo a não prejudicar a compreensão da informação."
+    },
+    {
+      "tipo": "artigo",
+      "artigo": "24",
+      "texto": "Art. 24. O DC possuirá a marcação de que trata o art. 23 e conterá, na capa e em todas as páginas, a expressão em diagonal \"Documento Controlado (DC)\" e o número de controle, que indicará o agente público custodiante."
+    },
+    {
+      "tipo": "artigo",
+      "artigo": "25",
+      "texto": "Art. 25. A indicação do grau de sigilo em mapas, fotocartas, cartas, fotografias, quaisquer outros tipos de imagens e meios eletrônicos de armazenamento obedecerá aos procedimentos complementares adotados pelos órgãos e entidades."
+    },
+    {
+      "tipo": "titulo",
+      "artigo": null,
+      "texto": "Seção IV"
+    },
+    {
+      "tipo": "texto",
+      "artigo": "25",
+      "texto": "Da Expedição, Tramitação e Comunicação"
+    },
+    {
+      "tipo": "artigo",
+      "artigo": "26",
+      "texto": "Art. 26. A expedição e a tramitação de documentos classificados deverão observar os seguintes procedimentos:"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "26",
+      "texto": "I - serão acondicionados em envelopes duplos;"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "26",
+      "texto": "II - no envelope externo não constará indicação do grau de sigilo ou do teor do documento;"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "26",
+      "texto": "III - no envelope interno constarão o destinatário e o grau de sigilo do documento, de modo a serem identificados logo que removido o envelope externo;"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "26",
+      "texto": "IV - o envelope interno será fechado, lacrado e expedido mediante recibo, que indicará remetente, destinatário e número ou outro indicativo que identifique o documento; e"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "26",
+      "texto": "V - será inscrita a palavra “PESSOAL” no envelope que contiver documento de interesse exclusivo do destinatário."
+    },
+    {
+      "tipo": "artigo",
+      "artigo": "27",
+      "texto": "Art. 27. A expedição, a condução e a entrega de documento com informação classificada em grau de sigilo ultrassecreto serão efetuadas pessoalmente, por agente público autorizado, ou transmitidas por meio eletrônico, desde que sejam usados recursos de criptografia compatíveis com o grau de classificação da informação, vedada sua postagem."
+    },
+    {
+      "tipo": "artigo",
+      "artigo": "28",
+      "texto": "Art. 28. A expedição de documento com informação classificada em grau de sigilo secreto ou reservado será feita pelos meios de comunicação disponíveis, com recursos de criptografia compatíveis com o grau de sigilo ou, se for o caso, por via diplomática, sem prejuízo da entrega pessoal."
+    },
+    {
+      "tipo": "artigo",
+      "artigo": "29",
+      "texto": "Art. 29. Cabe aos responsáveis pelo recebimento do documento com informação classificada em qualquer grau de sigilo, independente do meio e formato:"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "29",
+      "texto": "I - registrar o recebimento do documento;"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "29",
+      "texto": "II - verificar a integridade do meio de recebimento e registrar indícios de violação ou de irregularidade, comunicando ao destinatário, que informará imediatamente ao remetente; e"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "29",
+      "texto": "III - informar ao remetente o recebimento da informação, no prazo mais curto possível."
+    },
+    {
+      "tipo": "paragrafo",
+      "artigo": "29",
+      "texto": "§ 1º Caso a tramitação ocorra por expediente ou correspondência, o envelope interno somente será aberto pelo destinatário, seu representante autorizado ou autoridade hierarquicamente superior."
+    },
+    {
+      "tipo": "paragrafo",
+      "artigo": "29",
+      "texto": "§ 2º Envelopes internos contendo a marca “PESSOAL” somente poderão ser abertos pelo destinatário."
+    },
+    {
+      "tipo": "artigo",
+      "artigo": "30",
+      "texto": "Art. 30. A informação classificada em qualquer grau de sigilo será mantida ou arquivada em condições especiais de segurança."
+    },
+    {
+      "tipo": "paragrafo",
+      "artigo": "30",
+      "texto": "§ 1º Para manutenção e arquivamento de informação classificada no grau de sigilo ultrassecreto e secreto é obrigatório o uso de equipamento, ambiente ou estrutura que ofereça segurança compatível com o grau de sigilo."
+    },
+    {
+      "tipo": "paragrafo",
+      "artigo": "30",
+      "texto": "§ 2º Para armazenamento em meio eletrônico de documento com informação classificada em qualquer grau de sigilo é obrigatória a utilização de sistemas de tecnologia da informação atualizados de forma a prevenir ameaças de quebra de segurança, observado o disposto no art. 38."
+    },
+    {
+      "tipo": "paragrafo",
+      "artigo": "30",
+      "texto": "§ 3º As mídias para armazenamento poderão estar integradas a equipamentos conectados à internet, desde que por canal seguro e com níveis de controle de acesso adequados ao tratamento da informação classificada, admitindo-se também a conexão a redes de computadores internas, desde que seguras e controladas."
+    },
+    {
+      "tipo": "artigo",
+      "artigo": "31",
+      "texto": "Art. 31. Os meios eletrônicos de armazenamento de informação classificada em qualquer grau de sigilo, inclusive os dispositivos móveis, devem utilizar recursos criptográficos adequados ao grau de sigilo."
+    },
+    {
+      "tipo": "artigo",
+      "artigo": "32",
+      "texto": "Art. 32. Os agentes responsáveis pela guarda ou custódia de documento controlado o transmitirá a seus substitutos, devidamente conferido, quando da passagem ou transferência de responsabilidade."
+    },
+    {
+      "tipo": "paragrafo",
+      "artigo": "32",
+      "texto": "Parágrafo único. Aplica-se o disposto neste artigo aos responsáveis pela guarda ou custódia de material de acesso restrito."
+    },
+    {
+      "tipo": "titulo",
+      "artigo": null,
+      "texto": "Seção V"
+    },
+    {
+      "tipo": "texto",
+      "artigo": "32",
+      "texto": "Da Reprodução"
+    },
+    {
+      "tipo": "artigo",
+      "artigo": "33",
+      "texto": "Art. 33. A reprodução do todo ou de parte de documento com informação classificada em qualquer grau de sigilo terá o mesmo grau de sigilo do documento."
+    },
+    {
+      "tipo": "paragrafo",
+      "artigo": "33",
+      "texto": "§ 1º A reprodução total ou parcial de informação classificada em qualquer grau de sigilo condiciona-se à autorização expressa da autoridade classificadora ou autoridade hierarquicamente superior com igual prerrogativa."
+    },
+    {
+      "tipo": "paragrafo",
+      "artigo": "33",
+      "texto": "§ 2º As cópias serão autenticadas pela autoridade classificadora ou autoridade hierarquicamente superior com igual prerrogativa."
+    },
+    {
+      "tipo": "artigo",
+      "artigo": "34",
+      "texto": "Art. 34. Caso a preparação, impressão ou reprodução de informação classificada em qualquer grau de sigilo for efetuada em tipografia, impressora, oficina gráfica ou similar, essa operação será acompanhada por pessoa oficialmente designada, responsável pela garantia do sigilo durante a confecção do documento."
+    },
+    {
+      "tipo": "titulo",
+      "artigo": null,
+      "texto": "Seção VI"
+    },
+    {
+      "tipo": "texto",
+      "artigo": "34",
+      "texto": "Da Preservação e da Guarda"
+    },
+    {
+      "tipo": "artigo",
+      "artigo": "35",
+      "texto": "Art. 35. A avaliação e a seleção de documento com informação desclassificada, para fins de guarda permanente ou eliminação, observarão o disposto na Lei nº 8.159, de 8 de janeiro de 1991, e no Decreto nº 4.073, de 3 de janeiro de 2002."
+    },
+    {
+      "tipo": "artigo",
+      "artigo": "36",
+      "texto": "Art. 36. O documento de guarda permanente que contiver informação classificada em qualquer grau de sigilo será encaminhado, em caso de desclassificação, ao Arquivo Nacional ou ao arquivo permanente do órgão público, da entidade pública ou da instituição de caráter público, para fins de organização, preservação e acesso."
+    },
+    {
+      "tipo": "artigo",
+      "artigo": "37",
+      "texto": "Art. 37. O documento de guarda permanente não pode ser desfigurado ou destruído, sob pena de responsabilidade penal, civil e administrativa, na forma da lei."
+    },
+    {
+      "tipo": "titulo",
+      "artigo": null,
+      "texto": "Seção VII"
+    },
+    {
+      "tipo": "texto",
+      "artigo": "37",
+      "texto": "Dos Sistemas de Informação"
+    },
+    {
+      "tipo": "artigo",
+      "artigo": "38",
+      "texto": "Art. 38. No tratamento da informação classificada deverão ser utilizados sistemas de informação e canais de comunicação seguros que atendam aos padrões mínimos de qualidade e segurança definidos pelo Poder Executivo federal."
+    },
+    {
+      "tipo": "paragrafo",
+      "artigo": "38",
+      "texto": "§ 1º A transmissão de informação classificada em qualquer grau de sigilo por meio de sistemas de informação deverá ser realizada, no âmbito da rede corporativa, por meio de canal seguro, como forma de mitigar o risco de quebra de segurança."
+    },
+    {
+      "tipo": "paragrafo",
+      "artigo": "38",
+      "texto": "§ 2º A autenticidade da identidade do usuário da rede deverá ser garantida, no mínimo, pelo uso de certificado digital."
+    },
+    {
+      "tipo": "paragrafo",
+      "artigo": "38",
+      "texto": "§ 3º Os sistemas de informação de que trata o caput deverão ter níveis diversos de controle de acesso e utilizar recursos criptográficos adequados aos graus de sigilo."
+    },
+    {
+      "tipo": "paragrafo",
+      "artigo": "38",
+      "texto": "§ 4 º Os sistemas de informação de que trata o caput deverão manter controle e registro dos acessos autorizados e não-autorizados e das transações realizadas por prazo igual ou superior ao de restrição de acesso à informação."
+    },
+    {
+      "tipo": "artigo",
+      "artigo": "39",
+      "texto": "Art. 39. Os equipamentos e sistemas utilizados para a produção de documento com informação classificada em qualquer grau de sigilo deverão estar isolados ou ligados a canais de comunicação seguros, que estejam física ou logicamente isolados de qualquer outro, e que possuam recursos criptográficos e de segurança adequados à sua proteção."
+    },
+    {
+      "tipo": "artigo",
+      "artigo": "40",
+      "texto": "Art. 40. A cifração e a decifração de informação classificada em qualquer grau de sigilo deverão utilizar recurso criptográfico baseado em algoritmo de Estado."
+    },
+    {
+      "tipo": "paragrafo",
+      "artigo": "40",
+      "texto": "Parágrafo único. Compete ao Gabinete de Segurança Institucional da Presidência da República estabelecer parâmetros e padrões para os recursos criptográficos baseados em algoritmo de Estado, ouvido o Comitê Gestor de Segurança da Informação previsto no art. 6º do Decreto nº 3.505, de 13 de junho de 2000."
+    },
+    {
+      "tipo": "artigo",
+      "artigo": "41",
+      "texto": "Art. 41. Os procedimentos de tratamento de informação classificada em qualquer grau de sigilo aplicam-se aos recursos criptográficos, atendidas as seguintes exigências:"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "41",
+      "texto": "I - realização de vistorias periódicas, com a finalidade de assegurar a execução das operações criptográficas;"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "41",
+      "texto": "II - manutenção de inventários completos e atualizados do material de criptografia existente;"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "41",
+      "texto": "III - designação de sistemas criptográficos adequados a cada destinatário;"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "41",
+      "texto": "IV - comunicação, ao superior hierárquico ou à autoridade competente, de anormalidade relativa ao sigilo, à inviolabilidade, à integridade, à autenticidade, à legitimidade e à disponibilidade de informações criptografadas; e"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "41",
+      "texto": "V - identificação de indícios de violação, de interceptação ou de irregularidades na transmissão ou recebimento de informações criptografadas."
+    },
+    {
+      "tipo": "titulo",
+      "artigo": null,
+      "texto": "Seção VIII"
+    },
+    {
+      "tipo": "texto",
+      "artigo": "41",
+      "texto": "Das Áreas, Instalações e Materiais"
+    },
+    {
+      "tipo": "artigo",
+      "artigo": "42",
+      "texto": "Art. 42. As áreas e instalações que contenham documento com informação classificada em qualquer grau de sigilo, ou que, por sua utilização ou finalidade, demandarem proteção, terão seu acesso restrito às pessoas autorizadas pelo órgão ou entidade."
+    },
+    {
+      "tipo": "artigo",
+      "artigo": "43",
+      "texto": "Art. 43. Os órgãos e entidades públicas adotarão medidas para definição, demarcação, sinalização, segurança e autorização de acesso às áreas restritas sob sua responsabilidade."
+    },
+    {
+      "tipo": "paragrafo",
+      "artigo": "43",
+      "texto": "Parágrafo único. As visitas a áreas ou instalações de acesso restrito serão disciplinadas pelo órgão ou entidade responsável pela sua segurança."
+    },
+    {
+      "tipo": "artigo",
+      "artigo": "44",
+      "texto": "Art. 44. Os materiais que, por sua utilização ou finalidade, demandarem proteção, terão acesso restrito às pessoas autorizadas pelo órgão ou entidade."
+    },
+    {
+      "tipo": "artigo",
+      "artigo": "45",
+      "texto": "Art. 45. São considerados materiais de acesso restrito qualquer matéria, produto, substância ou sistema que contenha, utilize ou veicule conhecimento ou informação classificada em qualquer grau de sigilo, informação econômica ou informação científico-tecnológica cuja divulgação implique risco ou dano aos interesses da sociedade e do Estado, tais como:"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "45",
+      "texto": "I - equipamentos, máquinas, modelos, moldes, maquetes, protótipos, artefatos, aparelhos, dispositivos, instrumentos, representações cartográficas, sistemas, suprimentos e manuais de instrução;"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "45",
+      "texto": "II - veículos terrestres, aquaviários e aéreos, suas partes, peças e componentes;"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "45",
+      "texto": "III - armamentos e seus acessórios, as munições e os aparelhos, equipamentos, suprimentos e insumos correlatos;"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "45",
+      "texto": "IV - aparelhos, equipamentos, suprimentos e programas relacionados a tecnologia da informação e comunicações, inclusive à inteligência de sinais e imagens;"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "45",
+      "texto": "V - recursos criptográficos; e"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "45",
+      "texto": "VI - explosivos, líquidos e gases."
+    },
+    {
+      "tipo": "artigo",
+      "artigo": "46",
+      "texto": "Art. 46. Os órgãos ou entidades públicas encarregadas da preparação de planos, pesquisas e trabalhos de aperfeiçoamento ou de elaboração de projeto, prova, produção, aquisição, armazenagem ou emprego de material de acesso restrito expedirão instruções adicionais necessárias à salvaguarda dos assuntos a eles relacionados."
+    },
+    {
+      "tipo": "artigo",
+      "artigo": "47",
+      "texto": "Art. 47. O meio de transporte utilizado para deslocamento de material de acesso restrito é de responsabilidade do custodiante e deverá considerar o grau de sigilo das informações."
+    },
+    {
+      "tipo": "paragrafo",
+      "artigo": "47",
+      "texto": "§ 1º O material de acesso restrito poderá ser transportado por empresas contratadas, adotadas as medidas necessárias à manutenção do sigilo das informações."
+    },
+    {
+      "tipo": "paragrafo",
+      "artigo": "47",
+      "texto": "§ 2º As medidas necessárias para a segurança do material transportado serão prévia e explicitamente estabelecidas em contrato."
+    },
+    {
+      "tipo": "titulo",
+      "artigo": null,
+      "texto": "Seção IX"
+    },
+    {
+      "tipo": "texto",
+      "artigo": "47",
+      "texto": "Da Celebração de Contratos Sigilosos"
+    },
+    {
+      "tipo": "artigo",
+      "artigo": "48",
+      "texto": "Art. 48. A celebração de contrato, convênio, acordo, ajuste, termo de cooperação ou protocolo de intenção cujo objeto contenha informação classificada em qualquer grau de sigilo, ou cuja execução envolva informação classificada, é condicionada à assinatura de TCMS e ao estabelecimento de cláusulas contratuais que prevejam os seguintes requisitos:"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "48",
+      "texto": "I - obrigação de manter sigilo relativo ao objeto e a sua execução;"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "48",
+      "texto": "II - possibilidade de alteração do objeto para inclusão ou alteração de cláusula de segurança não estipulada previamente;"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "48",
+      "texto": "III - obrigação de adotar procedimentos de segurança adequados, no âmbito das atividades sob seu controle, para a manutenção do sigilo relativo ao objeto;"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "48",
+      "texto": "IV - identificação, para fins de concessão de credencial de segurança e assinatura do TCMS, das pessoas que poderão ter acesso a informação classificada em qualquer grau de sigilo e material de acesso restrito;"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "48",
+      "texto": "V - obrigação de receber inspeções para habilitação de segurança e sua manutenção; e"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "48",
+      "texto": "VI - responsabilidade em relação aos procedimentos de segurança, relativa à subcontratação, no todo ou em parte."
+    },
+    {
+      "tipo": "artigo",
+      "artigo": "49",
+      "texto": "Art. 49. Aos órgãos e entidades públicas com que os contratantes mantêm vínculo de qualquer natureza caberá adotar procedimentos de segurança da informação classificada em qualquer grau de sigilo ou do material de acesso restrito em poder dos contratados ou subcontratados."
+    },
+    {
+      "tipo": "titulo",
+      "artigo": null,
+      "texto": "CAPÍTULO IV"
+    },
+    {
+      "tipo": "texto",
+      "artigo": "49",
+      "texto": "DA INDEXAÇÃO DE DOCUMENTO COM INFORMAÇÃO CLASSIFICADA"
+    },
+    {
+      "tipo": "artigo",
+      "artigo": "50",
+      "texto": "Art. 50. A informação classificada em qualquer grau de sigilo ou o documento que a contenha receberá o Código de Indexação de Documento que contém Informação Classificada - CIDIC."
+    },
+    {
+      "tipo": "paragrafo",
+      "artigo": "50",
+      "texto": "Parágrafo único. O CIDIC será composto por elementos que garantirão a proteção e a restrição temporária de acesso à informação classificada, e será estruturado em duas partes."
+    },
+    {
+      "tipo": "artigo",
+      "artigo": "51",
+      "texto": "Art. 51. A primeira parte do CIDIC será composta pelo Número Único de Protocolo -NUP, originalmente cadastrado conforme legislação de gestão documental."
+    },
+    {
+      "tipo": "paragrafo",
+      "artigo": "51",
+      "texto": "§ 1º A informação classificada em qualquer grau de sigilo ou o documento que a contenha, quando de sua desclassificação, manterá apenas o NUP."
+    },
+    {
+      "tipo": "paragrafo",
+      "artigo": "51",
+      "texto": "§ 2º Não serão usadas tabelas de classificação de assunto ou de natureza do documento, em razão de exigência de restrição temporária de acesso à informação classificada em qualquer grau de sigilo, sob pena de pôr em risco sua proteção e confidencialidade."
+    },
+    {
+      "tipo": "artigo",
+      "artigo": "52",
+      "texto": "Art. 52. A segunda parte do CIDIC será composta dos seguintes elementos:"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "52",
+      "texto": "I - grau de sigilo: indicação do grau de sigilo, ultrassecreto (U), secreto (S) ou reservado (R), com as iniciais na cor vermelha, quando possível;"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "52",
+      "texto": "II - categorias: indicação, com dois dígitos, da categoria relativa, exclusivamente, ao primeiro nível do Vocabulário Controlado do Governo Eletrônico (VCGE), conforme Anexo II;"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "52",
+      "texto": "III - data de produção da informação classificada: registro da data de produção da informação classificada, de acordo com a seguinte composição: dia (dois dígitos)/mês (dois dígitos)/ano (quatro dígitos);"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "52",
+      "texto": "IV - data de desclassificação da informação classificada em qualquer grau de sigilo: registro da potencial data de desclassificação da informação classificada, efetuado no ato da classificação, de acordo com a seguinte composição: dia (dois dígitos)/mês (dois dígitos)/ano (quatro dígitos);"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "52",
+      "texto": "V - indicação de reclassificação: indicação de ocorrência ou não, S (sim) ou N (não), de reclassificação da informação classificada, respectivamente, conforme as seguintes situações:"
+    },
+    {
+      "tipo": "alinea",
+      "artigo": "52",
+      "texto": "a) reclassificação da informação resultante de reavaliação; ou"
+    },
+    {
+      "tipo": "alinea",
+      "artigo": "52",
+      "texto": "b) primeiro registro da classificação; e"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "52",
+      "texto": "VI - indicação da data de prorrogação da manutenção da classificação: indicação, exclusivamente, para informação classificada no grau de sigilo ultrassecreto, de acordo com a seguinte composição: dia (dois dígitos)/mês (dois dígitos)/ano (quatro dígitos), na cor vermelha, quando possível."
+    },
+    {
+      "tipo": "artigo",
+      "artigo": "53",
+      "texto": "Art. 53. Para fins de gestão documental, deverá ser guardado o histórico das alterações do CIDIC."
+    },
+    {
+      "tipo": "titulo",
+      "artigo": null,
+      "texto": "CAPÍTULO V"
+    },
+    {
+      "tipo": "titulo",
+      "artigo": null,
+      "texto": "DISPOSIÇÕES FINAIS E TRANSITÓRIAS"
+    },
+    {
+      "tipo": "artigo",
+      "artigo": "54",
+      "texto": "Art. 54. A implementação do CIDIC deverá ser consolidada até 1º de junho de 2013."
+    },
+    {
+      "tipo": "paragrafo",
+      "artigo": "54",
+      "texto": "Parágrafo único. Enquanto não implementado o CIDIC, o Termo de Classificação de Informação será preenchido com o NUP."
+    },
+    {
+      "tipo": "artigo",
+      "artigo": "55",
+      "texto": "Art. 55. O documento com informação classificada em qualquer grau de sigilo, produzido antes da vigência da Lei nº 12.527, de 2011, receberá o CIDIC para fins do disposto no art. 45 do Decreto nº 7.724, de 16 de maio de 2012."
+    },
+    {
+      "tipo": "artigo",
+      "artigo": "56",
+      "texto": "Art. 56. Os órgãos e entidades deverão adotar os recursos criptográficos baseados em algoritmo de Estado no prazo de um ano a contar da definição dos parâmetros e padrões de que trata o parágrafo único do art. 40."
+    },
+    {
+      "tipo": "paragrafo",
+      "artigo": "56",
+      "texto": "Parágrafo único. Até o término do prazo previsto no caput, compete ao Gabinete de Segurança Institucional da Presidência da República acompanhar e prestar apoio técnico aos órgãos e entidades quanto à implementação dos recursos criptográficos baseados em algoritmo de Estado."
+    },
+    {
+      "tipo": "artigo",
+      "artigo": "57",
+      "texto": "Art. 57. Os órgãos e entidades poderão expedir instruções complementares, no âmbito de suas competências, que detalharão os procedimentos relativos ao credenciamento de segurança e ao tratamento de informação classificada em qualquer grau de sigilo."
+    },
+    {
+      "tipo": "artigo",
+      "artigo": "58",
+      "texto": "Art. 58. O Regimento Interno da Comissão Mista de Reavaliação da Informação detalhará os procedimentos de segurança necessários para a salvaguarda de informação classificada em qualquer grau de sigilo durante os seus trabalhos e os de sua Secretaria-Executiva, observado o disposto neste Decreto."
+    },
+    {
+      "tipo": "artigo",
+      "artigo": "59",
+      "texto": "Art. 59. Este Decreto entra em vigor na data de sua publicação."
+    },
+    {
+      "tipo": "artigo",
+      "artigo": "60",
+      "texto": "Art. 60. Ficam revogados:"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "60",
+      "texto": "I - o Decreto nº 4.553, de 27 de dezembro de 2002 ; e"
+    },
+    {
+      "tipo": "inciso",
+      "artigo": "60",
+      "texto": "II - o Decreto nº 5.301, de 9 de dezembro de 2004."
+    },
+    {
+      "tipo": "texto",
+      "artigo": "60",
+      "texto": "Brasília, 14 de novembro de 2012; 191º da Independência e 124º da República."
+    },
+    {
+      "tipo": "texto",
+      "artigo": "60",
+      "texto": "DILMA ROUSSEFF"
+    },
+    {
+      "tipo": "texto",
+      "artigo": "60",
+      "texto": "Márcia Pelegrini"
+    },
+    {
+      "tipo": "texto",
+      "artigo": "60",
+      "texto": "Celso Luiz Nunes Amorim"
+    },
+    {
+      "tipo": "texto",
+      "artigo": "60",
+      "texto": "Miriam Belchior"
+    },
+    {
+      "tipo": "texto",
+      "artigo": "60",
+      "texto": "Marco Antonio Raupp"
+    },
+    {
+      "tipo": "texto",
+      "artigo": "60",
+      "texto": "José Elito Carvalho Siqueira"
+    },
+    {
+      "tipo": "texto",
+      "artigo": "60",
+      "texto": "Luís Inácio Lucena Adams"
+    },
+    {
+      "tipo": "texto",
+      "artigo": "60",
+      "texto": "Jorge Hage Sobrinho"
+    },
+    {
+      "tipo": "texto",
+      "artigo": "60",
+      "texto": "Este texto não substitui o publicado no DOU de 16.11.2012"
+    },
+    {
+      "tipo": "titulo",
+      "artigo": null,
+      "texto": "ANEXO I"
+    },
+    {
+      "tipo": "texto",
+      "artigo": "60",
+      "texto": "TERMO DE COMPROMISSO DE MANUTENÇÃO DE SIGILO - TCMS"
+    },
+    {
+      "tipo": "texto",
+      "artigo": "60",
+      "texto": "[Qualificação: nome, nacionalidade, CPF, identidade (nº , data e local de expedição), filiação e endereço], perante o(a) [órgão ou entidade], declaro ter ciência inequívoca da legislação sobre o tratamento de informação classificada cuja divulgação possa causar risco ou dano à segurança da sociedade ou do Estado, e me comprometo a guardar o sigilo necessário, nos termos da Lei nº 12.527, de 18 de novembro de 2011, e a:"
+    },
+    {
+      "tipo": "alinea",
+      "artigo": "60",
+      "texto": "a) tratar as informações classificadas em qualquer grau de sigilo ou os materiais de acesso restrito que me forem fornecidos pelo(a) [órgão ou entidade] e preservar o seu sigilo, de acordo com a legislação vigente;"
+    },
+    {
+      "tipo": "alinea",
+      "artigo": "60",
+      "texto": "b) preservar o conteúdo das informações classificadas em qualquer grau de sigilo, ou dos materiais de acesso restrito, sem divulgá-lo a terceiros;"
+    },
+    {
+      "tipo": "alinea",
+      "artigo": "60",
+      "texto": "c) não praticar quaisquer atos que possam afetar o sigilo ou a integridade das informações classificadas em qualquer grau de sigilo, ou dos materiais de acesso restrito; e"
+    },
+    {
+      "tipo": "alinea",
+      "artigo": "60",
+      "texto": "d) não copiar ou reproduzir, por qualquer meio ou modo: (i) informações classificadas em qualquer grau de sigilo; (ii) informações relativas aos materiais de acesso restrito do (da) [órgão ou entidade], salvo autorização da autoridade competente."
+    },
+    {
+      "tipo": "texto",
+      "artigo": "60",
+      "texto": "Declaro que [recebi] [tive acesso] ao (à) [documento ou material entregue ou exibido ao signatário], e por estar de acordo com o presente Termo, o assino na presença das testemunhas abaixo identificadas."
+    },
+    {
+      "tipo": "texto",
+      "artigo": "60",
+      "texto": "[Local, data e assinatura]"
+    },
+    {
+      "tipo": "texto",
+      "artigo": "60",
+      "texto": "[Duas testemunhas identificadas]"
+    },
+    {
+      "tipo": "titulo",
+      "artigo": null,
+      "texto": "ANEXO II"
+    },
+    {
+      "tipo": "texto",
+      "artigo": "60",
+      "texto": "CÓDIGO DE INDEXAÇÃO DE DOCUMENTO"
+    },
+    {
+      "tipo": "texto",
+      "artigo": "60",
+      "texto": "QUE CONTÉM INFORMAÇÃO CLASSIFICADA - CIDIC - CATEGORIAS"
+    },
+    {
+      "tipo": "texto",
+      "artigo": "60",
+      "texto": "CATEGORIAS"
+    },
+    {
+      "tipo": "texto",
+      "artigo": "60",
+      "texto": "CÓDIGO NUMÉRICO"
+    },
+    {
+      "tipo": "texto",
+      "artigo": "60",
+      "texto": "Agricultura, extrativismo e pesca"
+    },
+    {
+      "tipo": "texto",
+      "artigo": "60",
+      "texto": "01"
+    },
+    {
+      "tipo": "texto",
+      "artigo": "60",
+      "texto": "Ciência, Informação e Comunicação"
+    },
+    {
+      "tipo": "texto",
+      "artigo": "60",
+      "texto": "02"
+    },
+    {
+      "tipo": "texto",
+      "artigo": "60",
+      "texto": "Comércio, Serviços e Turismo"
+    },
+    {
+      "tipo": "texto",
+      "artigo": "60",
+      "texto": "03"
+    },
+    {
+      "tipo": "texto",
+      "artigo": "60",
+      "texto": "Cultura, Lazer e Esporte"
+    },
+    {
+      "tipo": "texto",
+      "artigo": "60",
+      "texto": "04"
+    },
+    {
+      "tipo": "texto",
+      "artigo": "60",
+      "texto": "Defesa e Segurança"
+    },
+    {
+      "tipo": "texto",
+      "artigo": "60",
+      "texto": "05"
+    },
+    {
+      "tipo": "texto",
+      "artigo": "60",
+      "texto": "Economia e Finanças"
+    },
+    {
+      "tipo": "texto",
+      "artigo": "60",
+      "texto": "06"
+    },
+    {
+      "tipo": "texto",
+      "artigo": "60",
+      "texto": "Educação"
+    },
+    {
+      "tipo": "texto",
+      "artigo": "60",
+      "texto": "07"
+    },
+    {
+      "tipo": "texto",
+      "artigo": "60",
+      "texto": "Governo e Política"
+    },
+    {
+      "tipo": "texto",
+      "artigo": "60",
+      "texto": "08"
+    },
+    {
+      "tipo": "texto",
+      "artigo": "60",
+      "texto": "Habitação, Saneamento e Urbanismo"
+    },
+    {
+      "tipo": "texto",
+      "artigo": "60",
+      "texto": "09"
+    },
+    {
+      "tipo": "texto",
+      "artigo": "60",
+      "texto": "Indústria"
+    },
+    {
+      "tipo": "texto",
+      "artigo": "60",
+      "texto": "10"
+    },
+    {
+      "tipo": "texto",
+      "artigo": "60",
+      "texto": "Justiça e Legislação"
+    },
+    {
+      "tipo": "texto",
+      "artigo": "60",
+      "texto": "11"
+    },
+    {
+      "tipo": "texto",
+      "artigo": "60",
+      "texto": "Meio ambiente"
+    },
+    {
+      "tipo": "texto",
+      "artigo": "60",
+      "texto": "12"
+    },
+    {
+      "tipo": "texto",
+      "artigo": "60",
+      "texto": "Pessoa, família e sociedade"
+    },
+    {
+      "tipo": "texto",
+      "artigo": "60",
+      "texto": "13"
+    },
+    {
+      "tipo": "texto",
+      "artigo": "60",
+      "texto": "Relações internacionais"
+    },
+    {
+      "tipo": "texto",
+      "artigo": "60",
+      "texto": "14"
+    },
+    {
+      "tipo": "texto",
+      "artigo": "60",
+      "texto": "Saúde"
+    },
+    {
+      "tipo": "texto",
+      "artigo": "60",
+      "texto": "15"
+    },
+    {
+      "tipo": "texto",
+      "artigo": "60",
+      "texto": "Trabalho"
+    },
+    {
+      "tipo": "texto",
+      "artigo": "60",
+      "texto": "16"
+    },
+    {
+      "tipo": "texto",
+      "artigo": "60",
+      "texto": "Transportes e trânsito"
+    },
+    {
+      "tipo": "texto",
+      "artigo": "60",
+      "texto": "17"
+    },
+    {
+      "tipo": "texto",
+      "artigo": "60",
+      "texto": "Obs.:"
+    },
+    {
+      "tipo": "texto",
+      "artigo": "60",
+      "texto": "1. Categorias: representam os aspectos ou temas correlacionados à informação classificada em grau de sigilo, e serão indicadas pela Autoridade Classificadora. Para tanto deverá ser usado, exclusivamente, o primeiro nível do Vocabulário Controlado do Governo Eletrônico (VCGE), definidos no Padrão de Interoperabilidade do Governo Eletrônico (e-Ping), conforme quadro acima."
+    },
+    {
+      "tipo": "texto",
+      "artigo": "60",
+      "texto": "2. Composição no CIDIC: 2 dígitos = código numérico"
+    }
+  ]
+}
