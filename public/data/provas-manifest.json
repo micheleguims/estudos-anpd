@@ -1,45 +1,45 @@
 {
-  "atualizadoEm": "2026-12-28T21:02:00.982Z",
+  "atualizadoEm": "2026-12-28T21:03:37.857Z",
   "banca": "Cebraspe",
   "origem": "PDFs oficiais públicos (cdn.cebraspe.org.br) — zero questões inventadas",
   "totalQuestoes": 498,
-  "totalAderentes": 268,
-  "totalAltaAderencia": 244,
+  "totalAderentes": 272,
+  "totalAltaAderencia": 248,
   "totalComGabarito": 498,
   "porDisciplina": {
     "portugues": {
-      "total": 81,
-      "alta": 59,
+      "total": 75,
+      "alta": 56,
       "media": 0,
-      "outra_area": 22,
-      "anuladas": 4
+      "outra_area": 19,
+      "anuladas": 3
     },
     "direito-adm": {
       "total": 20,
-      "alta": 6,
+      "alta": 7,
       "media": 0,
-      "outra_area": 14,
+      "outra_area": 13,
       "anuladas": 0
     },
     "economia": {
-      "total": 93,
+      "total": 96,
       "alta": 22,
       "media": 0,
-      "outra_area": 71,
+      "outra_area": 74,
       "anuladas": 5
     },
     "nocoes-regulacao": {
-      "total": 4,
-      "alta": 4,
+      "total": 9,
+      "alta": 9,
       "media": 0,
       "outra_area": 0,
-      "anuladas": 1
+      "anuladas": 2
     },
     "regulacao": {
-      "total": 19,
+      "total": 16,
       "alta": 1,
       "media": 0,
-      "outra_area": 18,
+      "outra_area": 15,
       "anuladas": 0
     },
     "estatistica-prog": {
@@ -50,8 +50,8 @@
       "anuladas": 1
     },
     "ciencia-dados": {
-      "total": 146,
-      "alta": 44,
+      "total": 147,
+      "alta": 45,
       "media": 12,
       "outra_area": 90,
       "anuladas": 13
@@ -91,13 +91,13 @@
       "esperado": 50,
       "comGabarito": 50,
       "anuladas": 3,
-      "aderenciaAlta": 23,
+      "aderenciaAlta": 26,
       "aderenciaMedia": 0,
-      "aderenciaOutraArea": 27,
+      "aderenciaOutraArea": 24,
       "provaUrl": "https://cdn.cebraspe.org.br/concursos/anatel_24/arquivos/961_ANATEL_CB1_01.PDF",
       "gabaritoUrl": "https://cdn.cebraspe.org.br/concursos/anatel_24/arquivos/GAB_DEFINITIVO_961_ANATEL_CB1_01.PDF",
       "paginaOficial": "https://www.cebraspe.org.br/concursos/anatel_24",
-      "extraidoEm": "2026-12-28T21:01:59.834Z",
+      "extraidoEm": "2026-12-28T21:03:37.364Z",
       "status": "ok"
     },
     {
@@ -112,13 +112,13 @@
       "esperado": 70,
       "comGabarito": 70,
       "anuladas": 3,
-      "aderenciaAlta": 57,
+      "aderenciaAlta": 58,
       "aderenciaMedia": 12,
-      "aderenciaOutraArea": 1,
+      "aderenciaOutraArea": 0,
       "provaUrl": "https://cdn.cebraspe.org.br/concursos/anatel_24/arquivos/961_ANATEL_002_01.PDF",
       "gabaritoUrl": "https://cdn.cebraspe.org.br/concursos/anatel_24/arquivos/GAB_DEFINITIVO_961_ANATEL_002_01.PDF",
       "paginaOficial": "https://www.cebraspe.org.br/concursos/anatel_24",
-      "extraidoEm": "2026-12-28T21:01:59.897Z",
+      "extraidoEm": "2026-12-28T21:03:37.427Z",
       "status": "ok"
     },
     {
@@ -139,7 +139,7 @@
       "provaUrl": "https://cdn.cebraspe.org.br/concursos/anatel_24/arquivos/961_ANATEL_004_01.PDF",
       "gabaritoUrl": "https://cdn.cebraspe.org.br/concursos/anatel_24/arquivos/GAB_DEFINITIVO_961_ANATEL_004_01.PDF",
       "paginaOficial": "https://www.cebraspe.org.br/concursos/anatel_24",
-      "extraidoEm": "2026-12-28T21:01:59.977Z",
+      "extraidoEm": "2026-12-28T21:03:37.501Z",
       "status": "ok"
     },
     {
@@ -160,7 +160,7 @@
       "provaUrl": "https://cdn.cebraspe.org.br/concursos/bcb_24/arquivos/959_BCB_CB1_01.PDF",
       "gabaritoUrl": "https://cdn.cebraspe.org.br/concursos/bcb_24/arquivos/GAB_DEFINITIVO_959_BCB_CB1_01.PDF",
       "paginaOficial": "https://www.cebraspe.org.br/concursos/bcb_24",
-      "extraidoEm": "2026-12-28T21:02:00.079Z",
+      "extraidoEm": "2026-12-28T21:03:37.592Z",
       "status": "ok"
     },
     {
@@ -181,7 +181,7 @@
       "provaUrl": "https://cdn.cebraspe.org.br/concursos/bcb_24/arquivos/959_BCB_001_01.PDF",
       "gabaritoUrl": "https://cdn.cebraspe.org.br/concursos/bcb_24/arquivos/GAB_DEFINITIVO_959_BCB_001_01.PDF",
       "paginaOficial": "https://www.cebraspe.org.br/concursos/bcb_24",
-      "extraidoEm": "2026-12-28T21:02:00.169Z",
+      "extraidoEm": "2026-12-28T21:03:37.671Z",
       "status": "ok"
     },
     {
@@ -202,7 +202,7 @@
       "provaUrl": "https://cdn.cebraspe.org.br/concursos/bcb_24/arquivos/959_BCB_002_01.PDF",
       "gabaritoUrl": "https://cdn.cebraspe.org.br/concursos/bcb_24/arquivos/GAB_DEFINITIVO_959_BCB_002_01.PDF",
       "paginaOficial": "https://www.cebraspe.org.br/concursos/bcb_24",
-      "extraidoEm": "2026-12-28T21:02:00.236Z",
+      "extraidoEm": "2026-12-28T21:03:37.732Z",
       "status": "ok"
     },
     {
@@ -223,7 +223,7 @@
       "provaUrl": "https://cdn.cebraspe.org.br/concursos/serpro_23/arquivos/846_SERPRO_23_CB1_01.PDF",
       "gabaritoUrl": "https://cdn.cebraspe.org.br/concursos/serpro_23/arquivos/GAB_DEFINITIVO_846_SERPRO_23_CB1_01.PDF",
       "paginaOficial": "https://www.cebraspe.org.br/concursos/serpro_23",
-      "extraidoEm": "2026-12-28T21:02:00.650Z",
+      "extraidoEm": "2026-12-28T21:03:37.796Z",
       "status": "ok"
     },
     {
@@ -244,7 +244,7 @@
       "provaUrl": "https://cdn.cebraspe.org.br/concursos/serpro_23/arquivos/846_SERPRO_23_001_01.PDF",
       "gabaritoUrl": "https://cdn.cebraspe.org.br/concursos/serpro_23/arquivos/GAB_DEFINITIVO_846_SERPRO_23_001_01.PDF",
       "paginaOficial": "https://www.cebraspe.org.br/concursos/serpro_23",
-      "extraidoEm": "2026-12-28T21:02:00.981Z",
+      "extraidoEm": "2026-12-28T21:03:37.857Z",
       "status": "ok"
     }
   ]

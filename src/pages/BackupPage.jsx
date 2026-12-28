@@ -13,7 +13,7 @@ import { getStorageSizeKB } from '../utils/storage.js';
 import { getDataUrl, formatDataBR } from '../utils/constants.js';
 
 export default function BackupPage() {
-  const { state, exportarBackup, importarBackup, resetarTudo } = useStudy();
+  const { state, exportarBackup, importarBackup, resetarTudo, restaurarQuestoesOcultas } = useStudy();
   const [feedback, setFeedback] = useState(null);
   const [confirmStep, setConfirmStep] = useState(0);
   const [provasManifest, setProvasManifest] = useState(null);
@@ -128,8 +128,21 @@ export default function BackupPage() {
             <div className="mt-1 font-mono text-lg font-bold">{state.flashcards.length}</div>
           </div>
         </div>
-        <div className="mt-3 text-xs text-slate-500 dark:text-slate-400">
-          Última atualização: {formatDataBR(state.atualizadoEm)} · Questões customizadas importadas: {state.questoesCustom.length}
+        <div className="mt-3 flex flex-wrap items-center justify-between gap-2 text-xs text-slate-500 dark:text-slate-400">
+          <span>
+            Última atualização: {formatDataBR(state.atualizadoEm)} · Questões customizadas: {state.questoesCustom.length} · Ocultas ("fora do edital"): {(state.questoesOcultas || []).length}
+          </span>
+          {(state.questoesOcultas || []).length > 0 && (
+            <button
+              onClick={() => {
+                restaurarQuestoesOcultas();
+                setFeedback({ type: 'ok', msg: 'Questões ocultadas restauradas!' });
+              }}
+              className="font-semibold text-brand-600 underline hover:text-brand-700 dark:text-brand-400"
+            >
+              Restaurar ocultas
+            </button>
+          )}
         </div>
       </div>
 

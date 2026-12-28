@@ -16,12 +16,17 @@ import {
   X,
   FileCheck2,
   RotateCcw,
+  EyeOff,
+  Target,
+  Flame,
+  Check,
 } from 'lucide-react';
 import { useStudy } from '../context/StudyContext.jsx';
 import {
   DISCIPLINAS,
   DISCIPLINA_MAP,
   EDITAL,
+  calcularRaioXQuestoes,
   formatDataBR,
   formatDuracao,
   getDataUrl,
@@ -95,8 +100,16 @@ function calcularResultadoCebraspe(questoes, respostas) {
   };
 }
 
-export default function SimuladosPage({ params, navigate }) {
-  const { state, registrarSimulado, adicionarQuestoesCustom, criarFlashcard } = useStudy();
+export default function SimuladosPage({ params }) {
+  const {
+    state,
+    registrarResultadoQuestaoUnica,
+    registrarSimulado,
+    adicionarQuestoesCustom,
+    toggleOcultarQuestao,
+    updateConfigSimulado,
+    criarFlashcard,
+  } = useStudy();
 
   const [tab, setTab] = useState('config'); // config | exec | resultado | historico | import
   const [questoesBase, setQuestoesBase] = useState([]);
@@ -106,7 +119,7 @@ export default function SimuladosPage({ params, navigate }) {
 
   // Filters
   const [modo, setModo] = useState('treino'); // treino | simulado
-  const [aderenciaFiltro, setAderenciaFiltro] = useState('aderentes'); // alta | aderentes | todas
+  const [aderenciaFiltro, setAderenciaFiltro] = useState('alta'); // alta | aderentes | todas
   const [blocoFiltro, setBlocoFiltro] = useState('todos');
   const [disciplinaFiltro, setDisciplinaFiltro] = useState(() => params?.get('disciplina') || 'todas');
   const [orgaoFiltro, setOrgaoFiltro] = useState('todos');
@@ -114,18 +127,21 @@ export default function SimuladosPage({ params, navigate }) {
   const [pularAcertadas, setPularAcertadas] = useState(false);
   const [excluirAnuladas, setExcluirAnuladas] = useState(true);
   const [excluirFormulasPdf, setExcluirFormulasPdf] = useState(true);
+  const [excluirMidiaPdf, setExcluirMidiaPdf] = useState(true);
   const [showFontes, setShowFontes] = useState(false);
 
   // Active exam session
   const [sessaoQuestoes, setSessaoQuestoes] = useState([]);
   const [idxAtual, setIdxAtual] = useState(0);
   const [respostas, setRespostas] = useState({});
+  const [confirmadas, setConfirmadas] = useState({}); // { [qId]: true } — só revela gabarito após confirmar ou mudar de questão!
   const [ctxExpandido, setCtxExpandido] = useState(true);
   const [segundos, setSegundos] = useState(0);
   const [timerAtivo, setTimerAtivo] = useState(false);
   const [resultadoAtual, setResultadoAtual] = useState(null);
-  const [filtroRevisao, setFiltroRevisao] = useState('todas'); // todas | erradas | branco
+  const [filtroRevisao, setFiltroRevisao] = useState('todas');
   const [flashcardCriado, setFlashcardCriado] = useState({});
+  const [toast, setToast] = useState(null);
 
   // Import state
   const [importJson, setImportJson] = useState('');
@@ -166,16 +182,28 @@ export default function SimuladosPage({ params, navigate }) {
     };
   }, []);
 
-  // Timer during active session
   useEffect(() => {
     if (!timerAtivo || tab !== 'exec') return undefined;
     const t = setInterval(() => setSegundos((s) => s + 1), 1000);
     return () => clearInterval(t);
   }, [timerAtivo, tab]);
 
+  useEffect(() => {
+    if (!toast) return undefined;
+    const t = setTimeout(() => setToast(null), 3500);
+    return () => clearTimeout(t);
+  }, [toast]);
+
+  const ocultasSet = useMemo(() => new Set(state.questoesOcultas || []), [state.questoesOcultas]);
+
   const todasQuestoes = useMemo(
     () => [...questoesBase, ...state.questoesCustom],
     [questoesBase, state.questoesCustom],
+  );
+
+  const raioX = useMemo(
+    () => calcularRaioXQuestoes(state.questoesStatus),
+    [state.questoesStatus],
   );
 
   const orgaosDisponiveis = useMemo(
@@ -183,8 +211,19 @@ export default function SimuladosPage({ params, navigate }) {
     [todasQuestoes],
   );
 
+  const questoesErros = useMemo(
+    () =>
+      todasQuestoes.filter((q) => {
+        if (ocultasSet.has(q.id) || q.gabarito === 'X') return false;
+        const st = state.questoesStatus[q.id];
+        return st && (st.acertou === false || (st.erros || 0) > 0);
+      }),
+    [todasQuestoes, state.questoesStatus, ocultasSet],
+  );
+
   const poolFiltrado = useMemo(() => {
     return todasQuestoes.filter((q) => {
+      if (ocultasSet.has(q.id)) return false;
       if (aderenciaFiltro === 'alta' && q.aderenciaAnpd !== 'alta') return false;
       if (aderenciaFiltro === 'aderentes' && q.aderenciaAnpd === 'outra_area') return false;
       const disc = DISCIPLINA_MAP[q.disciplinaId];
@@ -194,17 +233,20 @@ export default function SimuladosPage({ params, navigate }) {
       if (orgaoFiltro !== 'todos' && `${q.orgao} ${q.ano}` !== orgaoFiltro) return false;
       if (excluirAnuladas && q.gabarito === 'X') return false;
       if (excluirFormulasPdf && q.temFormulaPdf) return false;
+      if (excluirMidiaPdf && q.dependeMidiaPdf) return false;
       if (pularAcertadas && state.questoesStatus[q.id]?.acertou === true) return false;
       return true;
     });
   }, [
     todasQuestoes,
+    ocultasSet,
     aderenciaFiltro,
     blocoFiltro,
     disciplinaFiltro,
     orgaoFiltro,
     excluirAnuladas,
     excluirFormulasPdf,
+    excluirMidiaPdf,
     pularAcertadas,
     state.questoesStatus,
   ]);
@@ -217,12 +259,11 @@ export default function SimuladosPage({ params, navigate }) {
     return map;
   }, [manifest]);
 
-  const iniciarSimulado = () => {
-    if (poolFiltrado.length === 0) return;
-    const embaralhadas = [...poolFiltrado].sort(() => Math.random() - 0.5);
-    const selecionadas = embaralhadas.slice(0, Math.min(quantidade, embaralhadas.length));
-    setSessaoQuestoes(selecionadas);
+  const iniciarComLista = (lista) => {
+    if (!lista || lista.length === 0) return;
+    setSessaoQuestoes(lista);
     setRespostas({});
+    setConfirmadas({});
     setIdxAtual(0);
     setSegundos(0);
     setCtxExpandido(true);
@@ -230,6 +271,66 @@ export default function SimuladosPage({ params, navigate }) {
     setTimerAtivo(true);
     setTab('exec');
   };
+
+  const iniciarSimulado = () => {
+    if (poolFiltrado.length === 0) return;
+    const embaralhadas = [...poolFiltrado].sort(() => Math.random() - 0.5);
+    iniciarComLista(embaralhadas.slice(0, Math.min(quantidade, embaralhadas.length)));
+  };
+
+  const iniciarCadernoErros = () => {
+    if (questoesErros.length === 0) return;
+    const embaralhadas = [...questoesErros].sort(() => Math.random() - 0.5);
+    iniciarComLista(embaralhadas.slice(0, Math.min(quantidade, embaralhadas.length)));
+  };
+
+  const iniciarPontosFracos = () => {
+    const top3 = raioX.pontosFracos.slice(0, 3).map((p) => p.disciplinaId);
+    if (top3.length === 0) return;
+    const candidatas = todasQuestoes.filter(
+      (q) =>
+        !ocultasSet.has(q.id) &&
+        q.gabarito !== 'X' &&
+        !q.temFormulaPdf &&
+        !q.dependeMidiaPdf &&
+        q.aderenciaAnpd === 'alta' &&
+        top3.includes(q.disciplinaId),
+    );
+    if (candidatas.length === 0) return;
+    const embaralhadas = [...candidatas].sort(() => Math.random() - 0.5);
+    iniciarComLista(embaralhadas.slice(0, Math.min(quantidade, embaralhadas.length)));
+  };
+
+  // Confirma a questão atual (no modo Treino, grava resultado + flashcard automático se erro)
+  const confirmarQuestaoAtual = useCallback(
+    (q = sessaoQuestoes[idxAtual]) => {
+      if (!q || modo !== 'treino' || confirmadas[q.id]) return;
+      const resp = respostas[q.id];
+      if (!resp) return;
+      setConfirmadas((p) => ({ ...p, [q.id]: true }));
+      if (q.gabarito !== 'X') {
+        registrarResultadoQuestaoUnica(q, resp);
+        if (resp !== 'B' && resp !== q.gabarito && state.configSimulado?.autoFlashcardErro !== false) {
+          setFlashcardCriado((p) => ({ ...p, [q.id]: true }));
+        }
+      }
+    },
+    [sessaoQuestoes, idxAtual, modo, confirmadas, respostas, registrarResultadoQuestaoUnica, state.configSimulado],
+  );
+
+  // Muda de questão e, se estiver no modo Treino com marcação pendente, confirma a anterior ao sair
+  const irParaQuestao = useCallback(
+    (novoIdx) => {
+      const clamped = Math.max(0, Math.min(sessaoQuestoes.length - 1, novoIdx));
+      if (clamped === idxAtual) return;
+      const cur = sessaoQuestoes[idxAtual];
+      if (modo === 'treino' && cur && respostas[cur.id] && !confirmadas[cur.id]) {
+        confirmarQuestaoAtual(cur);
+      }
+      setIdxAtual(clamped);
+    },
+    [sessaoQuestoes, idxAtual, modo, respostas, confirmadas, confirmarQuestaoAtual],
+  );
 
   const finalizarSimulado = useCallback(() => {
     setTimerAtivo(false);
@@ -244,22 +345,29 @@ export default function SimuladosPage({ params, navigate }) {
       ...calc,
     };
     const statusPatch = {};
+    const itensParaAutoCard = [];
     for (const q of sessaoQuestoes) {
       if (q.gabarito === 'X') continue;
       const resp = respostas[q.id] || 'B';
+      const jaContabilizada = Boolean(confirmadas[q.id]);
       statusPatch[q.id] = {
+        disciplinaId: q.disciplinaId,
         ultimaResposta: resp,
         acertou: resp === q.gabarito,
+        jaContabilizada,
         data: registro.data,
       };
+      if (!jaContabilizada) {
+        itensParaAutoCard.push({ questao: q, resposta: resp });
+      }
     }
-    registrarSimulado(registro, statusPatch);
+    registrarSimulado(registro, statusPatch, itensParaAutoCard);
     setResultadoAtual({ registro, questoes: sessaoQuestoes, respostas: { ...respostas } });
     setFiltroRevisao('todas');
     setTab('resultado');
-  }, [sessaoQuestoes, respostas, modo, segundos, disciplinaFiltro, orgaoFiltro, registrarSimulado]);
+  }, [sessaoQuestoes, respostas, confirmadas, modo, segundos, disciplinaFiltro, orgaoFiltro, registrarSimulado]);
 
-  // Keyboard shortcuts during execution (C, E, B, ArrowLeft, ArrowRight)
+  // Keyboard shortcuts during execution
   useEffect(() => {
     if (tab !== 'exec' || sessaoQuestoes.length === 0) return undefined;
     const onKey = (e) => {
@@ -267,15 +375,30 @@ export default function SimuladosPage({ params, navigate }) {
       const cur = sessaoQuestoes[idxAtual];
       if (!cur) return;
       const key = e.key.toLowerCase();
-      if (key === 'c') setRespostas((p) => ({ ...p, [cur.id]: 'C' }));
-      else if (key === 'e') setRespostas((p) => ({ ...p, [cur.id]: 'E' }));
-      else if (key === 'b') setRespostas((p) => ({ ...p, [cur.id]: 'B' }));
-      else if (e.key === 'ArrowRight' && idxAtual < sessaoQuestoes.length - 1) setIdxAtual((i) => i + 1);
-      else if (e.key === 'ArrowLeft' && idxAtual > 0) setIdxAtual((i) => i - 1);
+      const locked = modo === 'treino' && Boolean(confirmadas[cur.id]);
+      if (!locked && key === 'c') setRespostas((p) => ({ ...p, [cur.id]: 'C' }));
+      else if (!locked && key === 'e') setRespostas((p) => ({ ...p, [cur.id]: 'E' }));
+      else if (!locked && key === 'b') setRespostas((p) => ({ ...p, [cur.id]: 'B' }));
+      else if (e.key === 'Enter' && modo === 'treino' && respostas[cur.id] && !confirmadas[cur.id]) {
+        e.preventDefault();
+        confirmarQuestaoAtual(cur);
+      } else if (e.key === 'ArrowRight' && idxAtual < sessaoQuestoes.length - 1) {
+        irParaQuestao(idxAtual + 1);
+      } else if (e.key === 'ArrowLeft' && idxAtual > 0) {
+        irParaQuestao(idxAtual - 1);
+      }
     };
     window.addEventListener('keydown', onKey);
     return () => window.removeEventListener('keydown', onKey);
-  }, [tab, sessaoQuestoes, idxAtual]);
+  }, [tab, sessaoQuestoes, idxAtual, modo, confirmadas, respostas, confirmarQuestaoAtual, irParaQuestao]);
+
+  const handleOcultarAtual = (q) => {
+    toggleOcultarQuestao(q.id);
+    setToast({ text: `Item ${q.orgao} ${q.ano} #${q.numeroItem} ocultado ("Fora do meu edital"). Você pode restaurar em Backup & Dados.`, id: q.id });
+    if (idxAtual < sessaoQuestoes.length - 1) {
+      setIdxAtual((i) => i + 1);
+    }
+  };
 
   const handleImportJson = () => {
     try {
@@ -292,7 +415,7 @@ export default function SimuladosPage({ params, navigate }) {
         orgao: String(q.orgao),
         ano: Number(q.ano) || 2024,
         cargo: q.cargo || 'Importada manualmente',
-        blocoProva: q.blocoProva || (DISCIPLINA_MAP[q.disciplinaId]?.bloco || 'especificos'),
+        blocoProva: q.blocoProva || DISCIPLINA_MAP[q.disciplinaId]?.bloco || 'especificos',
         numeroItem: Number(q.numeroItem) || i + 1,
         disciplinaId: DISCIPLINA_MAP[q.disciplinaId] ? q.disciplinaId : 'protecao-dados',
         aderenciaAnpd: q.aderenciaAnpd || 'alta',
@@ -300,6 +423,7 @@ export default function SimuladosPage({ params, navigate }) {
         enunciado: String(q.enunciado).trim(),
         gabarito: q.gabarito,
         temFormulaPdf: false,
+        dependeMidiaPdf: false,
       }));
       adicionarQuestoesCustom(normalizadas);
       setImportJson('');
@@ -329,6 +453,7 @@ export default function SimuladosPage({ params, navigate }) {
       enunciado: manualQ.enunciado.trim(),
       gabarito: manualQ.gabarito,
       temFormulaPdf: false,
+      dependeMidiaPdf: false,
     };
     adicionarQuestoesCustom([nova]);
     setManualQ((p) => ({ ...p, enunciado: '', textoAssociado: '', numeroItem: String(Number(p.numeroItem || 0) + 1) }));
@@ -365,7 +490,11 @@ export default function SimuladosPage({ params, navigate }) {
 
   const curQ = sessaoQuestoes[idxAtual];
   const curResp = curQ ? respostas[curQ.id] : null;
-  const mostrarFeedbackTreino = modo === 'treino' && curResp && curResp !== 'B';
+  const curConfirmada = Boolean(curQ && confirmadas[curQ.id]);
+  const mostrarFeedbackTreino = modo === 'treino' && curConfirmada;
+  const pdfLink = curQ && provaUrlPorId[curQ.provaId]
+    ? `${provaUrlPorId[curQ.provaId]}${curQ.paginaPdf ? `#page=${curQ.paginaPdf}` : ''}`
+    : null;
 
   return (
     <div className="space-y-6">
@@ -413,17 +542,76 @@ export default function SimuladosPage({ params, navigate }) {
         )}
       </div>
 
+      {/* Toast */}
+      {toast && (
+        <div className="flex items-center justify-between gap-3 rounded-xl border border-amber-300 bg-amber-50 px-4 py-2.5 text-xs text-amber-900 dark:border-amber-800 dark:bg-amber-950/40 dark:text-amber-200">
+          <span>{toast.text}</span>
+          <button
+            onClick={() => {
+              toggleOcultarQuestao(toast.id);
+              setToast(null);
+            }}
+            className="shrink-0 font-bold underline"
+          >
+            Desfazer
+          </button>
+        </div>
+      )}
+
       {/* CONFIG TAB */}
       {tab === 'config' && (
         <div className="space-y-5">
+          {/* Smart shortcuts: Caderno de Erros & Pontos Fracos */}
+          {(questoesErros.length > 0 || raioX.pontosFracos.length > 0) && (
+            <div className="grid grid-cols-1 gap-3 sm:grid-cols-2">
+              <button
+                onClick={iniciarCadernoErros}
+                disabled={questoesErros.length === 0}
+                className="flex items-center justify-between rounded-xl border border-rose-200 bg-rose-50/70 p-4 text-left transition hover:border-rose-400 disabled:opacity-50 dark:border-rose-900/60 dark:bg-rose-950/30"
+              >
+                <div className="flex items-center gap-3">
+                  <div className="flex h-10 w-10 items-center justify-center rounded-lg bg-rose-100 text-rose-600 dark:bg-rose-900/60 dark:text-rose-300">
+                    <Flame className="h-5 w-5" />
+                  </div>
+                  <div>
+                    <div className="text-sm font-bold text-rose-900 dark:text-rose-200">Caderno de Erros</div>
+                    <div className="text-xs text-rose-700/80 dark:text-rose-300/80">
+                      {questoesErros.length} item(ns) já errados para reforçar agora
+                    </div>
+                  </div>
+                </div>
+                <Play className="h-4 w-4 text-rose-600" />
+              </button>
+
+              <button
+                onClick={iniciarPontosFracos}
+                disabled={raioX.pontosFracos.length === 0}
+                className="flex items-center justify-between rounded-xl border border-amber-200 bg-amber-50/70 p-4 text-left transition hover:border-amber-400 disabled:opacity-50 dark:border-amber-900/60 dark:bg-amber-950/30"
+              >
+                <div className="flex items-center gap-3">
+                  <div className="flex h-10 w-10 items-center justify-center rounded-lg bg-amber-100 text-amber-700 dark:bg-amber-900/60 dark:text-amber-300">
+                    <Target className="h-5 w-5" />
+                  </div>
+                  <div>
+                    <div className="text-sm font-bold text-amber-900 dark:text-amber-200">Treinar Pontos Fracos</div>
+                    <div className="text-xs text-amber-800/80 dark:text-amber-300/80">
+                      Foca em: {raioX.pontosFracos.slice(0, 3).map((p) => p.nomeCurto).join(', ') || '—'}
+                    </div>
+                  </div>
+                </div>
+                <Play className="h-4 w-4 text-amber-700" />
+              </button>
+            </div>
+          )}
+
           {/* Transparency Banner */}
           <div className="rounded-xl border border-emerald-200 bg-emerald-50/70 p-4 text-xs text-emerald-900 dark:border-emerald-900/60 dark:bg-emerald-950/30 dark:text-emerald-200">
             <div className="flex flex-wrap items-center justify-between gap-2">
               <div className="flex items-center gap-2 font-semibold">
                 <Info className="h-4 w-4 text-emerald-600 dark:text-emerald-400" />
                 <span>
-                  {manifest?.totalQuestoes || todasQuestoes.length} questões reais oficiais carregadas (
-                  {manifest?.totalAderentes || 0} aderentes ao Cargo 1) + {state.questoesCustom.length} importadas por você.
+                  {manifest?.totalQuestoes || todasQuestoes.length} questões reais oficiais ({manifest?.totalAltaAderencia || 0} alta aderência ao Cargo 1) + {state.questoesCustom.length} importadas
+                  {ocultasSet.size > 0 ? ` · ${ocultasSet.size} ocultada(s)` : ''}.
                 </span>
               </div>
               <button
@@ -442,7 +630,7 @@ export default function SimuladosPage({ params, navigate }) {
                       <th className="px-3 py-2">Cargo</th>
                       <th className="px-3 py-2">Bloco</th>
                       <th className="px-3 py-2 text-right">Extraídas</th>
-                      <th className="px-3 py-2 text-right">Aderentes</th>
+                      <th className="px-3 py-2 text-right">Alta</th>
                       <th className="px-3 py-2">Fonte</th>
                     </tr>
                   </thead>
@@ -454,7 +642,7 @@ export default function SimuladosPage({ params, navigate }) {
                         <td className="px-3 py-1.5 capitalize">{p.bloco}</td>
                         <td className="px-3 py-1.5 text-right font-mono">{p.totalExtraidos}/{p.esperado}</td>
                         <td className="px-3 py-1.5 text-right font-mono text-emerald-600 dark:text-emerald-400">
-                          {(p.aderenciaAlta || 0) + (p.aderenciaMedia || 0)}
+                          {p.aderenciaAlta || 0}
                         </td>
                         <td className="px-3 py-1.5">
                           <a href={p.provaUrl || p.paginaOficial} target="_blank" rel="noreferrer" className="inline-flex items-center gap-1 text-brand-600 hover:underline dark:text-brand-400">
@@ -467,9 +655,6 @@ export default function SimuladosPage({ params, navigate }) {
                 </table>
               </div>
             )}
-            <p className="mt-2 text-[11px] text-emerald-800/80 dark:text-emerald-300/80">
-              Nota: normas recentes como a <strong>Lei nº 15.211/2025 (ECA Digital)</strong>, Decretos de 2026 e a <strong>Resolução CD/ANPD nº 36/2026</strong> ainda não possuem questões anteriores da banca — estude-as na aba <strong>Legislações</strong> e <strong>Flashcards</strong>.
-            </p>
           </div>
 
           {/* Config Card */}
@@ -479,7 +664,7 @@ export default function SimuladosPage({ params, navigate }) {
                 <label className="text-xs font-semibold uppercase tracking-wide text-slate-500">Modo</label>
                 <div className="mt-1.5 grid grid-cols-2 gap-2">
                   {[
-                    { k: 'treino', label: 'Treino (imediato)' },
+                    { k: 'treino', label: 'Treino (confirma)' },
                     { k: 'simulado', label: 'Simulado (final)' },
                   ].map((m) => (
                     <button
@@ -495,6 +680,9 @@ export default function SimuladosPage({ params, navigate }) {
                     </button>
                   ))}
                 </div>
+                <p className="mt-1 text-[10px] text-slate-400">
+                  No modo Treino, só revela o gabarito ao clicar em Confirmar ou ao mudar de questão.
+                </p>
               </div>
 
               <div>
@@ -504,8 +692,8 @@ export default function SimuladosPage({ params, navigate }) {
                   onChange={(e) => setAderenciaFiltro(e.target.value)}
                   className="mt-1.5 w-full rounded-lg border border-slate-200 bg-slate-50 px-3 py-2 text-sm outline-none focus:border-brand-500 dark:border-slate-700 dark:bg-slate-950"
                 >
-                  <option value="aderentes">Alta + Média (recomendado)</option>
-                  <option value="alta">Somente Alta aderência</option>
+                  <option value="alta">Somente Alta aderência (recomendado)</option>
+                  <option value="aderentes">Alta + Média</option>
                   <option value="todas">Todas (inclui outras áreas)</option>
                 </select>
               </div>
@@ -576,33 +764,40 @@ export default function SimuladosPage({ params, navigate }) {
               </div>
             </div>
 
-            <div className="mt-5 flex flex-wrap gap-x-6 gap-y-2 border-t border-slate-100 pt-4 text-xs dark:border-slate-800">
+            <div className="mt-5 grid grid-cols-1 gap-2 border-t border-slate-100 pt-4 text-xs sm:grid-cols-2 dark:border-slate-800">
               <label className="flex cursor-pointer items-center gap-2">
-                <input
-                  type="checkbox"
-                  checked={excluirAnuladas}
-                  onChange={(e) => setExcluirAnuladas(e.target.checked)}
-                  className="rounded accent-brand-600"
-                />
+                <input type="checkbox" checked={excluirAnuladas} onChange={(e) => setExcluirAnuladas(e.target.checked)} className="rounded accent-brand-600" />
                 Excluir questões anuladas (gabarito X)
               </label>
               <label className="flex cursor-pointer items-center gap-2">
-                <input
-                  type="checkbox"
-                  checked={excluirFormulasPdf}
-                  onChange={(e) => setExcluirFormulasPdf(e.target.checked)}
-                  className="rounded accent-brand-600"
-                />
-                Ocultar itens com fórmulas gráficas de PDF (evita símbolos truncados)
+                <input type="checkbox" checked={excluirFormulasPdf} onChange={(e) => setExcluirFormulasPdf(e.target.checked)} className="rounded accent-brand-600" />
+                Ocultar itens com fórmulas gráficas de PDF
               </label>
               <label className="flex cursor-pointer items-center gap-2">
+                <input type="checkbox" checked={excluirMidiaPdf} onChange={(e) => setExcluirMidiaPdf(e.target.checked)} className="rounded accent-brand-600" />
+                Ocultar itens com figura/gráfico/tabela do PDF
+              </label>
+              <label className="flex cursor-pointer items-center gap-2">
+                <input type="checkbox" checked={pularAcertadas} onChange={(e) => setPularAcertadas(e.target.checked)} className="rounded accent-brand-600" />
+                Pular itens que já acertei
+              </label>
+              <label className="flex cursor-pointer items-center gap-2 font-medium text-violet-700 dark:text-violet-300">
                 <input
                   type="checkbox"
-                  checked={pularAcertadas}
-                  onChange={(e) => setPularAcertadas(e.target.checked)}
-                  className="rounded accent-brand-600"
+                  checked={state.configSimulado?.autoFlashcardErro !== false}
+                  onChange={(e) => updateConfigSimulado({ autoFlashcardErro: e.target.checked })}
+                  className="rounded accent-violet-600"
                 />
-                Pular itens que já acertei
+                Criar flashcard automaticamente ao errar (sem duplicar)
+              </label>
+              <label className="flex cursor-pointer items-center gap-2 text-slate-600 dark:text-slate-300">
+                <input
+                  type="checkbox"
+                  checked={Boolean(state.configSimulado?.autoFlashcardBranco)}
+                  onChange={(e) => updateConfigSimulado({ autoFlashcardBranco: e.target.checked })}
+                  className="rounded accent-violet-600"
+                />
+                Também criar flashcard para itens em branco
               </label>
             </div>
 
@@ -655,7 +850,7 @@ export default function SimuladosPage({ params, navigate }) {
 
           {/* Question Card */}
           <div className="rounded-2xl border border-slate-200 bg-white p-6 shadow-xs dark:border-slate-800 dark:bg-slate-900">
-            {/* Origin Badge */}
+            {/* Origin Badge + Actions */}
             <div className="flex flex-wrap items-center justify-between gap-2">
               <div className="flex flex-wrap items-center gap-2">
                 <span className="rounded-full bg-brand-100 px-2.5 py-0.5 text-[11px] font-bold text-brand-800 dark:bg-brand-900/50 dark:text-brand-300">
@@ -673,16 +868,41 @@ export default function SimuladosPage({ params, navigate }) {
                   </span>
                 )}
               </div>
-              <span className="text-[11px] text-slate-400">{curQ.cargo}</span>
+
+              <div className="flex flex-wrap items-center gap-2">
+                {pdfLink && (
+                  <a
+                    href={pdfLink}
+                    target="_blank"
+                    rel="noreferrer"
+                    className="inline-flex items-center gap-1 rounded-lg border border-slate-200 px-2 py-1 text-[11px] font-medium text-slate-600 hover:bg-slate-50 dark:border-slate-700 dark:text-slate-300 dark:hover:bg-slate-800"
+                  >
+                    PDF{curQ.paginaPdf ? ` pág. ${curQ.paginaPdf}` : ''} <ExternalLink className="h-3 w-3" />
+                  </a>
+                )}
+                <button
+                  onClick={() => handleOcultarAtual(curQ)}
+                  title="Ocultar esta questão de futuros simulados"
+                  className="inline-flex items-center gap-1 rounded-lg border border-slate-200 px-2 py-1 text-[11px] font-medium text-slate-500 hover:border-amber-300 hover:bg-amber-50 hover:text-amber-800 dark:border-slate-700 dark:text-slate-400 dark:hover:bg-amber-950/40 dark:hover:text-amber-200"
+                >
+                  <EyeOff className="h-3 w-3" /> Fora do edital
+                </button>
+              </div>
             </div>
 
-            {curQ.temFormulaPdf && (
+            {(curQ.temFormulaPdf || curQ.dependeMidiaPdf) && (
               <div className="mt-3 flex flex-wrap items-center gap-2 rounded-lg border border-amber-300 bg-amber-50 px-3 py-2 text-xs text-amber-900 dark:border-amber-800 dark:bg-amber-950/40 dark:text-amber-200">
                 <AlertTriangle className="h-4 w-4 shrink-0" />
-                <span>Este item contém fórmula/símbolo matemático original do PDF que pode não renderizar em texto puro.</span>
-                {provaUrlPorId[curQ.provaId] && (
-                  <a href={provaUrlPorId[curQ.provaId]} target="_blank" rel="noreferrer" className="font-semibold underline">
-                    Abrir PDF oficial
+                <span>
+                  {curQ.temFormulaPdf && curQ.dependeMidiaPdf
+                    ? 'Este item contém fórmula e referência a figura/gráfico/tabela no PDF original.'
+                    : curQ.temFormulaPdf
+                    ? 'Este item contém fórmula/símbolo matemático original do PDF que pode não renderizar em texto puro.'
+                    : 'Este item faz referência a figura, gráfico ou tabela visual no PDF original.'}
+                </span>
+                {pdfLink && (
+                  <a href={pdfLink} target="_blank" rel="noreferrer" className="font-semibold underline">
+                    Abrir PDF{curQ.paginaPdf ? ` (pág. ${curQ.paginaPdf})` : ''}
                   </a>
                 )}
               </div>
@@ -699,15 +919,15 @@ export default function SimuladosPage({ params, navigate }) {
                   <span>{ctxExpandido ? 'Ocultar' : 'Mostrar'}</span>
                 </button>
                 {ctxExpandido && (
-                  <div className="max-h-56 overflow-y-auto border-t border-slate-200 px-4 py-3 text-xs leading-relaxed text-slate-600 dark:border-slate-800 dark:text-slate-300">
+                  <div className="max-h-56 overflow-y-auto whitespace-pre-line border-t border-slate-200 px-4 py-3 text-xs leading-relaxed text-slate-600 dark:border-slate-800 dark:text-slate-300">
                     {curQ.textoAssociado}
                   </div>
                 )}
               </div>
             )}
 
-            {/* Statement */}
-            <p className="mt-5 text-base leading-relaxed font-medium text-slate-900 dark:text-slate-100">
+            {/* Statement (preserves SQL/code newlines) */}
+            <p className="mt-5 whitespace-pre-line text-base leading-relaxed font-medium text-slate-900 dark:text-slate-100">
               {curQ.enunciado}
             </p>
 
@@ -719,14 +939,16 @@ export default function SimuladosPage({ params, navigate }) {
                 { key: 'B', label: 'Em branco (0 pt)', hotkey: 'B', activeCls: 'border-slate-500 bg-slate-600 text-white' },
               ].map((btn) => {
                 const selected = curResp === btn.key;
+                const locked = modo === 'treino' && curConfirmada;
                 return (
                   <button
                     key={btn.key}
+                    disabled={locked}
                     onClick={() => setRespostas((p) => ({ ...p, [curQ.id]: btn.key }))}
-                    className={`flex items-center justify-between rounded-xl border-2 px-4 py-3 text-sm font-bold transition ${
+                    className={`flex items-center justify-between rounded-xl border-2 px-4 py-3 text-sm font-bold transition disabled:cursor-default ${
                       selected
                         ? btn.activeCls
-                        : 'border-slate-200 bg-white text-slate-700 hover:border-slate-400 dark:border-slate-700 dark:bg-slate-950 dark:text-slate-200'
+                        : 'border-slate-200 bg-white text-slate-700 hover:border-slate-400 disabled:opacity-60 dark:border-slate-700 dark:bg-slate-950 dark:text-slate-200'
                     }`}
                   >
                     <span>{btn.label}</span>
@@ -738,12 +960,29 @@ export default function SimuladosPage({ params, navigate }) {
               })}
             </div>
 
-            {/* Instant feedback in Treino mode */}
+            {/* Confirm button in Treino mode (prevents accidental spoiler on click!) */}
+            {modo === 'treino' && curResp && !curConfirmada && (
+              <div className="mt-4 flex flex-wrap items-center justify-between gap-2 rounded-xl border border-slate-200 bg-slate-50 px-4 py-2.5 text-xs dark:border-slate-800 dark:bg-slate-950">
+                <span className="text-slate-600 dark:text-slate-300">
+                  Você pode trocar sua opção à vontade. O gabarito só será revelado ao confirmar ou mudar de questão.
+                </span>
+                <button
+                  onClick={() => confirmarQuestaoAtual(curQ)}
+                  className="inline-flex items-center gap-1.5 rounded-lg bg-brand-600 px-3.5 py-1.5 text-xs font-bold text-white hover:bg-brand-700"
+                >
+                  <Check className="h-3.5 w-3.5" /> Confirmar resposta (Enter)
+                </button>
+              </div>
+            )}
+
+            {/* Feedback in Treino mode (ONLY after confirm or revisiting!) */}
             {mostrarFeedbackTreino && (
               <div
                 className={`mt-5 rounded-xl border p-4 text-sm ${
                   curQ.gabarito === 'X'
                     ? 'border-slate-300 bg-slate-100 text-slate-800 dark:border-slate-700 dark:bg-slate-800 dark:text-slate-200'
+                    : curResp === 'B'
+                    ? 'border-amber-300 bg-amber-50 text-amber-900 dark:border-amber-800 dark:bg-amber-950/40 dark:text-amber-200'
                     : curResp === curQ.gabarito
                     ? 'border-emerald-300 bg-emerald-50 text-emerald-900 dark:border-emerald-800 dark:bg-emerald-950/40 dark:text-emerald-200'
                     : 'border-rose-300 bg-rose-50 text-rose-900 dark:border-rose-800 dark:bg-rose-950/40 dark:text-rose-200'
@@ -753,20 +992,26 @@ export default function SimuladosPage({ params, navigate }) {
                   <span>
                     {curQ.gabarito === 'X'
                       ? 'Item anulado oficialmente pelo Cebraspe.'
+                      : curResp === 'B'
+                      ? `Deixada em branco (0 pt) · Gabarito oficial: ${curQ.gabarito === 'C' ? 'CERTO' : 'ERRADO'}`
                       : curResp === curQ.gabarito
-                      ? `Você acertou! (+1 pt líquido)`
-                      : `Você errou (−1 pt líquido)`}
-                    {curQ.gabarito !== 'X' && ` · Gabarito oficial: ${curQ.gabarito === 'C' ? 'CERTO' : 'ERRADO'}`}
+                      ? 'Você acertou! (+1 pt líquido)'
+                      : 'Você errou (−1 pt líquido)'}
+                    {curQ.gabarito !== 'X' && curResp !== 'B' && ` · Gabarito oficial: ${curQ.gabarito === 'C' ? 'CERTO' : 'ERRADO'}`}
                   </span>
                   {curResp !== curQ.gabarito && curQ.gabarito !== 'X' && (
-                    <button
-                      onClick={() => handleCriarFlashcardErro(curQ)}
-                      disabled={flashcardCriado[curQ.id]}
-                      className="inline-flex items-center gap-1 rounded-lg bg-white px-2.5 py-1 text-xs font-semibold text-slate-800 shadow-xs hover:bg-slate-50 disabled:opacity-60 dark:bg-slate-900 dark:text-slate-100"
-                    >
-                      <Layers className="h-3.5 w-3.5" />
-                      {flashcardCriado[curQ.id] ? 'Flashcard criado!' : 'Criar flashcard deste erro'}
-                    </button>
+                    flashcardCriado[curQ.id] ? (
+                      <span className="inline-flex items-center gap-1 rounded-lg bg-white/80 px-2.5 py-1 text-xs font-semibold text-violet-700 dark:bg-slate-900 dark:text-violet-300">
+                        <Layers className="h-3.5 w-3.5" /> Adicionado aos flashcards!
+                      </span>
+                    ) : (
+                      <button
+                        onClick={() => handleCriarFlashcardErro(curQ)}
+                        className="inline-flex items-center gap-1 rounded-lg bg-white px-2.5 py-1 text-xs font-semibold text-slate-800 shadow-xs hover:bg-slate-50 dark:bg-slate-900 dark:text-slate-100"
+                      >
+                        <Layers className="h-3.5 w-3.5" /> Criar flashcard
+                      </button>
+                    )
                   )}
                 </div>
               </div>
@@ -775,16 +1020,16 @@ export default function SimuladosPage({ params, navigate }) {
             {/* Prev / Next */}
             <div className="mt-6 flex items-center justify-between border-t border-slate-100 pt-4 dark:border-slate-800">
               <button
-                onClick={() => setIdxAtual((i) => Math.max(0, i - 1))}
+                onClick={() => irParaQuestao(idxAtual - 1)}
                 disabled={idxAtual === 0}
                 className="inline-flex items-center gap-1 rounded-lg border border-slate-200 px-3 py-1.5 text-xs font-semibold disabled:opacity-40 dark:border-slate-700"
               >
                 <ChevronLeft className="h-4 w-4" /> Anterior
               </button>
-              <span className="hidden text-[11px] text-slate-400 sm:inline">Atalhos: C · E · B · ← →</span>
+              <span className="hidden text-[11px] text-slate-400 sm:inline">Atalhos: C · E · B · Enter · ← →</span>
               {idxAtual < sessaoQuestoes.length - 1 ? (
                 <button
-                  onClick={() => setIdxAtual((i) => Math.min(sessaoQuestoes.length - 1, i + 1))}
+                  onClick={() => irParaQuestao(idxAtual + 1)}
                   className="inline-flex items-center gap-1 rounded-lg bg-slate-900 px-3.5 py-1.5 text-xs font-semibold text-white hover:bg-slate-700 dark:bg-slate-100 dark:text-slate-900"
                 >
                   Próximo <ChevronRight className="h-4 w-4" />
@@ -806,9 +1051,11 @@ export default function SimuladosPage({ params, navigate }) {
             <div className="flex flex-wrap gap-1.5">
               {sessaoQuestoes.map((q, i) => {
                 const r = respostas[q.id];
+                const conf = Boolean(confirmadas[q.id]);
                 let cls = 'bg-slate-100 text-slate-600 dark:bg-slate-800 dark:text-slate-300';
-                if (modo === 'treino' && r && r !== 'B' && q.gabarito !== 'X') {
-                  cls = r === q.gabarito ? 'bg-emerald-500 text-white' : 'bg-rose-500 text-white';
+                if (modo === 'treino' && conf && q.gabarito !== 'X') {
+                  if (r === 'B') cls = 'bg-amber-200 text-amber-900 dark:bg-amber-900/50 dark:text-amber-200';
+                  else cls = r === q.gabarito ? 'bg-emerald-500 text-white' : 'bg-rose-500 text-white';
                 } else if (r === 'C' || r === 'E') {
                   cls = 'bg-brand-600 text-white';
                 } else if (r === 'B') {
@@ -817,7 +1064,7 @@ export default function SimuladosPage({ params, navigate }) {
                 return (
                   <button
                     key={q.id}
-                    onClick={() => setIdxAtual(i)}
+                    onClick={() => irParaQuestao(i)}
                     className={`h-8 w-8 rounded-lg font-mono text-xs font-bold transition ${cls} ${
                       i === idxAtual ? 'ring-2 ring-brand-500 ring-offset-2 dark:ring-offset-slate-900' : ''
                     }`}
@@ -856,6 +1103,7 @@ export default function SimuladosPage({ params, navigate }) {
                   <p className="text-xs text-slate-500 dark:text-slate-400">
                     Tempo: {formatDuracao(reg.duracaoSeg)} · {reg.totalValidos} itens válidos
                     {reg.anuladas > 0 && ` · ${reg.anuladas} anulados`}
+                    {state.configSimulado?.autoFlashcardErro !== false && reg.erradas > 0 && ' · Erros enviados para Flashcards SM-2'}
                   </p>
                 </div>
                 <button
@@ -960,28 +1208,24 @@ export default function SimuladosPage({ params, navigate }) {
                   const r = resultadoAtual.respostas[q.id] || 'B';
                   const acertou = q.gabarito !== 'X' && r === q.gabarito;
                   const errou = q.gabarito !== 'X' && r !== 'B' && r !== q.gabarito;
+                  const link = provaUrlPorId[q.provaId] ? `${provaUrlPorId[q.provaId]}${q.paginaPdf ? `#page=${q.paginaPdf}` : ''}` : null;
                   return (
                     <div key={q.id} className="rounded-xl border border-slate-200 p-4 dark:border-slate-800">
                       <div className="flex flex-wrap items-center justify-between gap-2 text-xs">
                         <span className="font-semibold text-brand-600 dark:text-brand-400">
                           {q.orgao} {q.ano} · Item {q.numeroItem} · {DISCIPLINA_MAP[q.disciplinaId]?.nomeCurto}
+                          {link && (
+                            <a href={link} target="_blank" rel="noreferrer" className="ml-2 text-slate-400 underline hover:text-brand-600">
+                              PDF p.{q.paginaPdf || 1}
+                            </a>
+                          )}
                         </span>
                         <span className={`font-bold ${acertou ? 'text-emerald-600' : errou ? 'text-rose-600' : 'text-slate-500'}`}>
                           Sua: {r === 'C' ? 'Certo' : r === 'E' ? 'Errado' : 'Branco'} · Gabarito:{' '}
                           {q.gabarito === 'C' ? 'Certo' : q.gabarito === 'E' ? 'Errado' : 'Anulada'}
                         </span>
                       </div>
-                      <p className="mt-2 text-sm text-slate-800 dark:text-slate-200">{q.enunciado}</p>
-                      {(errou || r === 'B') && q.gabarito !== 'X' && (
-                        <button
-                          onClick={() => handleCriarFlashcardErro(q)}
-                          disabled={flashcardCriado[q.id]}
-                          className="mt-2 inline-flex items-center gap-1 rounded-lg bg-violet-50 px-2.5 py-1 text-xs font-semibold text-violet-700 hover:bg-violet-100 disabled:opacity-60 dark:bg-violet-950/50 dark:text-violet-300"
-                        >
-                          <Layers className="h-3.5 w-3.5" />
-                          {flashcardCriado[q.id] ? 'Adicionado aos flashcards!' : 'Criar flashcard deste erro'}
-                        </button>
-                      )}
+                      <p className="mt-2 whitespace-pre-line text-sm text-slate-800 dark:text-slate-200">{q.enunciado}</p>
                     </div>
                   );
                 })}
@@ -1054,7 +1298,6 @@ export default function SimuladosPage({ params, navigate }) {
           )}
 
           <div className="grid grid-cols-1 gap-5 lg:grid-cols-2">
-            {/* Manual single question */}
             <form onSubmit={handleAddManual} className="space-y-3 rounded-2xl border border-slate-200 bg-white p-6 shadow-xs dark:border-slate-800 dark:bg-slate-900">
               <h2 className="text-base font-bold">Cadastrar Questão Real (Unitária)</h2>
               <p className="text-xs text-slate-500">Para incluir itens reais de outras provas que você baixou ou resolveu.</p>
@@ -1081,7 +1324,6 @@ export default function SimuladosPage({ params, navigate }) {
               </button>
             </form>
 
-            {/* Bulk JSON */}
             <div className="space-y-3 rounded-2xl border border-slate-200 bg-white p-6 shadow-xs dark:border-slate-800 dark:bg-slate-900">
               <h2 className="text-base font-bold">Importar Lote via JSON</h2>
               <p className="text-xs text-slate-500">

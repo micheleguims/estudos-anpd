@@ -111,3 +111,65 @@ export function getDataUrl(relativePath) {
   const cleanBase = base.endsWith('/') ? base : `${base}/`;
   return `${cleanBase}${relativePath.replace(/^\/+/, '')}`;
 }
+
+export function calcularRaioXQuestoes(questoesStatus) {
+  const porDisciplina = {};
+  for (const d of DISCIPLINAS) {
+    porDisciplina[d.id] = {
+      disciplinaId: d.id,
+      nomeCurto: d.nomeCurto,
+      bloco: d.bloco,
+      cor: d.cor,
+      total: 0,
+      acertos: 0,
+      erros: 0,
+      brancos: 0,
+      liquida: 0,
+      pctErro: 0,
+      pctBranco: 0,
+      pctLiquida: 0,
+    };
+  }
+
+  for (const st of Object.values(questoesStatus || {})) {
+    const dId = st?.disciplinaId;
+    if (!dId || !porDisciplina[dId]) continue;
+    const entry = porDisciplina[dId];
+    const hasCounters = typeof st.acertos === 'number' || typeof st.erros === 'number' || typeof st.brancos === 'number';
+    if (hasCounters) {
+      entry.acertos += st.acertos || 0;
+      entry.erros += st.erros || 0;
+      entry.brancos += st.brancos || 0;
+    } else if (st.ultimaResposta === 'B') {
+      entry.brancos += 1;
+    } else if (st.acertou === true) {
+      entry.acertos += 1;
+    } else if (st.acertou === false) {
+      entry.erros += 1;
+    }
+  }
+
+  for (const entry of Object.values(porDisciplina)) {
+    entry.total = entry.acertos + entry.erros + entry.brancos;
+    entry.liquida = entry.acertos - entry.erros;
+    if (entry.total > 0) {
+      entry.pctErro = Math.round((entry.erros / entry.total) * 100);
+      entry.pctBranco = Math.round((entry.brancos / entry.total) * 100);
+      entry.pctLiquida = Math.round((entry.liquida / entry.total) * 100);
+    }
+  }
+
+  const pontosFracos = Object.values(porDisciplina)
+    .filter((e) => e.total > 0)
+    .sort((a, b) => {
+      if (b.pctErro !== a.pctErro) return b.pctErro - a.pctErro;
+      if (a.pctLiquida !== b.pctLiquida) return a.pctLiquida - b.pctLiquida;
+      return b.erros - a.erros;
+    });
+
+  const totalRespondidas = pontosFracos.reduce((acc, e) => acc + e.total, 0);
+  const totalErros = pontosFracos.reduce((acc, e) => acc + e.erros, 0);
+  const totalBrancos = pontosFracos.reduce((acc, e) => acc + e.brancos, 0);
+
+  return { porDisciplina, pontosFracos, totalRespondidas, totalErros, totalBrancos };
+}

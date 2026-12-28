@@ -10,12 +10,14 @@ import {
   Play,
   BookOpen,
   TrendingUp,
+  Target,
 } from 'lucide-react';
 import { useStudy } from '../context/StudyContext.jsx';
 import {
   EDITAL,
   DISCIPLINAS,
   calcularProgressoEdital,
+  calcularRaioXQuestoes,
   diasAte,
   formatDataBR,
 } from '../utils/constants.js';
@@ -26,6 +28,11 @@ export default function DashboardPage({ navigate }) {
   const progresso = useMemo(
     () => calcularProgressoEdital(state.editalProgresso),
     [state.editalProgresso],
+  );
+
+  const raioX = useMemo(
+    () => calcularRaioXQuestoes(state.questoesStatus),
+    [state.questoesStatus],
   );
 
   const diasProva = diasAte(EDITAL.concurso.cronograma.dataProva);
@@ -225,6 +232,48 @@ export default function DashboardPage({ navigate }) {
           </div>
         </button>
       </div>
+
+      {/* Raio-X de Pontos Fracos */}
+      {raioX.pontosFracos.length > 0 && (
+        <div className="rounded-2xl border border-slate-200 bg-white p-6 shadow-xs dark:border-slate-800 dark:bg-slate-900">
+          <div className="flex flex-wrap items-center justify-between gap-2">
+            <div>
+              <h2 className="flex items-center gap-2 text-base font-bold">
+                <Target className="h-4 w-4 text-rose-500" /> Raio-X de Pontos Fracos (Questões Cebraspe)
+              </h2>
+              <p className="text-xs text-slate-500 dark:text-slate-400">
+                Baseado nas {raioX.totalRespondidas} respostas registradas ({raioX.totalErros} erros, {raioX.totalBrancos} em branco).
+              </p>
+            </div>
+            <button
+              onClick={() => navigate('simulados')}
+              className="inline-flex items-center gap-1 rounded-lg bg-rose-50 px-3 py-1.5 text-xs font-semibold text-rose-700 hover:bg-rose-100 dark:bg-rose-950/50 dark:text-rose-300"
+            >
+              Treinar erros <ArrowRight className="h-3.5 w-3.5" />
+            </button>
+          </div>
+          <div className="mt-4 grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-3">
+            {raioX.pontosFracos.slice(0, 6).map((item) => (
+              <button
+                key={item.disciplinaId}
+                onClick={() => navigate('simulados', { disciplina: item.disciplinaId })}
+                className="rounded-xl border border-slate-200 bg-slate-50/60 p-3 text-left transition hover:border-rose-300 dark:border-slate-800 dark:bg-slate-950/60"
+              >
+                <div className="flex items-center justify-between text-xs font-bold">
+                  <span className="truncate">{item.nomeCurto}</span>
+                  <span className={`font-mono ${item.pctLiquida >= 50 ? 'text-emerald-600' : item.pctLiquida >= 0 ? 'text-amber-600' : 'text-rose-600'}`}>
+                    {item.pctLiquida}% líq.
+                  </span>
+                </div>
+                <div className="mt-1.5 flex items-center justify-between text-[11px] text-slate-500">
+                  <span>{item.erros} erro(s) ({item.pctErro}%)</span>
+                  <span>{item.brancos} branco(s)</span>
+                </div>
+              </button>
+            ))}
+          </div>
+        </div>
+      )}
 
       {/* Progress per Discipline */}
       <div className="rounded-2xl border border-slate-200 bg-white p-6 shadow-xs dark:border-slate-800 dark:bg-slate-900">

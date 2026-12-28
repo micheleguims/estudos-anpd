@@ -301,6 +301,15 @@ export function classifyQuestion({ blocoProva, secaoAtual, textoAssociado, enunc
     return { disciplinaId: 'protecao-dados', aderenciaAnpd: 'alta' };
   }
 
+  // Corporate finance / capital markets / strict macroeconomics & national accounts -> OUTRA ÁREA (check early!)
+  const isFinanceOrStrictMacro =
+    /\bcapm\b|\bapt\b|curva de rendimentos|estrutura a termo|t[íi]tulos de d[íi]vida|portf[óo]lio|diversifica[çc][ãa]o.*risco|risco sistem[áa]tico|\bwacc\b|\bvpl\b|\bduration\b|deb[êe]nture|derivativo|black-scholes|ross,\s*westerfield|administra[çc][ãa]o financeira|retorno esperado de um investimento|arbitragem.*ativo|modelo de precifica[çc][ãa]o de ativos/i.test(
+      full,
+    ) ||
+    /produto interno bruto|\bpib\b|produto nacional bruto|\bpnb\b|renda nacional|contas nacionais|impostos indiretos.*transfer[êe]ncias|balan[çc]o de pagamentos|modelo keynesiano|demanda agregada|oferta agregada|is-lm|curva de phillips|pol[íi]tica monet[áa]ria|\bselic\b|\bcopom\b|taxa de c[âa]mbio|c[âa]mbio flutuante|infla[çc][ãa]o|base monet[áa]ria|cons[óo]rcio|sistema financeiro nacional|basileia|open market|dep[óo]sito compuls[óo]rio|mercado de capitais|desemprego estrutural|hiato do produto|d[íi]vida p[úu]blica/i.test(
+      full,
+    );
+
   // Explicit Finance / Strict Macro exclusion (before generic Economics/Regulation matches)
   if (isFinanceOrStrictMacro) {
     return {
@@ -313,8 +322,8 @@ export function classifyQuestion({ blocoProva, secaoAtual, textoAssociado, enunc
   // Regulation / Agencies
   if (
     /REGULA[ÇC][ÃA]O|AG[ÊE]NCIAS REGULADORAS|IMPACTO REGULAT/.test(sec) ||
-    /13\.?848|10\.?411|an[áa]lise de impacto regulat|\bair\b|avalia[çc][ãa]o de resultado regulat|\barr\b|agenda regulat|regula[çc][ãa]o responsiva|sandbox regulat|teoria da captura|assimetria de informa|agente[- ]principal|9\.?986|13\.?874|liberdade econ[ôo]mica|governan[çc]a regulat|ag[êe]ncia reguladora|estado regulador|desregula[çc][ãa]o/i.test(
-      full,
+    /13\.?848|10\.?411|an[áa]lise de impacto regulat|\bair\b|avalia[çc][ãa]o de resultado regulat|\barr\b|agenda regulat|regula[çc][ãa]o responsiva|sandbox regulat|teoria da captura|assimetria de informa|agente[- ]principal|9\.?986|13\.?874|liberdade econ[ôo]mica|governan[çc]a regulat|ag[êe]ncias? reguladoras?|estado regulador|desregula[çc][ãa]o/i.test(
+      enunLower + ' ' + sec,
     )
   ) {
     if (
@@ -662,9 +671,15 @@ export async function parseProvaCebraspe({
       continue;
     }
 
-    // Explicit start of next context block right after sentence end
-    if (itemEndsSentence(currentItem) && meta.isNewParagraph && !lineIsCode) {
-      // Start buffering as potential next-item context! When the next item arrives we decide if it had a transition prompt.
+    // Explicit start of next context block: either after sentence end + new paragraph,
+    // OR on a column/page break starting a brand-new context prompt (even if previous item ended in a math fraction!)
+    const nextLineText = i + 1 < lines.length ? lines[i + 1].text : '';
+    const startsNewCtxOnBreak =
+      (meta.colChanged || meta.pageChanged || meta.isNewParagraph) &&
+      !lineIsCode &&
+      (isTransitionPrompt(line) || (/^(?:Acerca|A respeito|Com rela[çc][ãa]o|Considerando|Tendo em vista|Texto\s+[A-Z0-9])/i.test(line) && isTransitionPrompt(nextLineText)));
+
+    if ((itemEndsSentence(currentItem) && meta.isNewParagraph && !lineIsCode) || startsNewCtxOnBreak) {
       pushLineToParagraphs(pendingParagraphsAfterItem, line, true, false);
       continue;
     }

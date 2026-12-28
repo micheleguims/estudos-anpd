@@ -22,13 +22,22 @@ export function getInitialState() {
   return {
     version: SCHEMA_VERSION,
     tema: 'light',
+    sidebarRecolhida: false,
     // { [topicoId]: { status: 'nao_iniciado'|'em_estudo'|'revisar'|'dominado', revisoes: 0, ultimaRevisao: null, nota: '' } }
     editalProgresso: {},
     // Histórico de simulados realizados
     simuladosHistorico: [],
     // Questões reais importadas manualmente pela usuária via interface
     questoesCustom: [],
-    // Map de desempenho rápido por questão { [questaoId]: { ultimaResposta: 'C'|'E'|'B', acertou: bool, data } }
+    // IDs marcados pela usuária como "Fora do meu edital"
+    questoesOcultas: [],
+    // Configurações do simulado / estudo adaptativo
+    configSimulado: {
+      autoFlashcardErro: true,
+      autoFlashcardBranco: false,
+    },
+    // Map de desempenho acumulado por questão
+    // { [questaoId]: { disciplinaId, ultimaResposta: 'C'|'E'|'B', acertou: bool, acertos: 0, erros: 0, brancos: 0, data } }
     questoesStatus: {},
     // Ciclo de estudos e sessões
     cicloConfig: {
@@ -63,6 +72,12 @@ export function loadState() {
     return {
       ...base,
       ...parsed,
+      sidebarRecolhida: Boolean(parsed.sidebarRecolhida),
+      questoesOcultas: Array.isArray(parsed.questoesOcultas) ? parsed.questoesOcultas : [],
+      configSimulado: {
+        ...base.configSimulado,
+        ...(parsed.configSimulado || {}),
+      },
       cicloConfig: {
         ...base.cicloConfig,
         ...(parsed.cicloConfig || {}),

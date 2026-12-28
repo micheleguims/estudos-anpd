@@ -16,6 +16,7 @@ import {
   DISCIPLINA_MAP,
   EDITAL,
   TIPOS_SESSAO,
+  calcularRaioXQuestoes,
   formatDataBR,
   formatDuracao,
 } from '../utils/constants.js';
@@ -127,6 +128,27 @@ export default function CicloPage() {
   ];
 
   const totalPesos = cicloConfig.itens.reduce((acc, it) => acc + it.peso, 0);
+
+  const raioX = useMemo(
+    () => calcularRaioXQuestoes(state.questoesStatus),
+    [state.questoesStatus],
+  );
+
+  const sugestaoPeso = useMemo(() => {
+    const pior = raioX.pontosFracos.find((p) => p.erros >= 2 && p.pctErro >= 35);
+    if (!pior) return null;
+    const item = cicloConfig.itens.find((it) => it.disciplinaId === pior.disciplinaId);
+    if (!item || item.peso >= 6) return null;
+    return { ...pior, pesoAtual: item.peso, pesoSugerido: Math.min(6, item.peso + 1) };
+  }, [raioX, cicloConfig.itens]);
+
+  const aplicarSugestaoPeso = () => {
+    if (!sugestaoPeso) return;
+    const novos = cicloConfig.itens.map((it) =>
+      it.disciplinaId === sugestaoPeso.disciplinaId ? { ...it, peso: sugestaoPeso.pesoSugerido } : it,
+    );
+    updateCicloConfig({ itens: novos });
+  };
 
   return (
     <div className="space-y-6">
@@ -288,6 +310,21 @@ export default function CicloPage() {
 
         {/* Right Column: Cycle Queue & Timeline */}
         <div className="space-y-4">
+          {sugestaoPeso && (
+            <div className="rounded-2xl border border-amber-300 bg-amber-50/80 p-4 text-xs text-amber-900 dark:border-amber-800 dark:bg-amber-950/30 dark:text-amber-200">
+              <div className="font-bold">Recalibração sugerida pelos seus erros</div>
+              <p className="mt-1">
+                <strong>{sugestaoPeso.nomeCurto}</strong> está com <strong>{sugestaoPeso.pctErro}% de erro</strong> ({sugestaoPeso.erros} erros). Sugerimos subir o peso de {sugestaoPeso.pesoAtual} para {sugestaoPeso.pesoSugerido}.
+              </p>
+              <button
+                onClick={aplicarSugestaoPeso}
+                className="mt-2.5 rounded-lg bg-amber-600 px-3 py-1.5 font-bold text-white hover:bg-amber-700"
+              >
+                Aplicar sugestão
+              </button>
+            </div>
+          )}
+
           <div className="rounded-2xl border border-slate-200 bg-white p-5 shadow-xs dark:border-slate-800 dark:bg-slate-900">
             <h2 className="text-sm font-bold">Fila do Ciclo</h2>
             {editarPesos && (

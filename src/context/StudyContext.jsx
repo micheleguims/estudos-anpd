@@ -24,6 +24,32 @@ export function StudyProvider({ children }) {
     setState((prev) => ({ ...prev, tema: prev.tema === 'dark' ? 'light' : 'dark' }));
   }, []);
 
+  const toggleSidebar = useCallback(() => {
+    setState((prev) => ({ ...prev, sidebarRecolhida: !prev.sidebarRecolhida }));
+  }, []);
+
+  const toggleOcultarQuestao = useCallback((id) => {
+    setState((prev) => {
+      const lista = prev.questoesOcultas || [];
+      const jaOculta = lista.includes(id);
+      return {
+        ...prev,
+        questoesOcultas: jaOculta ? lista.filter((x) => x !== id) : [...lista, id],
+      };
+    });
+  }, []);
+
+  const restaurarQuestoesOcultas = useCallback(() => {
+    setState((prev) => ({ ...prev, questoesOcultas: [] }));
+  }, []);
+
+  const updateConfigSimulado = useCallback((patch) => {
+    setState((prev) => ({
+      ...prev,
+      configSimulado: { ...(prev.configSimulado || {}), ...patch },
+    }));
+  }, []);
+
   // --- EDITAL ---
   const updateTopico = useCallback((topicoId, patch) => {
     setState((prev) => {
@@ -66,16 +92,118 @@ export function StudyProvider({ children }) {
     });
   }, []);
 
+  // Helper puro: cria ou reativa flashcard SM-2 para uma questão errada/em branco sem duplicar
+  const upsertFlashcardsFromQuestoes = (flashcardsAtuais, itens, configSimulado) => {
+    const autoErro = configSimulado?.autoFlashcardErro !== false;
+    const autoBranco = Boolean(configSimulado?.autoFlashcardBranco);
+    if (!autoErro && !autoBranco) return flashcardsAtuais;
+
+    let lista = [...flashcardsAtuais];
+    let mudou = false;
+
+    for (const { questao, resposta } of itens) {
+      if (!questao || questao.gabarito === 'X') continue;
+      const isBranco = !resposta || resposta === 'B';
+      const isErro = !isBranco && resposta !== questao.gabarito;
+      if ((isErro && autoErro) || (isBranco && autoBranco)) {
+        const idx = lista.findIndex((fc) => fc.questaoId === questao.id);
+        if (idx !== -1) {
+          // Já existe: não duplica, apenas puxa de volta para "Revisar hoje"
+          lista[idx] = {
+            ...lista[idx],
+            proximaRevisao: null,
+            intervalo: 0,
+            repeticoes: 0,
+          };
+          mudou = true;
+        } else {
+          const tipoLabel = isErro ? 'auto-erro' : 'auto-branco';
+          lista.unshift({
+            id: `fc-auto-${questao.id}`,
+            questaoId: questao.id,
+            disciplinaId: questao.disciplinaId,
+            origem: `${questao.orgao} ${questao.ano} #${questao.numeroItem} (${tipoLabel})`,
+            frente: `[${questao.orgao} ${questao.ano} · Item ${questao.numeroItem}] ${questao.enunciado}`,
+            verso: `Gabarito oficial Cebraspe: ${questao.gabarito === 'C' ? 'CERTO' : 'ERRADO'}.${
+              questao.textoAssociado ? `\n\nContexto: ${questao.textoAssociado.slice(0, 320)}${questao.textoAssociado.length > 320 ? '...' : ''}` : ''
+            }`,
+            intervalo: 0,
+            repeticoes: 0,
+            fatorFacilidade: 2.5,
+            proximaRevisao: null,
+            ultimaRevisao: null,
+          });
+          mudou = true;
+        }
+      }
+    }
+    return mudou ? lista : flashcardsAtuais;
+  };
+
   // --- SIMULADOS ---
-  const registrarSimulado = useCallback((simulado, statusMapPatch = {}) => {
-    setState((prev) => ({
-      ...prev,
-      simuladosHistorico: [simulado, ...prev.simuladosHistorico].slice(0, 100),
-      questoesStatus: {
+  const registrarResultadoQuestaoUnica = useCallback((questao, resposta) => {
+    if (!questao || questao.gabarito === 'X') return;
+    const now = new Date().toISOString();
+    const isBranco = !resposta || resposta === 'B';
+    const acertou = !isBranco && resposta === questao.gabarito;
+    setState((prev) => {
+      const old = prev.questoesStatus[questao.id] || {};
+      const nextStatus = {
         ...prev.questoesStatus,
-        ...statusMapPatch,
-      },
-    }));
+        [questao.id]: {
+          disciplinaId: questao.disciplinaId,
+          ultimaResposta: isBranco ? 'B' : resposta,
+          acertou,
+          acertos: (old.acertos || 0) + (acertou ? 1 : 0),
+          erros: (old.erros || 0) + (!isBranco && !acertou ? 1 : 0),
+          brancos: (old.brancos || 0) + (isBranco ? 1 : 0),
+          data: now,
+        },
+      };
+      const nextFlashcards = upsertFlashcardsFromQuestoes(
+        prev.flashcards,
+        [{ questao, resposta: isBranco ? 'B' : resposta }],
+        prev.configSimulado,
+      );
+      return { ...prev, questoesStatus: nextStatus, flashcards: nextFlashcards };
+    });
+  }, []);
+
+  const registrarSimulado = useCallback((simulado, statusMapPatch = {}, itensParaAutoCard = []) => {
+    setState((prev) => {
+      const nextStatus = { ...prev.questoesStatus };
+      for (const [id, patch] of Object.entries(statusMapPatch)) {
+        const old = nextStatus[id] || {};
+        // Se a questão já foi contabilizada individualmente no Modo Treino, apenas mantém o snapshot mais recente
+        const jaContabilizada = patch.jaContabilizada;
+        if (jaContabilizada && old.data && old.ultimaResposta === patch.ultimaResposta) {
+          nextStatus[id] = { ...old, disciplinaId: patch.disciplinaId || old.disciplinaId };
+        } else {
+          const isBranco = patch.ultimaResposta === 'B';
+          const acertou = Boolean(patch.acertou);
+          nextStatus[id] = {
+            disciplinaId: patch.disciplinaId || old.disciplinaId,
+            ultimaResposta: patch.ultimaResposta,
+            acertou,
+            acertos: (old.acertos || 0) + (acertou ? 1 : 0),
+            erros: (old.erros || 0) + (!isBranco && !acertou ? 1 : 0),
+            brancos: (old.brancos || 0) + (isBranco ? 1 : 0),
+            data: patch.data,
+          };
+        }
+      }
+      const nextFlashcards =
+        itensParaAutoCard.length > 0
+          ? upsertFlashcardsFromQuestoes(prev.flashcards, itensParaAutoCard, prev.configSimulado)
+          : prev.flashcards;
+
+      return {
+        ...prev,
+        simuladosHistorico: [simulado, ...prev.simuladosHistorico].slice(0, 100),
+        questoesStatus: nextStatus,
+        flashcards: nextFlashcards,
+      };
+    });
   }, []);
 
   const adicionarQuestoesCustom = useCallback((novas) => {
@@ -240,8 +368,13 @@ export function StudyProvider({ children }) {
     state,
     flashcardsPendentesHoje,
     toggleTema,
+    toggleSidebar,
+    toggleOcultarQuestao,
+    restaurarQuestoesOcultas,
+    updateConfigSimulado,
     updateTopico,
     registrarRevisaoTopico,
+    registrarResultadoQuestaoUnica,
     registrarSimulado,
     adicionarQuestoesCustom,
     removerQuestaoCustom,
